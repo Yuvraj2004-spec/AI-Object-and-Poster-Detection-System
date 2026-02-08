@@ -1,0 +1,143 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.9179438948631287,
+      "bbox": {
+        "x1": 138.66360473632812,
+        "y1": 102.0140380859375,
+        "x2": 1034.814208984375,
+        "y2": 714.5784301757812
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: PERSON",
+          "🟢 Detection Confidence: 91.8% (high)",
+          "📐 Size: large | Aspect Ratio: 1.46 (horizontal/wide)",
+          "🎨 Primary Color: GRAY (dark)",
+          "   RGB: R:68 G:68 B:79 | Brightness: 72/255",
+          "🔬 Material/Surface: clothing fabric",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: adult, adult, child",
+          "⬡ Shape: compact (compactness: 0.76)",
+          "   Pattern: uncertain",
+          "👤 Analysis: Body proportions, posture, size estimation",
+          "🔒 Privacy: No facial recognition or biometric analysis performed"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            68.45683658478444,
+            68.8267471403652,
+            79.69983098236257
+          ],
+          "brightness": 72.32780490250407
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 1.4640522875816993,
+          "compactness": 0.7574677979768886,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.9179438948631287,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.9,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.8179438948631287,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 16,
+      "class_name": "blue large dog",
+      "confidence": 0.2484602928161621,
+      "bbox": {
+        "x1": 827.95068359375,
+        "y1": 4.5968017578125,
+        "x2": 1278.208251953125,
+        "y2": 711.575927734375
+      },
+      "additional_info": {
+        "base_class": "dog",
+        "enhanced_name": "blue large dog",
+        "characteristics": [
+          "small breed",
+          "medium breed"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: DOG",
+          "🟠 Detection Confidence: 24.8% (low)",
+          "📐 Size: large | Aspect Ratio: 0.64 (vertical/tall)",
+          "🎨 Primary Color: BLUE (moderate)",
+          "   RGB: R:92 G:96 B:127 | Brightness: 106/255",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: small breed, medium breed",
+          "⬡ Shape: compact (compactness: 0.75)",
+          "   Pattern: uncertain",
+          "🤖 Analysis: AI pattern recognition with multi-scale feature extraction"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            92.87860436071104,
+            96.68217536089983,
+            127.9790139180165
+          ],
+          "brightness": 105.84659787987579
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.637906647807638,
+          "compactness": 0.7468810134917246,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.2484602928161621,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.2459756898880005,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.1484602928161621,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 758.8670253753662,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T14:33:09.883590",
+  "result_id": "f07e2411-1bf3-4031-9c08-6441bd80a38c",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 26128.562,
+    "files_created": [
+      "outputs\\f07e2411-1bf3-4031-9c08-6441bd80a38c.json",
+      "outputs\\f07e2411-1bf3-4031-9c08-6441bd80a38c.jpg",
+      "outputs\\f07e2411-1bf3-4031-9c08-6441bd80a38c_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

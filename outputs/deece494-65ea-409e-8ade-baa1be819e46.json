@@ -1,0 +1,76 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.5932848453521729,
+      "bbox": {
+        "x1": 566.96240234375,
+        "y1": 203.75201416015625,
+        "x2": 823.78076171875,
+        "y2": 663.2074584960938
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: medium",
+          "Relative size in image: large",
+          "Dominant color detected: gray (brightness: 206/255)",
+          "Brand identification: Not determined from visual features",
+          "Visual characteristics: adult, adult",
+          "Analysis method: Body proportions and relative size estimation"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            194.96287430214855,
+            203.39793605142953,
+            219.9858230417865
+          ],
+          "brightness": 206.1155444651215
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 0.558695652173913,
+          "compactness": 0.7220885190814516,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.5932848453521729,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.6526133298873902,
+        "scale_consistency": "good",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.6432848453521729,
+        "confidence_adjustments": [
+          0.05
+        ]
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 102.3859977722168,
+  "model_name": "YOLO",
+  "timestamp": "2025-10-31T03:49:57.542782",
+  "result_id": "deece494-65ea-409e-8ade-baa1be819e46",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 1203264.6160503,
+    "files_created": [
+      "outputs\\deece494-65ea-409e-8ade-baa1be819e46.json",
+      "outputs\\deece494-65ea-409e-8ade-baa1be819e46.jpg",
+      "outputs\\deece494-65ea-409e-8ade-baa1be819e46_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

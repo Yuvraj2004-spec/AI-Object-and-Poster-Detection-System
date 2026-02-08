@@ -1,0 +1,8 @@
+{
+  "detections": [],
+  "image_width": 1024,
+  "image_height": 1024,
+  "detection_type": "objects",
+  "processing_time_ms": 6303.858995437622,
+  "model_name": "YOLO",
+  "timestamp": 

@@ -1,0 +1,142 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.8557208776473999,
+      "bbox": {
+        "x1": 124.529541015625,
+        "y1": 107.5128173828125,
+        "x2": 1073.45263671875,
+        "y2": 712.9852905273438
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 85.6% (high)",
+          "Size Category: large | Aspect Ratio: 1.57",
+          "Primary Color: GRAY",
+          "RGB Values: R:53 G:59 B:63 | Brightness: 59/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            53.270022186592854,
+            59.479644773605,
+            63.31008750042226
+          ],
+          "brightness": 58.68658482020671
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.568595041322314,
+          "compactness": 0.7468127344432055,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.8557208776473999,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.847163668870926,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.7557208776473999,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 67,
+      "class_name": "red large cell phone",
+      "confidence": 0.1562151163816452,
+      "bbox": {
+        "x1": 374.77978515625,
+        "y1": 245.70037841796875,
+        "x2": 589.872314453125,
+        "y2": 413.60394287109375
+      },
+      "additional_info": {
+        "base_class": "cell phone",
+        "enhanced_name": "red large cell phone",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: CELL PHONE",
+          "Detection Confidence: 15.6% (low)",
+          "Size Category: large | Aspect Ratio: 1.28",
+          "Primary Color: RED",
+          "RGB Values: R:69 G:51 B:36 | Brightness: 52/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.77 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "red",
+          "rgb_values": [
+            69.48496268298335,
+            51.13250657722689,
+            36.53385948501723
+          ],
+          "brightness": 52.38377624840916
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.2797619047619047,
+          "compactness": 0.7734462993089881,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.1562151163816452,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.14059360474348068,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "ocr_text": {
+          "detected": false,
+          "text": "",
+          "language": "unknown",
+          "confidence": 0.0,
+          "word_count": 0,
+          "error": null
+        },
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 94970.70240974426,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T20:55:05.813065",
+  "result_id": "d6c4da62-6f9f-4cf0-bad3-2b302eb394d1",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 37756.5,
+    "files_created": [
+      "outputs\\d6c4da62-6f9f-4cf0-bad3-2b302eb394d1.json",
+      "outputs\\d6c4da62-6f9f-4cf0-bad3-2b302eb394d1.jpg",
+      "outputs\\d6c4da62-6f9f-4cf0-bad3-2b302eb394d1_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "large car",
+      "confidence": 0.7980347871780396,
+      "bbox": {
+        "x1": 4.4199323654174805,
+        "y1": 81.72290802001953,
+        "x2": 725.0,
+        "y2": 420.963134765625
+      },
+      "additional_info": {
+        "base_class": "car",
+        "enhanced_name": "large car",
+        "characteristics": [
+          "large vehicle",
+          "sedan",
+          "suv"
+        ],
+        "possible_brands": [
+          "tesla",
+          "audi"
+        ],
+        "details": [
+          "AI Detection confidence: medium",
+          "Relative size in image: large",
+          "Dominant color detected: gray (brightness: 183/255)",
+          "Brand analysis (experimental): Tesla, Audi",
+          "Note: Brand detection is based on visual patterns and may not be accurate",
+          "Visual characteristics: large vehicle, sedan",
+          "Analysis method: Shape geometry, color patterns, and proportions"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            185.8630630188324,
+            180.11193074188176,
+            183.94629304595796
+          ],
+          "brightness": 183.30709560222405
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 2.1268436578171093,
+          "compactness": 0.683011056437059,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.7980347871780396,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.8778382658958436,
+        "scale_consistency": "good",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.8480347871780396,
+        "confidence_adjustments": [
+          0.05
+        ]
+      }
+    }
+  ],
+  "image_width": 725,
+  "image_height": 510,
+  "detection_type": "objects",
+  "processing_time_ms": 1608.2353591918945,
+  "model_name": "YOLO",
+  "timestamp": "2025-10-31T03:49:15.836212",
+  "result_id": "b2995a97-df4e-442e-8e86-30d24e3b6d0e",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 1203222.9093506,
+    "files_created": [
+      "outputs\\b2995a97-df4e-442e-8e86-30d24e3b6d0e.json",
+      "outputs\\b2995a97-df4e-442e-8e86-30d24e3b6d0e.jpg",
+      "outputs\\b2995a97-df4e-442e-8e86-30d24e3b6d0e_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

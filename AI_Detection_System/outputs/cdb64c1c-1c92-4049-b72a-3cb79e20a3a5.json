@@ -1,0 +1,62 @@
+{
+  "detections": [
+    {
+      "class_id": 16,
+      "class_name": "dog",
+      "confidence": 0.7025211453437805,
+      "bbox": {
+        "x1": 160.9339599609375,
+        "y1": 4.797607421875,
+        "x2": 1034.812255859375,
+        "y2": 711.187744140625
+      },
+      "additional_info": {
+        "base_class": "dog",
+        "enhanced_name": "dog",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            59.5418610317187,
+            83.82822995516091,
+            109.82711908787186
+          ],
+          "brightness": 84.39907002491715
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.2362093352192363,
+          "compactness": 0.7766128236011786,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.7025211453437805,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.6954959338903427,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 2084.380865097046,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-07T07:45:14.713684",
+  "result_id": "cdb64c1c-1c92-4049-b72a-3cb79e20a3a5",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 88049.125,
+    "files_created": [
+      "outputs\\cdb64c1c-1c92-4049-b72a-3cb79e20a3a5.json",
+      "outputs\\cdb64c1c-1c92-4049-b72a-3cb79e20a3a5.jpg",
+      "outputs\\cdb64c1c-1c92-4049-b72a-3cb79e20a3a5_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

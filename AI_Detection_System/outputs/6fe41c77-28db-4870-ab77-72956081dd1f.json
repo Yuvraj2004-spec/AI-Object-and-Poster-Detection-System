@@ -1,0 +1,189 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "black large person",
+      "confidence": 0.46690377593040466,
+      "bbox": {
+        "x1": 0.814697265625,
+        "y1": 350.6865234375,
+        "x2": 1168.9951171875,
+        "y2": 711.902587890625
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "black large person",
+        "characteristics": [
+          "clothing fabric",
+          "matte",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 46.7% (low)",
+          "Size Category: large | Aspect Ratio: 3.24",
+          "Primary Color: BLACK",
+          "RGB Values: R:38 G:51 B:58 | Brightness: 50/255",
+          "Material/Surface: clothing fabric, matte",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "black",
+          "rgb_values": [
+            38.69752812204996,
+            51.33585315014429,
+            58.595722713921546
+          ],
+          "brightness": 49.5430346620386
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 3.2354570637119116,
+          "compactness": 0.5660374364371433,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.46690377593040466,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.46223473817110067,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.3669037759304047,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 65,
+      "class_name": "remote",
+      "confidence": 0.4639926254749298,
+      "bbox": {
+        "x1": 637.8448486328125,
+        "y1": 233.86187744140625,
+        "x2": 885.3436279296875,
+        "y2": 315.23431396484375
+      },
+      "additional_info": {
+        "base_class": "remote",
+        "enhanced_name": "remote",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: REMOTE",
+          "Detection Confidence: 46.4% (low)",
+          "Size Category: medium | Aspect Ratio: 3.02",
+          "Primary Color: GRAY",
+          "RGB Values: R:121 G:117 B:115 | Brightness: 118/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.58 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            121.91424556865783,
+            117.41965742131347,
+            115.70856043941723
+          ],
+          "brightness": 118.34748780979618
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 3.024390243902439,
+          "compactness": 0.5842304080566905,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.4639926254749298,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.4175933629274368,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.36399262547492983,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 28,
+      "class_name": "large suitcase",
+      "confidence": 0.37214282155036926,
+      "bbox": {
+        "x1": 98.8836669921875,
+        "y1": 3.9410400390625,
+        "x2": 1101.831787109375,
+        "y2": 710.02001953125
+      },
+      "additional_info": {
+        "base_class": "suitcase",
+        "enhanced_name": "large suitcase",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: SUITCASE",
+          "Detection Confidence: 37.2% (low)",
+          "Size Category: large | Aspect Ratio: 1.42",
+          "Primary Color: GRAY",
+          "RGB Values: R:124 G:116 B:115 | Brightness: 119/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.76 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            124.80224238860671,
+            116.09021869150683,
+            115.91718470794149
+          ],
+          "brightness": 118.93654859601834
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.4186704384724187,
+          "compactness": 0.7618098129827341,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.37214282155036926,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3684213933348656,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.2721428215503693,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 853.3968925476074,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T14:36:45.466377",
+  "result_id": "6fe41c77-28db-4870-ab77-72956081dd1f",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 15056.156,
+    "files_created": [
+      "outputs\\6fe41c77-28db-4870-ab77-72956081dd1f.json",
+      "outputs\\6fe41c77-28db-4870-ab77-72956081dd1f.jpg",
+      "outputs\\6fe41c77-28db-4870-ab77-72956081dd1f_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

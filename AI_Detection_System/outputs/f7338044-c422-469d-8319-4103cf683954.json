@@ -1,0 +1,145 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "vehicle",
+      "confidence": 0.9131302237510681,
+      "bbox": {
+        "x1": 204.31863403320312,
+        "y1": 232.11883544921875,
+        "x2": 916.24609375,
+        "y2": 715.4631958007812
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "vehicle",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            61.85998272166974,
+            55.905031543395864,
+            57.66229699447381
+          ],
+          "brightness": 58.47577041984647
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 1.474120082815735,
+          "compactness": 0.7564594006885157,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.7,
+        "analysis_reliability": "claude_intelligence",
+        "claude_analysis": "Claude reasoning: Basic vehicle characteristics detected",
+        "multi_scale_confidence": 0.9,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 16,
+      "class_name": "dog",
+      "confidence": 0.3739173412322998,
+      "bbox": {
+        "x1": 960.059326171875,
+        "y1": 3.1875,
+        "x2": 1279.156982421875,
+        "y2": 710.6734008789062
+      },
+      "additional_info": {
+        "base_class": "dog",
+        "enhanced_name": "dog",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            78.58834205569897,
+            78.57160440204576,
+            111.95487544000366
+          ],
+          "brightness": 89.7049406325828
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.4512022630834512,
+          "compactness": 0.6726385912629483,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.3739173412322998,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3701781678199768,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.17541392147541046,
+      "bbox": {
+        "x1": 959.8605346679688,
+        "y1": 2.126708984375,
+        "x2": 1279.201904296875,
+        "y2": 706.258056640625
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "person",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            78.95531550652585,
+            78.54283992193314,
+            111.94868010898102
+          ],
+          "brightness": 89.81561184581334
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.45454545454545453,
+          "compactness": 0.6745188473122482,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.17541392147541046,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.1929553136229515,
+        "scale_consistency": "good",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 2466.8822288513184,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T17:43:05.369606",
+  "result_id": "f7338044-c422-469d-8319-4103cf683954",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 37519.781,
+    "files_created": [
+      "outputs\\f7338044-c422-469d-8319-4103cf683954.json",
+      "outputs\\f7338044-c422-469d-8319-4103cf683954.jpg",
+      "outputs\\f7338044-c422-469d-8319-4103cf683954_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

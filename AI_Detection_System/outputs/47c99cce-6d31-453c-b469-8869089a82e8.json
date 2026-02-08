@@ -1,0 +1,553 @@
+{
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "Bmw (85%) blue large car",
+      "confidence": 0.9293310046195984,
+      "bbox": {
+        "x1": 37.15324020385742,
+        "y1": 54.28350067138672,
+        "x2": 1171.4554443359375,
+        "y2": 549.1971435546875
+      },
+      "additional_info": {
+        "base_class": "car",
+        "enhanced_name": "Bmw (85%) blue large car",
+        "characteristics": [
+          "reflective",
+          "large vehicle",
+          "sports car",
+          "coupe",
+          "sports car"
+        ],
+        "possible_brands": [
+          "BMW (85%)",
+          "Audi (15%)"
+        ],
+        "details": [
+          "🎯 Object Type: CAR",
+          "🟢 Detection Confidence: 92.9% (high)",
+          "📐 Size: large | Aspect Ratio: 2.29 (horizontal/wide)",
+          "🎨 Primary Color: BLUE (moderate)",
+          "   RGB: R:114 G:125 B:170 | Brightness: 137/255",
+          "🔬 Material/Surface: reflective",
+          "🏷️ Brand Analysis: BMW (85%) | Audi (15%)",
+          "   ⚠️ Brand detection is experimental - based on visual features only",
+          "✨ Attributes: large vehicle, sports car, coupe, sports car",
+          "⬡ Shape: compact (compactness: 0.66)",
+          "   Pattern: good",
+          "🚗 Vehicle Analysis:"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            114.91191079158693,
+            125.33781266489237,
+            170.39122396981986
+          ],
+          "brightness": 136.88031580876637
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 2.290909090909091,
+          "compactness": 0.6642500956317257,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.9293310046195984,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 1.0,
+        "scale_consistency": "good",
+        "resolution_quality": "high",
+        "original_yolo_class": "car",
+        "corrected_by_automotive_ai": true,
+        "automotive_analysis": {
+          "id": "29930979",
+          "object_type": "vehicle",
+          "brand": "BMW",
+          "model": "3 Series / 5 Series / X3",
+          "variant": "TwinPower Turbo",
+          "body_type": "sports_car",
+          "orientation": "side_view",
+          "color": "metallic blue",
+          "confidence": {
+            "detection": 0.93,
+            "brand": 0.85,
+            "model": 0.75,
+            "variant": 0.7,
+            "color": 0.85,
+            "body_type": 0.85
+          },
+          "distinct_features": [
+            "prominent front grille design",
+            "distinctive side body lines",
+            "complex aerodynamic design"
+          ],
+          "condition": "dusty or textured surface",
+          "environment": "outdoor/street environment",
+          "visual_evidence": [
+            "BMW kidney grille detected",
+            "Distinctive dual grille pattern"
+          ],
+          "alternatives": [
+            {
+              "brand": "Audi",
+              "model": "unknown",
+              "confidence": 0.15
+            }
+          ],
+          "notes": "High certainty; Identified by prominent front grille design, distinctive side body lines. Environment: outdoor/street environment.",
+          "full_specs": {
+            "price": "$35,000-80,000",
+            "engine": "2.0L-3.0L TwinPower Turbo",
+            "horsepower": "255-382 HP",
+            "acceleration": "0-60 mph in 4.8-6.2 seconds",
+            "drivetrain": "RWD/AWD (xDrive)",
+            "features": [
+              "iDrive System",
+              "M Sport Package",
+              "Adaptive Suspension"
+            ]
+          },
+          "technical_specs": {
+            "estimated_engine": "Inline-6 Twin-Turbo or V8 Twin-Turbo",
+            "estimated_horsepower": "400-600+ HP",
+            "estimated_displacement": "3.0L - 4.4L",
+            "estimated_performance_tier": "High Performance (M Series)",
+            "drivetrain": "RWD or AWD (xDrive)",
+            "visual_performance_indicators": []
+          }
+        },
+        "market_price": "₹1.45 Cr",
+        "cardekho_vehicle": "BMW iX 2025",
+        "market_source": "CarDekho.com (Indian Market)",
+        "adjusted_confidence": 0.95,
+        "confidence_adjustments": [
+          0.05
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 2,
+      "class_name": "Sports Car (70%) blue car",
+      "confidence": 0.8369705080986023,
+      "bbox": {
+        "x1": 612.4913940429688,
+        "y1": 16.341611862182617,
+        "x2": 824.6402587890625,
+        "y2": 88.5486068725586
+      },
+      "additional_info": {
+        "base_class": "car",
+        "enhanced_name": "Sports Car (70%) blue car",
+        "characteristics": [
+          "reflective",
+          "compact car",
+          "sports car",
+          "coupe",
+          "sports car"
+        ],
+        "possible_brands": [
+          "Sports Car (70%)",
+          "McLaren (30%)",
+          "Ferrari (30%)"
+        ],
+        "details": [
+          "🎯 Object Type: CAR",
+          "🟢 Detection Confidence: 83.7% (high)",
+          "📐 Size: medium | Aspect Ratio: 2.94 (horizontal/wide)",
+          "🎨 Primary Color: BLUE (dark)",
+          "   RGB: R:51 G:44 B:94 | Brightness: 63/255",
+          "🔬 Material/Surface: reflective",
+          "🏷️ Brand Analysis: Sports Car (70%) | McLaren (30%) | Ferrari (30%)",
+          "   ⚠️ Brand detection is experimental - based on visual features only",
+          "✨ Attributes: compact car, sports car, coupe, sports car",
+          "⬡ Shape: elongated (compactness: 0.59)",
+          "   Pattern: good",
+          "🚗 Vehicle Analysis:"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            51.35762104341265,
+            44.87781554782375,
+            94.19177725973395
+          ],
+          "brightness": 63.475737950323456
+        },
+        "size_category": "medium",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 2.9444444444444446,
+          "compactness": 0.5918238461776154,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.8369705080986023,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.8369705080986023,
+        "scale_consistency": "good",
+        "resolution_quality": "medium",
+        "original_yolo_class": "car",
+        "corrected_by_automotive_ai": true,
+        "automotive_analysis": {
+          "id": "46e5c491",
+          "object_type": "vehicle",
+          "brand": "Sports Car",
+          "model": "Model estimation requires more detailed analysis",
+          "variant": "Variant identification needs specific features",
+          "body_type": "sports_car",
+          "orientation": "side_view",
+          "color": "metallic blue",
+          "confidence": {
+            "detection": 0.84,
+            "brand": 0.7,
+            "model": 0.3,
+            "variant": 0.2,
+            "color": 0.85,
+            "body_type": 0.95
+          },
+          "distinct_features": [
+            "prominent front grille design",
+            "distinctive side body lines",
+            "complex aerodynamic design"
+          ],
+          "condition": "dusty or textured surface",
+          "environment": "outdoor/street environment",
+          "visual_evidence": [
+            "Sports car proportions detected",
+            "Color: metallic blue"
+          ],
+          "alternatives": [
+            {
+              "brand": "McLaren",
+              "model": "unknown",
+              "confidence": 0.3
+            },
+            {
+              "brand": "Ferrari",
+              "model": "unknown",
+              "confidence": 0.3
+            },
+            {
+              "brand": "Lamborghini",
+              "model": "unknown",
+              "confidence": 0.3
+            }
+          ],
+          "notes": "Moderate certainty; Identified by prominent front grille design, distinctive side body lines. Environment: outdoor/street environment.",
+          "technical_specs": {
+            "estimated_engine": "Unknown",
+            "estimated_horsepower": "150-250 HP",
+            "estimated_displacement": "Unknown",
+            "estimated_performance_tier": "Mainstream",
+            "drivetrain": "Unknown",
+            "visual_performance_indicators": []
+          }
+        },
+        "adjusted_confidence": 0.8869705080986023,
+        "confidence_adjustments": [
+          0.05
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "orange car",
+      "confidence": 0.20995791256427765,
+      "bbox": {
+        "x1": 16.24251365661621,
+        "y1": 0.0,
+        "x2": 36.945518493652344,
+        "y2": 36.27279281616211
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "orange car",
+        "characteristics": [
+          "reflective",
+          "compact car",
+          "suv",
+          "sports car",
+          "coupe"
+        ],
+        "possible_brands": [
+          "American SUV (Ford/Chevrolet/Jeep) (70%)",
+          "Ford (30%)",
+          "Chevrolet (25%)"
+        ],
+        "details": [
+          "🎯 Object Type: CAR",
+          "🟠 Detection Confidence: 21.0% (low)",
+          "📐 Size: very_small | Aspect Ratio: 0.56 (vertical/tall)",
+          "🎨 Primary Color: ORANGE (moderate)",
+          "   RGB: R:183 G:138 B:115 | Brightness: 146/255",
+          "🔬 Material/Surface: reflective",
+          "🏷️ Brand Analysis: American SUV (Ford/Chevrolet/Jeep) (70%) | Ford (30%) | Chevrolet (25%)",
+          "   ⚠️ Brand detection is experimental - based on visual features only",
+          "✨ Attributes: compact car, suv, sports car, coupe",
+          "⬡ Shape: compact (compactness: 0.72)",
+          "   Pattern: good",
+          "🚗 Vehicle Analysis:"
+        ],
+        "color_analysis": {
+          "dominant_color": "orange",
+          "rgb_values": [
+            183.07298210600376,
+            138.12403059356788,
+            115.60387535326518
+          ],
+          "brightness": 145.6002960176123
+        },
+        "size_category": "very_small",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.5555555555555556,
+          "compactness": 0.7164468843063143,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.20995791256427765,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.16796633005142214,
+        "scale_consistency": "good",
+        "resolution_quality": "low",
+        "original_yolo_class": "person",
+        "corrected_by_automotive_ai": true,
+        "automotive_analysis": {
+          "id": "eb070b50",
+          "object_type": "vehicle",
+          "brand": "American SUV (Ford/Chevrolet/Jeep)",
+          "model": "SUV / Pickup / Muscle Car",
+          "variant": "V6/V8 Power",
+          "body_type": "suv",
+          "orientation": "front_view",
+          "color": "metallic red",
+          "confidence": {
+            "detection": 0.21,
+            "brand": 0.7,
+            "model": 0.65,
+            "variant": 0.6,
+            "color": 0.85,
+            "body_type": 0.65
+          },
+          "distinct_features": [
+            "prominent front grille design",
+            "distinctive side body lines",
+            "complex aerodynamic design"
+          ],
+          "condition": "dusty or textured surface",
+          "environment": "outdoor/street environment",
+          "visual_evidence": [
+            "American SUV proportions",
+            "Robust design language"
+          ],
+          "alternatives": [
+            {
+              "brand": "Ford",
+              "model": "Explorer/Edge",
+              "confidence": 0.3
+            },
+            {
+              "brand": "Chevrolet",
+              "model": "Tahoe/Suburban",
+              "confidence": 0.25
+            },
+            {
+              "brand": "Jeep",
+              "model": "Grand Cherokee",
+              "confidence": 0.25
+            }
+          ],
+          "notes": "Moderate certainty; Identified by prominent front grille design, distinctive side body lines. Environment: outdoor/street environment.",
+          "full_specs": {
+            "price": "$30,000-70,000",
+            "engine": "3.5L V6 / 5.0L-6.2L V8",
+            "horsepower": "280-650 HP",
+            "acceleration": "0-60 mph in 4.0-7.5 seconds",
+            "drivetrain": "RWD/AWD/4WD",
+            "features": [
+              "Towing Capacity",
+              "Spacious Interior",
+              "American Muscle"
+            ]
+          },
+          "technical_specs": {
+            "estimated_engine": "Unknown",
+            "estimated_horsepower": "150-250 HP",
+            "estimated_displacement": "Unknown",
+            "estimated_performance_tier": "Mainstream",
+            "drivetrain": "Unknown",
+            "visual_performance_indicators": []
+          }
+        },
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          0.05,
+          -0.15,
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "car",
+      "confidence": 0.199324831366539,
+      "bbox": {
+        "x1": 27.490684509277344,
+        "y1": 0.0,
+        "x2": 55.9879035949707,
+        "y2": 34.586544036865234
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "car",
+        "characteristics": [
+          "reflective",
+          "compact car",
+          "suv",
+          "sports car",
+          "coupe"
+        ],
+        "possible_brands": [
+          "American SUV (Ford/Chevrolet/Jeep) (70%)",
+          "Ford (30%)",
+          "Chevrolet (25%)"
+        ],
+        "details": [
+          "🎯 Object Type: CAR",
+          "🟠 Detection Confidence: 19.9% (low)",
+          "📐 Size: very_small | Aspect Ratio: 0.82 (balanced)",
+          "🎨 Primary Color: GRAY (dark)",
+          "   RGB: R:66 G:58 B:55 | Brightness: 60/255",
+          "🔬 Material/Surface: reflective",
+          "🏷️ Brand Analysis: American SUV (Ford/Chevrolet/Jeep) (70%) | Ford (30%) | Chevrolet (25%)",
+          "   ⚠️ Brand detection is experimental - based on visual features only",
+          "✨ Attributes: compact car, suv, sports car, coupe",
+          "⬡ Shape: compact (compactness: 0.78)",
+          "   Pattern: uncertain",
+          "🚗 Vehicle Analysis:"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            66.72743477599113,
+            58.08176861684143,
+            55.846961539449296
+          ],
+          "brightness": 60.218721644093954
+        },
+        "size_category": "very_small",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.8235294117647058,
+          "compactness": 0.7775441817634738,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.199324831366539,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.1435138785839081,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "low",
+        "original_yolo_class": "person",
+        "corrected_by_automotive_ai": true,
+        "automotive_analysis": {
+          "id": "4f5d185f",
+          "object_type": "vehicle",
+          "brand": "American SUV (Ford/Chevrolet/Jeep)",
+          "model": "SUV / Pickup / Muscle Car",
+          "variant": "V6/V8 Power",
+          "body_type": "suv",
+          "orientation": "front_view",
+          "color": "custom color",
+          "confidence": {
+            "detection": 0.2,
+            "brand": 0.7,
+            "model": 0.65,
+            "variant": 0.6,
+            "color": 0.5,
+            "body_type": 0.65
+          },
+          "distinct_features": [
+            "prominent front grille design",
+            "distinctive side body lines",
+            "complex aerodynamic design"
+          ],
+          "condition": "dusty or textured surface",
+          "environment": "outdoor/street environment",
+          "visual_evidence": [
+            "American SUV proportions",
+            "Robust design language"
+          ],
+          "alternatives": [
+            {
+              "brand": "Ford",
+              "model": "Explorer/Edge",
+              "confidence": 0.3
+            },
+            {
+              "brand": "Chevrolet",
+              "model": "Tahoe/Suburban",
+              "confidence": 0.25
+            },
+            {
+              "brand": "Jeep",
+              "model": "Grand Cherokee",
+              "confidence": 0.25
+            }
+          ],
+          "notes": "Moderate certainty; Identified by prominent front grille design, distinctive side body lines. Environment: outdoor/street environment.",
+          "full_specs": {
+            "price": "$30,000-70,000",
+            "engine": "3.5L V6 / 5.0L-6.2L V8",
+            "horsepower": "280-650 HP",
+            "acceleration": "0-60 mph in 4.0-7.5 seconds",
+            "drivetrain": "RWD/AWD/4WD",
+            "features": [
+              "Towing Capacity",
+              "Spacious Interior",
+              "American Muscle"
+            ]
+          },
+          "technical_specs": {
+            "estimated_engine": "Unknown",
+            "estimated_horsepower": "150-250 HP",
+            "estimated_displacement": "Unknown",
+            "estimated_performance_tier": "Mainstream",
+            "drivetrain": "Unknown",
+            "visual_performance_indicators": []
+          }
+        },
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1,
+          -0.15,
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1200,
+  "image_height": 596,
+  "detection_type": "objects",
+  "processing_time_ms": 12805.51791191101,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T15:53:44.637825",
+  "result_id": "47c99cce-6d31-453c-b469-8869089a82e8",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 30963.328,
+    "files_created": [
+      "outputs\\47c99cce-6d31-453c-b469-8869089a82e8.json",
+      "outputs\\47c99cce-6d31-453c-b469-8869089a82e8.jpg",
+      "outputs\\47c99cce-6d31-453c-b469-8869089a82e8_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

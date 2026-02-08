@@ -1,0 +1,15 @@
+{
+  "detection_id": "9db8dc2c-916c-4144-9fbe-3a0cb8b9fd75",
+  "timestamp": "2025-11-05T13:26:55.754017",
+  "image_shape": [
+    510,
+    725
+  ],
+  "detections": [],
+  "statistics": {
+    "total_detections": 0,
+    "avg_confidence": 0,
+    "class_counts": {},
+    "processing_time_ms": 1514.6925449371338
+  }
+}

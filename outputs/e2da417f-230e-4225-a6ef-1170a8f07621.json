@@ -1,0 +1,52 @@
+{
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "large car",
+      "confidence": 0.8973802328109741,
+      "bbox": {
+        "x1": 114.0765609741211,
+        "y1": 269.9905090332031,
+        "x2": 1404.1866455078125,
+        "y2": 671.891845703125
+      },
+      "additional_info": {
+        "base_class": "car",
+        "enhanced_name": "large car",
+        "characteristics": [
+          "large vehicle",
+          "sedan",
+          "suv"
+        ],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: high",
+          "Relative size in image: large",
+          "Dominant color detected: gray (brightness: 95/255)",
+          "Brand identification: Not determined from visual features",
+          "Visual characteristics: large vehicle, sedan",
+          "Analysis method: Shape geometry, color patterns, and proportions",
+          "Suggestion: Brand logos or text would improve identification"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            97.93402560839215,
+            96.60089667939373,
+            90.98000694203401
+          ],
+          "brightness": 95.17164307660664
+        },
+        "size_category": "large",
+        "confidence_level": "high"
+      }
+    }
+  ],
+  "image_width": 1500,
+  "image_height": 844,
+  "detection_type": "objects",
+  "processing_time_ms": 556.1110973358154,
+  "model_name": "YOLO",
+  "timestamp": "2025-09-30T04:54:24.309006",
+  "result_id": "e2da417f-230e-4225-a6ef-1170a8f07621"
+}

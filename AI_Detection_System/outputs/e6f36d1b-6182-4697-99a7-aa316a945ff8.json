@@ -1,0 +1,150 @@
+{
+  "detections": [
+    {
+      "class_id": 67,
+      "class_name": "green large cell phone",
+      "confidence": 0.4059830904006958,
+      "bbox": {
+        "x1": 416.60272216796875,
+        "y1": 149.42990112304688,
+        "x2": 661.7021484375,
+        "y2": 460.95977783203125
+      },
+      "additional_info": {
+        "base_class": "cell phone",
+        "enhanced_name": "green large cell phone",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: CELL PHONE",
+          "🟠 Detection Confidence: 40.6% (low)",
+          "📐 Size: large | Aspect Ratio: 0.79 (balanced)",
+          "🎨 Primary Color: GREEN (moderate)",
+          "   RGB: R:122 G:175 B:131 | Brightness: 143/255",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "📝 Text Detected: \"AIMODEL TRAINING YoLOvsa (Reakine) EiickentDet-DO ...\" (37% confidence)",
+          "⬡ Shape: compact (compactness: 0.77)",
+          "   Pattern: uncertain",
+          "📱 Analysis: Device dimensions, screen ratio, color scheme",
+          "💡 Precision Tip: Apple, Samsung, Google logos aid identification"
+        ],
+        "color_analysis": {
+          "dominant_color": "green",
+          "rgb_values": [
+            122.01759233475909,
+            175.9966767659271,
+            131.89183116362312
+          ],
+          "brightness": 143.30203342143645
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.7877813504823151,
+          "compactness": 0.7742511577028632,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.4059830904006958,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.4019232594966889,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "ocr_text": {
+          "detected": true,
+          "text": "AIMODEL TRAINING YoLOvsa (Reakine) EiickentDet-DO IBalencel} EfidenDet-DO (kns) MobleNetv3-'SSD IEd;Moblla TRANING aoorTHM Transter Lesnil BYALUAYON NEURIC S IAPFrectsk Rec-lL, F-8arei",
+          "language": "en",
+          "confidence": 0.3738935699254456,
+          "word_count": 13,
+          "error": null
+        },
+        "adjusted_confidence": 0.3059830904006958,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 73,
+      "class_name": "large book",
+      "confidence": 0.3311634659767151,
+      "bbox": {
+        "x1": 3.6234235763549805,
+        "y1": 137.42623901367188,
+        "x2": 335.0225830078125,
+        "y2": 441.90679931640625
+      },
+      "additional_info": {
+        "base_class": "book",
+        "enhanced_name": "large book",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: BOOK",
+          "🟠 Detection Confidence: 33.1% (low)",
+          "📐 Size: large | Aspect Ratio: 1.09 (balanced)",
+          "🎨 Primary Color: GRAY (bright)",
+          "   RGB: R:169 G:163 B:144 | Brightness: 159/255",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "📝 Text Detected: \"DATASET CREATION & DATA INTAKE PREPPOFSSING 1. Ima...\" (58% confidence)",
+          "⬡ Shape: compact (compactness: 0.78)",
+          "   Pattern: uncertain",
+          "🤖 Analysis: AI pattern recognition with multi-scale feature extraction"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            169.25753268626872,
+            163.80053685185752,
+            144.98987237234473
+          ],
+          "brightness": 159.349313970157
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.0921052631578947,
+          "compactness": 0.7838662739366525,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.3311634659767151,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.32785183131694795,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "ocr_text": {
+          "detected": true,
+          "text": "DATASET CREATION & DATA INTAKE PREPPOFSSING 1. Image Colection (Pesters; Olects} Maeual Amstetion (Bunding Bee [ Labe Dets ugumiatian (Fp, Selle RRotate) wlmagesMideos Resizing & Nenmiation Giadndd",
+          "language": "en",
+          "confidence": 0.5758088709267245,
+          "word_count": 10,
+          "error": null
+        },
+        "adjusted_confidence": 0.23116346597671508,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 951,
+  "image_height": 536,
+  "detection_type": "objects",
+  "processing_time_ms": 7015.9430503845215,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T21:18:53.464617",
+  "result_id": "e6f36d1b-6182-4697-99a7-aa316a945ff8",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 39184.156,
+    "files_created": [
+      "outputs\\e6f36d1b-6182-4697-99a7-aa316a945ff8.json",
+      "outputs\\e6f36d1b-6182-4697-99a7-aa316a945ff8.jpg",
+      "outputs\\e6f36d1b-6182-4697-99a7-aa316a945ff8_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

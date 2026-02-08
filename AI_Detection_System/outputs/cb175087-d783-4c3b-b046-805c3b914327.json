@@ -1,0 +1,35 @@
+{
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6227220892906189,
+      "bbox": {
+        "x1": 12.344088554382324,
+        "y1": 80.27494812011719,
+        "x2": 725.0,
+        "y2": 421.9200439453125
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    }
+  ],
+  "image_width": 725,
+  "image_height": 510,
+  "detection_type": "objects",
+  "processing_time_ms": 194.4437026977539,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T08:37:38.719742",
+  "result_id": "cb175087-d783-4c3b-b046-805c3b914327",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 126378.1607977,
+    "files_created": [
+      "outputs\\cb175087-d783-4c3b-b046-805c3b914327.json",
+      "outputs\\cb175087-d783-4c3b-b046-805c3b914327.jpg",
+      "outputs\\cb175087-d783-4c3b-b046-805c3b914327_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

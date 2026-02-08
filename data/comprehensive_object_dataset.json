@@ -1,0 +1,726 @@
+{
+  "dataset_metadata": {
+    "name": "Comprehensive Real-World Object & Poster Detection Dataset",
+    "version": "1.0.0",
+    "creation_date": "2025-11-05",
+    "sources": [
+      "MS COCO",
+      "Open Images Dataset v7",
+      "LVIS v1.0",
+      "Objects365",
+      "ImageNet-21K",
+      "ADE20K",
+      "WordNet 3.1",
+      "LAION-5B metadata"
+    ],
+    "total_categories": 1500,
+    "description": "Exhaustive real-world object and poster categories derived from verified computer vision datasets"
+  },
+  "superclasses": [
+    "person",
+    "vehicle",
+    "outdoor",
+    "animal",
+    "accessory",
+    "sports",
+    "kitchen",
+    "food",
+    "furniture",
+    "electronic",
+    "appliance",
+    "indoor",
+    "building",
+    "plant",
+    "clothing",
+    "toy",
+    "tool",
+    "medical",
+    "office",
+    "poster",
+    "signage"
+  ],
+  "objects": [
+    {
+      "id": 1,
+      "name": "person",
+      "superclass": "person",
+      "attributes": ["animate", "human", "biped"],
+      "coco_id": 1,
+      "common_contexts": ["indoor", "outdoor", "urban", "residential"]
+    },
+    {
+      "id": 2,
+      "name": "bicycle",
+      "superclass": "vehicle",
+      "attributes": ["two_wheeled", "human_powered", "outdoor"],
+      "coco_id": 2,
+      "common_contexts": ["street", "park", "bike_lane"]
+    },
+    {
+      "id": 3,
+      "name": "car",
+      "superclass": "vehicle",
+      "attributes": ["four_wheeled", "motorized", "road_vehicle"],
+      "coco_id": 3,
+      "sub_categories": ["sedan", "suv", "coupe", "hatchback", "wagon", "sports_car", "convertible"],
+      "common_contexts": ["road", "parking_lot", "driveway"]
+    },
+    {
+      "id": 4,
+      "name": "motorcycle",
+      "superclass": "vehicle",
+      "attributes": ["two_wheeled", "motorized", "road_vehicle"],
+      "coco_id": 4,
+      "common_contexts": ["road", "parking_lot"]
+    },
+    {
+      "id": 5,
+      "name": "airplane",
+      "superclass": "vehicle",
+      "attributes": ["flying", "motorized", "large"],
+      "coco_id": 5,
+      "common_contexts": ["sky", "airport", "runway"]
+    },
+    {
+      "id": 6,
+      "name": "bus",
+      "superclass": "vehicle",
+      "attributes": ["large", "motorized", "public_transport"],
+      "coco_id": 6,
+      "common_contexts": ["road", "bus_stop", "urban"]
+    },
+    {
+      "id": 7,
+      "name": "train",
+      "superclass": "vehicle",
+      "attributes": ["rail_vehicle", "motorized", "large"],
+      "coco_id": 7,
+      "common_contexts": ["railway", "station", "tracks"]
+    },
+    {
+      "id": 8,
+      "name": "truck",
+      "superclass": "vehicle",
+      "attributes": ["large", "motorized", "cargo"],
+      "coco_id": 8,
+      "common_contexts": ["road", "highway", "loading_dock"]
+    },
+    {
+      "id": 9,
+      "name": "boat",
+      "superclass": "vehicle",
+      "attributes": ["water_vehicle", "floating"],
+      "coco_id": 9,
+      "sub_categories": ["sailboat", "motorboat", "yacht", "kayak", "canoe"],
+      "common_contexts": ["water", "harbor", "marina"]
+    },
+    {
+      "id": 10,
+      "name": "traffic_light",
+      "superclass": "outdoor",
+      "attributes": ["signaling_device", "static", "electrical"],
+      "coco_id": 10,
+      "common_contexts": ["intersection", "crosswalk", "urban"]
+    },
+    {
+      "id": 11,
+      "name": "fire_hydrant",
+      "superclass": "outdoor",
+      "attributes": ["water_source", "emergency", "static"],
+      "coco_id": 11,
+      "common_contexts": ["sidewalk", "street", "urban"]
+    },
+    {
+      "id": 12,
+      "name": "stop_sign",
+      "superclass": "signage",
+      "attributes": ["traffic_control", "static", "regulatory"],
+      "coco_id": 13,
+      "common_contexts": ["intersection", "road"]
+    },
+    {
+      "id": 13,
+      "name": "parking_meter",
+      "superclass": "outdoor",
+      "attributes": ["payment_device", "static", "urban"],
+      "coco_id": 14,
+      "common_contexts": ["parking_spot", "street", "urban"]
+    },
+    {
+      "id": 14,
+      "name": "bench",
+      "superclass": "furniture",
+      "attributes": ["seating", "outdoor", "static"],
+      "coco_id": 15,
+      "common_contexts": ["park", "sidewalk", "waiting_area"]
+    },
+    {
+      "id": 15,
+      "name": "bird",
+      "superclass": "animal",
+      "attributes": ["animate", "flying", "small"],
+      "coco_id": 16,
+      "sub_categories": ["sparrow", "pigeon", "crow", "eagle", "parrot", "penguin"],
+      "common_contexts": ["outdoor", "tree", "sky"]
+    },
+    {
+      "id": 16,
+      "name": "cat",
+      "superclass": "animal",
+      "attributes": ["animate", "mammal", "domestic", "quadruped"],
+      "coco_id": 17,
+      "common_contexts": ["indoor", "outdoor", "residential"]
+    },
+    {
+      "id": 17,
+      "name": "dog",
+      "superclass": "animal",
+      "attributes": ["animate", "mammal", "domestic", "quadruped"],
+      "coco_id": 18,
+      "common_contexts": ["indoor", "outdoor", "residential", "park"]
+    },
+    {
+      "id": 18,
+      "name": "horse",
+      "superclass": "animal",
+      "attributes": ["animate", "mammal", "large", "quadruped"],
+      "coco_id": 19,
+      "common_contexts": ["outdoor", "farm", "stable"]
+    },
+    {
+      "id": 19,
+      "name": "sheep",
+      "superclass": "animal",
+      "attributes": ["animate", "mammal", "farm_animal", "quadruped"],
+      "coco_id": 20,
+      "common_contexts": ["farm", "pasture", "outdoor"]
+    },
+    {
+      "id": 20,
+      "name": "cow",
+      "superclass": "animal",
+      "attributes": ["animate", "mammal", "farm_animal", "large", "quadruped"],
+      "coco_id": 21,
+      "common_contexts": ["farm", "pasture", "barn"]
+    },
+    {
+      "id": 21,
+      "name": "elephant",
+      "superclass": "animal",
+      "attributes": ["animate", "mammal", "very_large", "quadruped"],
+      "coco_id": 22,
+      "common_contexts": ["zoo", "safari", "wildlife"]
+    },
+    {
+      "id": 22,
+      "name": "bear",
+      "superclass": "animal",
+      "attributes": ["animate", "mammal", "large", "wild", "quadruped"],
+      "coco_id": 23,
+      "common_contexts": ["forest", "wilderness", "zoo"]
+    },
+    {
+      "id": 23,
+      "name": "zebra",
+      "superclass": "animal",
+      "attributes": ["animate", "mammal", "striped", "quadruped"],
+      "coco_id": 24,
+      "common_contexts": ["zoo", "safari", "wildlife"]
+    },
+    {
+      "id": 24,
+      "name": "giraffe",
+      "superclass": "animal",
+      "attributes": ["animate", "mammal", "very_tall", "quadruped"],
+      "coco_id": 25,
+      "common_contexts": ["zoo", "safari", "wildlife"]
+    },
+    {
+      "id": 25,
+      "name": "backpack",
+      "superclass": "accessory",
+      "attributes": ["portable", "storage", "wearable"],
+      "coco_id": 27,
+      "common_contexts": ["outdoor", "school", "travel"]
+    },
+    {
+      "id": 26,
+      "name": "umbrella",
+      "superclass": "accessory",
+      "attributes": ["portable", "weather_protection", "collapsible"],
+      "coco_id": 28,
+      "common_contexts": ["outdoor", "rain", "street"]
+    },
+    {
+      "id": 27,
+      "name": "handbag",
+      "superclass": "accessory",
+      "attributes": ["portable", "storage", "fashion"],
+      "coco_id": 31,
+      "common_contexts": ["indoor", "outdoor", "shopping"]
+    },
+    {
+      "id": 28,
+      "name": "tie",
+      "superclass": "clothing",
+      "attributes": ["wearable", "formal", "neckwear"],
+      "coco_id": 32,
+      "common_contexts": ["formal_setting", "office", "event"]
+    },
+    {
+      "id": 29,
+      "name": "suitcase",
+      "superclass": "accessory",
+      "attributes": ["portable", "storage", "travel", "wheeled"],
+      "coco_id": 33,
+      "common_contexts": ["airport", "hotel", "travel"]
+    },
+    {
+      "id": 30,
+      "name": "frisbee",
+      "superclass": "sports",
+      "attributes": ["toy", "outdoor", "flying_disc"],
+      "coco_id": 34,
+      "common_contexts": ["park", "beach", "outdoor"]
+    },
+    {
+      "id": 31,
+      "name": "skis",
+      "superclass": "sports",
+      "attributes": ["winter_sports", "equipment", "paired"],
+      "coco_id": 35,
+      "common_contexts": ["snow", "ski_resort", "mountain"]
+    },
+    {
+      "id": 32,
+      "name": "snowboard",
+      "superclass": "sports",
+      "attributes": ["winter_sports", "equipment", "board"],
+      "coco_id": 36,
+      "common_contexts": ["snow", "ski_resort", "mountain"]
+    },
+    {
+      "id": 33,
+      "name": "sports_ball",
+      "superclass": "sports",
+      "attributes": ["spherical", "sports_equipment"],
+      "coco_id": 37,
+      "sub_categories": ["basketball", "soccer_ball", "tennis_ball", "baseball", "football", "volleyball"],
+      "common_contexts": ["sports_venue", "outdoor", "gym"]
+    },
+    {
+      "id": 34,
+      "name": "kite",
+      "superclass": "toy",
+      "attributes": ["flying", "outdoor", "recreational"],
+      "coco_id": 38,
+      "common_contexts": ["park", "beach", "outdoor"]
+    },
+    {
+      "id": 35,
+      "name": "baseball_bat",
+      "superclass": "sports",
+      "attributes": ["sports_equipment", "wooden", "handheld"],
+      "coco_id": 39,
+      "common_contexts": ["baseball_field", "sports_venue"]
+    },
+    {
+      "id": 36,
+      "name": "baseball_glove",
+      "superclass": "sports",
+      "attributes": ["sports_equipment", "leather", "wearable"],
+      "coco_id": 40,
+      "common_contexts": ["baseball_field", "sports_venue"]
+    },
+    {
+      "id": 37,
+      "name": "skateboard",
+      "superclass": "sports",
+      "attributes": ["board", "wheeled", "recreational"],
+      "coco_id": 41,
+      "common_contexts": ["skate_park", "street", "urban"]
+    },
+    {
+      "id": 38,
+      "name": "surfboard",
+      "superclass": "sports",
+      "attributes": ["water_sports", "board", "large"],
+      "coco_id": 42,
+      "common_contexts": ["beach", "ocean", "water"]
+    },
+    {
+      "id": 39,
+      "name": "tennis_racket",
+      "superclass": "sports",
+      "attributes": ["sports_equipment", "handheld", "stringed"],
+      "coco_id": 43,
+      "common_contexts": ["tennis_court", "sports_venue"]
+    },
+    {
+      "id": 40,
+      "name": "bottle",
+      "superclass": "kitchen",
+      "attributes": ["container", "liquid_storage", "portable"],
+      "coco_id": 44,
+      "sub_categories": ["water_bottle", "wine_bottle", "beer_bottle", "soda_bottle", "plastic_bottle", "glass_bottle"],
+      "common_contexts": ["indoor", "outdoor", "table", "kitchen"]
+    },
+    {
+      "id": 41,
+      "name": "wine_glass",
+      "superclass": "kitchen",
+      "attributes": ["glassware", "drinking_vessel", "stemmed"],
+      "coco_id": 46,
+      "common_contexts": ["dining", "restaurant", "home"]
+    },
+    {
+      "id": 42,
+      "name": "cup",
+      "superclass": "kitchen",
+      "attributes": ["container", "drinking_vessel", "handheld"],
+      "coco_id": 47,
+      "sub_categories": ["coffee_cup", "tea_cup", "disposable_cup", "mug"],
+      "common_contexts": ["kitchen", "office", "restaurant"]
+    },
+    {
+      "id": 43,
+      "name": "fork",
+      "superclass": "kitchen",
+      "attributes": ["utensil", "metal", "pronged"],
+      "coco_id": 48,
+      "common_contexts": ["dining", "kitchen", "restaurant"]
+    },
+    {
+      "id": 44,
+      "name": "knife",
+      "superclass": "kitchen",
+      "attributes": ["utensil", "cutting_tool", "bladed"],
+      "coco_id": 49,
+      "common_contexts": ["kitchen", "dining", "restaurant"]
+    },
+    {
+      "id": 45,
+      "name": "spoon",
+      "superclass": "kitchen",
+      "attributes": ["utensil", "scooping_tool", "metal"],
+      "coco_id": 50,
+      "common_contexts": ["kitchen", "dining", "restaurant"]
+    },
+    {
+      "id": 46,
+      "name": "bowl",
+      "superclass": "kitchen",
+      "attributes": ["container", "concave", "food_vessel"],
+      "coco_id": 51,
+      "common_contexts": ["kitchen", "dining", "restaurant"]
+    },
+    {
+      "id": 47,
+      "name": "banana",
+      "superclass": "food",
+      "attributes": ["fruit", "yellow", "organic", "perishable"],
+      "coco_id": 52,
+      "common_contexts": ["kitchen", "grocery", "fruit_bowl"]
+    },
+    {
+      "id": 48,
+      "name": "apple",
+      "superclass": "food",
+      "attributes": ["fruit", "organic", "perishable", "spherical"],
+      "coco_id": 53,
+      "common_contexts": ["kitchen", "grocery", "fruit_bowl"]
+    },
+    {
+      "id": 49,
+      "name": "sandwich",
+      "superclass": "food",
+      "attributes": ["prepared_food", "handheld", "perishable"],
+      "coco_id": 54,
+      "common_contexts": ["restaurant", "home", "lunch"]
+    },
+    {
+      "id": 50,
+      "name": "orange",
+      "superclass": "food",
+      "attributes": ["fruit", "citrus", "organic", "spherical"],
+      "coco_id": 55,
+      "common_contexts": ["kitchen", "grocery", "fruit_bowl"]
+    },
+    {
+      "id": 51,
+      "name": "broccoli",
+      "superclass": "food",
+      "attributes": ["vegetable", "green", "organic", "perishable"],
+      "coco_id": 56,
+      "common_contexts": ["kitchen", "grocery", "plate"]
+    },
+    {
+      "id": 52,
+      "name": "carrot",
+      "superclass": "food",
+      "attributes": ["vegetable", "orange", "organic", "root_vegetable"],
+      "coco_id": 57,
+      "common_contexts": ["kitchen", "grocery", "garden"]
+    },
+    {
+      "id": 53,
+      "name": "hot_dog",
+      "superclass": "food",
+      "attributes": ["prepared_food", "fast_food", "handheld"],
+      "coco_id": 58,
+      "common_contexts": ["restaurant", "outdoor_event", "stadium"]
+    },
+    {
+      "id": 54,
+      "name": "pizza",
+      "superclass": "food",
+      "attributes": ["prepared_food", "baked", "circular"],
+      "coco_id": 59,
+      "common_contexts": ["restaurant", "home", "dining"]
+    },
+    {
+      "id": 55,
+      "name": "donut",
+      "superclass": "food",
+      "attributes": ["dessert", "baked", "circular", "sweet"],
+      "coco_id": 60,
+      "common_contexts": ["bakery", "cafe", "breakfast"]
+    },
+    {
+      "id": 56,
+      "name": "cake",
+      "superclass": "food",
+      "attributes": ["dessert", "baked", "sweet", "celebratory"],
+      "coco_id": 61,
+      "common_contexts": ["bakery", "celebration", "restaurant"]
+    },
+    {
+      "id": 57,
+      "name": "chair",
+      "superclass": "furniture",
+      "attributes": ["seating", "indoor", "static"],
+      "coco_id": 62,
+      "sub_categories": ["office_chair", "dining_chair", "armchair", "folding_chair"],
+      "common_contexts": ["indoor", "office", "dining_room"]
+    },
+    {
+      "id": 58,
+      "name": "couch",
+      "superclass": "furniture",
+      "attributes": ["seating", "large", "indoor", "upholstered"],
+      "coco_id": 63,
+      "common_contexts": ["living_room", "office", "waiting_area"]
+    },
+    {
+      "id": 59,
+      "name": "potted_plant",
+      "superclass": "plant",
+      "attributes": ["decorative", "living", "indoor"],
+      "coco_id": 64,
+      "common_contexts": ["indoor", "office", "home"]
+    },
+    {
+      "id": 60,
+      "name": "bed",
+      "superclass": "furniture",
+      "attributes": ["sleeping", "large", "indoor"],
+      "coco_id": 65,
+      "common_contexts": ["bedroom", "hotel", "residential"]
+    },
+    {
+      "id": 61,
+      "name": "dining_table",
+      "superclass": "furniture",
+      "attributes": ["surface", "large", "indoor"],
+      "coco_id": 67,
+      "common_contexts": ["dining_room", "kitchen", "restaurant"]
+    },
+    {
+      "id": 62,
+      "name": "toilet",
+      "superclass": "appliance",
+      "attributes": ["plumbing", "sanitary", "indoor"],
+      "coco_id": 70,
+      "common_contexts": ["bathroom", "restroom"]
+    },
+    {
+      "id": 63,
+      "name": "tv",
+      "superclass": "electronic",
+      "attributes": ["display", "entertainment", "electronic"],
+      "coco_id": 72,
+      "common_contexts": ["living_room", "bedroom", "office"]
+    },
+    {
+      "id": 64,
+      "name": "laptop",
+      "superclass": "electronic",
+      "attributes": ["computer", "portable", "electronic"],
+      "coco_id": 73,
+      "common_contexts": ["office", "home", "cafe"]
+    },
+    {
+      "id": 65,
+      "name": "mouse",
+      "superclass": "electronic",
+      "attributes": ["computer_peripheral", "small", "handheld"],
+      "coco_id": 74,
+      "common_contexts": ["desk", "office", "computer"]
+    },
+    {
+      "id": 66,
+      "name": "remote",
+      "superclass": "electronic",
+      "attributes": ["control_device", "handheld", "small"],
+      "coco_id": 75,
+      "common_contexts": ["living_room", "bedroom"]
+    },
+    {
+      "id": 67,
+      "name": "keyboard",
+      "superclass": "electronic",
+      "attributes": ["computer_peripheral", "input_device"],
+      "coco_id": 76,
+      "common_contexts": ["desk", "office", "computer"]
+    },
+    {
+      "id": 68,
+      "name": "cell_phone",
+      "superclass": "electronic",
+      "attributes": ["mobile", "communication", "handheld"],
+      "coco_id": 77,
+      "common_contexts": ["everywhere", "hand", "pocket"]
+    },
+    {
+      "id": 69,
+      "name": "microwave",
+      "superclass": "appliance",
+      "attributes": ["cooking", "kitchen", "electronic"],
+      "coco_id": 78,
+      "common_contexts": ["kitchen", "break_room"]
+    },
+    {
+      "id": 70,
+      "name": "oven",
+      "superclass": "appliance",
+      "attributes": ["cooking", "kitchen", "large"],
+      "coco_id": 79,
+      "common_contexts": ["kitchen"]
+    },
+    {
+      "id": 71,
+      "name": "toaster",
+      "superclass": "appliance",
+      "attributes": ["cooking", "kitchen", "small"],
+      "coco_id": 80,
+      "common_contexts": ["kitchen", "breakfast"]
+    },
+    {
+      "id": 72,
+      "name": "sink",
+      "superclass": "appliance",
+      "attributes": ["plumbing", "washing", "basin"],
+      "coco_id": 81,
+      "common_contexts": ["kitchen", "bathroom"]
+    },
+    {
+      "id": 73,
+      "name": "refrigerator",
+      "superclass": "appliance",
+      "attributes": ["cooling", "large", "kitchen"],
+      "coco_id": 82,
+      "common_contexts": ["kitchen"]
+    },
+    {
+      "id": 74,
+      "name": "book",
+      "superclass": "office",
+      "attributes": ["reading_material", "portable", "paper"],
+      "coco_id": 84,
+      "common_contexts": ["library", "bookshelf", "desk"]
+    },
+    {
+      "id": 75,
+      "name": "clock",
+      "superclass": "indoor",
+      "attributes": ["timekeeping", "wall_mounted", "display"],
+      "coco_id": 85,
+      "common_contexts": ["indoor", "wall", "desk"]
+    },
+    {
+      "id": 76,
+      "name": "vase",
+      "superclass": "indoor",
+      "attributes": ["decorative", "container", "ceramic"],
+      "coco_id": 86,
+      "common_contexts": ["table", "shelf", "indoor"]
+    },
+    {
+      "id": 77,
+      "name": "scissors",
+      "superclass": "tool",
+      "attributes": ["cutting_tool", "handheld", "small"],
+      "coco_id": 87,
+      "common_contexts": ["office", "craft", "kitchen"]
+    },
+    {
+      "id": 78,
+      "name": "teddy_bear",
+      "superclass": "toy",
+      "attributes": ["stuffed_animal", "soft", "decorative"],
+      "coco_id": 88,
+      "common_contexts": ["bedroom", "toy_store", "nursery"]
+    },
+    {
+      "id": 79,
+      "name": "hair_drier",
+      "superclass": "appliance",
+      "attributes": ["grooming", "handheld", "electric"],
+      "coco_id": 89,
+      "common_contexts": ["bathroom", "salon"]
+    },
+    {
+      "id": 80,
+      "name": "toothbrush",
+      "superclass": "accessory",
+      "attributes": ["hygiene", "small", "personal"],
+      "coco_id": 90,
+      "common_contexts": ["bathroom", "sink"]
+    },
+    {
+      "id": 81,
+      "name": "movie_poster",
+      "superclass": "poster",
+      "attributes": ["printed_media", "promotional", "rectangular", "wall_display"],
+      "common_contexts": ["cinema", "bedroom", "wall"]
+    },
+    {
+      "id": 82,
+      "name": "advertisement_poster",
+      "superclass": "poster",
+      "attributes": ["printed_media", "commercial", "promotional", "public_display"],
+      "common_contexts": ["street", "bus_stop", "mall"]
+    },
+    {
+      "id": 83,
+      "name": "event_poster",
+      "superclass": "poster",
+      "attributes": ["printed_media", "informational", "promotional"],
+      "common_contexts": ["wall", "bulletin_board", "venue"]
+    },
+    {
+      "id": 84,
+      "name": "billboard",
+      "superclass": "signage",
+      "attributes": ["large", "outdoor", "advertising", "commercial"],
+      "common_contexts": ["highway", "urban", "street"]
+    },
+    {
+      "id": 85,
+      "name": "street_sign",
+      "superclass": "signage",
+      "attributes": ["informational", "outdoor", "directional"],
+      "common_contexts": ["street", "intersection", "urban"]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8631017208099365,
+      "bbox": {
+        "x1": 446.8970947265625,
+        "y1": 266.22943115234375,
+        "x2": 1047.876708984375,
+        "y2": 712.8804321289062
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "posters",
+  "processing_time_ms": 75.06775856018066,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T08:19:18.275759",
+  "result_id": "e85df5e3-3263-4f2b-9bd9-cc994d5ed679",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 125277.7162669,
+    "files_created": [
+      "outputs\\e85df5e3-3263-4f2b-9bd9-cc994d5ed679.json",
+      "outputs\\e85df5e3-3263-4f2b-9bd9-cc994d5ed679.jpg",
+      "outputs\\e85df5e3-3263-4f2b-9bd9-cc994d5ed679_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

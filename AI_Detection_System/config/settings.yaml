@@ -1,0 +1,117 @@
+# Detection system settings
+detection:
+  # Model configurations
+  models:
+    object_detector:
+      path: "models/yolov8n.pt"
+      confidence_threshold: 0.5
+      iou_threshold: 0.5
+      max_detections: 100
+      
+    poster_detector:
+      path: "models/poster_yolo.pt"
+      confidence_threshold: 0.6
+      iou_threshold: 0.4
+      max_detections: 50
+  
+  # Image processing settings
+  image:
+    max_size: 1920
+    supported_formats: [".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".webp"]
+    enhancement:
+      enabled: true
+      contrast: 1.1
+      sharpness: 1.1
+  
+  # Performance settings
+  processing:
+    batch_size: 8
+    max_workers: 4
+    timeout_seconds: 30
+    enable_gpu: true
+    memory_limit_mb: 2048
+
+# Server configuration
+server:
+  host: "0.0.0.0"
+  port: 8000
+  debug: false
+  reload: false
+  workers: 1
+  
+# Security settings
+security:
+  max_file_size_mb: 10
+  max_files_per_batch: 20
+  allowed_origins:
+    - "http://localhost:3000"
+    - "http://localhost:8000"
+    - "http://127.0.0.1:8000"
+  
+# Logging configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)-8s | %(name)s:%(funcName)s:%(lineno)d - %(message)s"
+  file:
+    enabled: true
+    path: "logs/detection_system.log"
+    max_size_mb: 10
+    backup_count: 5
+  
+# Database settings (for future use)
+database:
+  url: "sqlite:///detection_system.db"
+  echo: false
+  
+# Training configuration
+training:
+  dataset:
+    train_split: 0.8
+    val_split: 0.2
+    augmentation:
+      enabled: true
+      rotation: 10
+      brightness: 0.2
+      contrast: 0.2
+      saturation: 0.2
+      
+  hyperparameters:
+    epochs: 100
+    batch_size: 16
+    learning_rate: 0.001
+    optimizer: "Adam"
+    scheduler: "CosineAnnealingLR"
+    
+  early_stopping:
+    enabled: true
+    patience: 10
+    min_delta: 0.001
+    
+# API settings
+api:
+  rate_limiting:
+    enabled: true
+    requests_per_minute: 60
+    burst_size: 10
+    
+  caching:
+    enabled: true
+    ttl_seconds: 300
+    max_size: 1000
+    
+# Monitoring and metrics
+monitoring:
+  enabled: true
+  metrics:
+    - "processing_time"
+    - "detection_count"
+    - "confidence_scores"
+    - "memory_usage"
+    - "error_rate"
+    
+  alerts:
+    enabled: false
+    thresholds:
+      error_rate: 0.05
+      memory_usage: 0.9
+      processing_time: 5000  # milliseconds

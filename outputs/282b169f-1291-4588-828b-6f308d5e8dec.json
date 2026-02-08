@@ -1,0 +1,54 @@
+{
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "large blue car",
+      "confidence": 0.6227220892906189,
+      "bbox": {
+        "x1": 12.344088554382324,
+        "y1": 80.27494812011719,
+        "x2": 725.0,
+        "y2": 421.9200439453125
+      },
+      "additional_info": {
+        "base_class": "car",
+        "enhanced_name": "large blue car",
+        "characteristics": [
+          "large vehicle",
+          "sedan",
+          "suv"
+        ],
+        "possible_brands": [
+          "bmw",
+          "ford"
+        ],
+        "details": [
+          "Detection confidence: medium",
+          "Size category: large",
+          "Primary color: blue",
+          "Possible brands: Bmw, Ford",
+          "Characteristics: large vehicle, sedan",
+          "Vehicle type analysis: Based on shape and proportions"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            71.60655690506842,
+            63.29253947427951,
+            106.16216227332366
+          ],
+          "brightness": 80.35375288422387
+        },
+        "size_category": "large",
+        "confidence_level": "medium"
+      }
+    }
+  ],
+  "image_width": 725,
+  "image_height": 510,
+  "detection_type": "objects",
+  "processing_time_ms": 546.0004806518555,
+  "model_name": "YOLO",
+  "timestamp": "2025-09-30T04:48:15.424861",
+  "result_id": "282b169f-1291-4588-828b-6f308d5e8dec"
+}

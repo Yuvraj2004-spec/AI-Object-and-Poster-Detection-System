@@ -1,0 +1,103 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.715798556804657,
+      "bbox": {
+        "x1": 221.9222412109375,
+        "y1": 131.09771728515625,
+        "x2": 1219.879150390625,
+        "y2": 710.0401000976562
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "person",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            54.5987299361664,
+            69.08427666734673,
+            113.23597601063032
+          ],
+          "brightness": 78.97299420471448
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.7236614853195165,
+          "compactness": 0.7298132656542506,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.715798556804657,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.7086405712366105,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 59,
+      "class_name": "bed",
+      "confidence": 0.38050681352615356,
+      "bbox": {
+        "x1": 76.290283203125,
+        "y1": 9.10662841796875,
+        "x2": 1275.7919921875,
+        "y2": 712.658935546875
+      },
+      "additional_info": {
+        "base_class": "bed",
+        "enhanced_name": "bed",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            54.76432821255031,
+            73.71152096776981,
+            122.46360297838567
+          ],
+          "brightness": 83.64648405290193
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.705547652916074,
+          "compactness": 0.7318744751519118,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.38050681352615356,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3767017453908921,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 5154.367923736572,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T18:53:09.705485",
+  "result_id": "8684db12-672a-4ef1-ad64-55cd9e2aa711",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 41724.125,
+    "files_created": [
+      "outputs\\8684db12-672a-4ef1-ad64-55cd9e2aa711.json",
+      "outputs\\8684db12-672a-4ef1-ad64-55cd9e2aa711.jpg",
+      "outputs\\8684db12-672a-4ef1-ad64-55cd9e2aa711_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

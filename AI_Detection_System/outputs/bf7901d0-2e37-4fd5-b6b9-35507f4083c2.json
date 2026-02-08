@@ -1,0 +1,188 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.9130783677101135,
+      "bbox": {
+        "x1": 66.92562866210938,
+        "y1": 192.52154541015625,
+        "x2": 1083.3372802734375,
+        "y2": 719.1219482421875
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 91.3% (high)",
+          "Size Category: large | Aspect Ratio: 1.93",
+          "Primary Color: GRAY",
+          "RGB Values: R:78 G:80 B:74 | Brightness: 78/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            78.14084595733671,
+            80.06831566786538,
+            74.87953722124878
+          ],
+          "brightness": 77.69623294881696
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 1.9297912713472485,
+          "compactness": 0.7060908397809215,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.9130783677101135,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.9,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.8130783677101135,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 27,
+      "class_name": "red tie",
+      "confidence": 0.5721943378448486,
+      "bbox": {
+        "x1": 752.4874267578125,
+        "y1": 600.7828369140625,
+        "x2": 905.5758056640625,
+        "y2": 718.8135986328125
+      },
+      "additional_info": {
+        "base_class": "tie",
+        "enhanced_name": "red tie",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: TIE",
+          "Detection Confidence: 57.2% (medium)",
+          "Size Category: medium | Aspect Ratio: 1.30",
+          "Primary Color: RED",
+          "RGB Values: R:82 G:68 B:32 | Brightness: 61/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.77 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "red",
+          "rgb_values": [
+            82.74669046053933,
+            68.2411619918598,
+            32.01048306337583
+          ],
+          "brightness": 60.99944517192498
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.2966101694915255,
+          "compactness": 0.7721021510404897,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.5721943378448486,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.5149749040603638,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.47219433784484866,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 27,
+      "class_name": "red tie",
+      "confidence": 0.32973262667655945,
+      "bbox": {
+        "x1": 605.8413696289062,
+        "y1": 587.0936279296875,
+        "x2": 753.6535034179688,
+        "y2": 718.5062255859375
+      },
+      "additional_info": {
+        "base_class": "tie",
+        "enhanced_name": "red tie",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: TIE",
+          "Detection Confidence: 33.0% (low)",
+          "Size Category: medium | Aspect Ratio: 1.13",
+          "Primary Color: RED",
+          "RGB Values: R:63 G:61 B:34 | Brightness: 53/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.78 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "red",
+          "rgb_values": [
+            63.05245190783512,
+            61.124212980978825,
+            34.10901087797526
+          ],
+          "brightness": 52.76189192226307
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.1297709923664123,
+          "compactness": 0.7824399589477374,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.32973262667655945,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.2967593640089035,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.22973262667655944,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 509.69648361206055,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T14:35:28.126602",
+  "result_id": "bf7901d0-2e37-4fd5-b6b9-35507f4083c2",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 14978.812,
+    "files_created": [
+      "outputs\\bf7901d0-2e37-4fd5-b6b9-35507f4083c2.json",
+      "outputs\\bf7901d0-2e37-4fd5-b6b9-35507f4083c2.jpg",
+      "outputs\\bf7901d0-2e37-4fd5-b6b9-35507f4083c2_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

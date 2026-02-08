@@ -1,0 +1,140 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.5902615189552307,
+      "bbox": {
+        "x1": 1.16796875,
+        "y1": 331.3558349609375,
+        "x2": 616.372802734375,
+        "y2": 710.90576171875
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "matte",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 59.0% (medium)",
+          "Size Category: large | Aspect Ratio: 1.62",
+          "Primary Color: GRAY",
+          "RGB Values: R:40 G:46 B:60 | Brightness: 49/255",
+          "Material/Surface: clothing fabric, matte",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            40.792376128474416,
+            46.33215162736996,
+            60.92353909423472
+          ],
+          "brightness": 49.34935561669303
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.6226912928759893,
+          "compactness": 0.740946241460883,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.5902615189552307,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.5843589037656785,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.49026151895523074,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "blue large person",
+      "confidence": 0.4171723425388336,
+      "bbox": {
+        "x1": 6.60906982421875,
+        "y1": 461.93231201171875,
+        "x2": 630.19140625,
+        "y2": 712.0514526367188
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "blue large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 41.7% (low)",
+          "Size Category: large | Aspect Ratio: 2.49",
+          "Primary Color: BLUE",
+          "RGB Values: R:125 G:137 B:154 | Brightness: 139/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            125.30494796057312,
+            137.39573684789963,
+            154.46751023136204
+          ],
+          "brightness": 139.05606501327824
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 2.4860557768924303,
+          "compactness": 0.6420213058374766,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.4171723425388336,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.4130006191134453,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.31717234253883364,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 434.68546867370605,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T14:36:37.742349",
+  "result_id": "ba639654-b7fa-4544-bea0-c075252c765c",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 15048.437,
+    "files_created": [
+      "outputs\\ba639654-b7fa-4544-bea0-c075252c765c.json",
+      "outputs\\ba639654-b7fa-4544-bea0-c075252c765c.jpg",
+      "outputs\\ba639654-b7fa-4544-bea0-c075252c765c_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

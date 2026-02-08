@@ -1,0 +1,49 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5848686099052429,
+      "bbox": {
+        "x1": 21.74676513671875,
+        "y1": 169.2982177734375,
+        "x2": 572.4505615234375,
+        "y2": 479.673095703125
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4343230724334717,
+      "bbox": {
+        "x1": 0.27899169921875,
+        "y1": 1.93572998046875,
+        "x2": 428.65496826171875,
+        "y2": 475.1490478515625
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    }
+  ],
+  "image_width": 640,
+  "image_height": 480,
+  "detection_type": "objects",
+  "processing_time_ms": 86.23957633972168,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T08:33:58.709343",
+  "result_id": "80387dcf-7aaf-4769-b4a6-c56e82717158",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 126158.1496847,
+    "files_created": [
+      "outputs\\80387dcf-7aaf-4769-b4a6-c56e82717158.json",
+      "outputs\\80387dcf-7aaf-4769-b4a6-c56e82717158.jpg",
+      "outputs\\80387dcf-7aaf-4769-b4a6-c56e82717158_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

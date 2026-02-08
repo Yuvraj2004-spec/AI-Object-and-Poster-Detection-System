@@ -1,0 +1,129 @@
+{
+  "detections": [
+    {
+      "class_id": 33,
+      "class_name": "white kite",
+      "confidence": 0.34255850315093994,
+      "bbox": {
+        "x1": 17.094552993774414,
+        "y1": 321.2857666015625,
+        "x2": 56.57238006591797,
+        "y2": 352.7252197265625
+      },
+      "additional_info": {
+        "base_class": "kite",
+        "enhanced_name": "white kite",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: low",
+          "Relative size in image: very_small",
+          "Dominant color detected: white (brightness: 233/255)",
+          "Brand identification: Not determined from visual features",
+          "Analysis method: Computer vision pattern recognition"
+        ],
+        "color_analysis": {
+          "dominant_color": "white",
+          "rgb_values": [
+            238.11248966087675,
+            238.94044665012407,
+            221.752688172043
+          ],
+          "brightness": 232.93520816101463
+        },
+        "size_category": "very_small",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.2580645161290323,
+          "compactness": 0.7745276005822587,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.34255850315093994,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.2466421222686768,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "low",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1,
+          -0.15,
+          -0.1
+        ]
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "small person",
+      "confidence": 0.27781423926353455,
+      "bbox": {
+        "x1": 0.0,
+        "y1": 366.4277038574219,
+        "x2": 44.87797546386719,
+        "y2": 436.3959045410156
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "small person",
+        "characteristics": [
+          "child",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: low",
+          "Relative size in image: small",
+          "Dominant color detected: gray (brightness: 183/255)",
+          "Brand identification: Not determined from visual features",
+          "Visual characteristics: child, adult",
+          "Analysis method: Body proportions and relative size estimation"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            186.12987012987014,
+            178.5762987012987,
+            183.24935064935065
+          ],
+          "brightness": 182.65183982683982
+        },
+        "size_category": "small",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.6285714285714286,
+          "compactness": 0.7430728159439506,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.27781423926353455,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.22225139141082764,
+        "scale_consistency": "good",
+        "resolution_quality": "low",
+        "adjusted_confidence": 0.22781423926353456,
+        "confidence_adjustments": [
+          0.05,
+          -0.1
+        ]
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 78.7973403930664,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T08:04:36.030782",
+  "result_id": "2d5fbb98-0796-496e-84a2-be856a3900ce",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 124395.471444,
+    "files_created": [
+      "outputs\\2d5fbb98-0796-496e-84a2-be856a3900ce.json",
+      "outputs\\2d5fbb98-0796-496e-84a2-be856a3900ce.jpg",
+      "outputs\\2d5fbb98-0796-496e-84a2-be856a3900ce_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

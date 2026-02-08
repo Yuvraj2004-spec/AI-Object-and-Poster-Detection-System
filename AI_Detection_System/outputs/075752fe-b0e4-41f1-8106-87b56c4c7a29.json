@@ -1,0 +1,105 @@
+{
+  "detections": [
+    {
+      "class_id": 6,
+      "class_name": "train",
+      "confidence": 0.6382085680961609,
+      "bbox": {
+        "x1": 59.49577713012695,
+        "y1": 37.89663314819336,
+        "x2": 325.42657470703125,
+        "y2": 324.2007751464844
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4765782356262207,
+      "bbox": {
+        "x1": 354.5989990234375,
+        "y1": 197.97918701171875,
+        "x2": 371.2432556152344,
+        "y2": 245.66043090820312
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.46220967173576355,
+      "bbox": {
+        "x1": 418.1105651855469,
+        "y1": 187.8100128173828,
+        "x2": 440.5527038574219,
+        "y2": 252.2569580078125
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.45506706833839417,
+      "bbox": {
+        "x1": 385.6778564453125,
+        "y1": 204.1492156982422,
+        "x2": 398.9001159667969,
+        "y2": 237.32345581054688
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.36264869570732117,
+      "bbox": {
+        "x1": 374.8241271972656,
+        "y1": 212.3455810546875,
+        "x2": 383.6101379394531,
+        "y2": 236.25389099121094
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.35200774669647217,
+      "bbox": {
+        "x1": 405.0274963378906,
+        "y1": 209.5009002685547,
+        "x2": 414.6074523925781,
+        "y2": 236.3089599609375
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    }
+  ],
+  "image_width": 535,
+  "image_height": 370,
+  "detection_type": "objects",
+  "processing_time_ms": 93.91427040100098,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T08:18:45.265762",
+  "result_id": "075752fe-b0e4-41f1-8106-87b56c4c7a29",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 125244.7065216,
+    "files_created": [
+      "outputs\\075752fe-b0e4-41f1-8106-87b56c4c7a29.json",
+      "outputs\\075752fe-b0e4-41f1-8106-87b56c4c7a29.jpg",
+      "outputs\\075752fe-b0e4-41f1-8106-87b56c4c7a29_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

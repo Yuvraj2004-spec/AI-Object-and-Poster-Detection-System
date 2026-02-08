@@ -1,0 +1,129 @@
+{
+  "detections": [
+    {
+      "class_id": 64,
+      "class_name": "mouse",
+      "confidence": 0.6987558603286743,
+      "bbox": {
+        "x1": 237.03424072265625,
+        "y1": 474.7313232421875,
+        "x2": 464.28509521484375,
+        "y2": 547.4521484375
+      },
+      "additional_info": {
+        "base_class": "mouse",
+        "enhanced_name": "mouse",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: MOUSE",
+          "Detection Confidence: 69.9% (medium)",
+          "Size Category: medium | Aspect Ratio: 3.11",
+          "Primary Color: GRAY",
+          "RGB Values: R:43 G:49 B:62 | Brightness: 52/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.58 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            43.5094657229136,
+            49.00529086973753,
+            62.38002578161036
+          ],
+          "brightness": 51.63159412475383
+        },
+        "size_category": "medium",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 3.1095890410958904,
+          "compactness": 0.5756496966264257,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.6987558603286743,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.628880274295807,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.5987558603286743,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 73,
+      "class_name": "red large book",
+      "confidence": 0.2576465308666229,
+      "bbox": {
+        "x1": 0.0,
+        "y1": 364.742431640625,
+        "x2": 151.64175415039062,
+        "y2": 654.8707275390625
+      },
+      "additional_info": {
+        "base_class": "book",
+        "enhanced_name": "red large book",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: BOOK",
+          "Detection Confidence: 25.8% (low)",
+          "Size Category: large | Aspect Ratio: 0.52",
+          "Primary Color: RED",
+          "RGB Values: R:178 G:166 B:148 | Brightness: 165/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.71 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "red",
+          "rgb_values": [
+            178.3855099790104,
+            166.8796594377472,
+            148.36858343109415
+          ],
+          "brightness": 164.54458428261725
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.5206896551724138,
+          "compactness": 0.7066590643111935,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.2576465308666229,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.25507006555795675,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.15764653086662292,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 268.3446407318115,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T12:55:40.084573",
+  "result_id": "7b9d41c5-d123-4947-ae92-75bacbf24c25",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 8990.765,
+    "files_created": [
+      "outputs\\7b9d41c5-d123-4947-ae92-75bacbf24c25.json",
+      "outputs\\7b9d41c5-d123-4947-ae92-75bacbf24c25.jpg",
+      "outputs\\7b9d41c5-d123-4947-ae92-75bacbf24c25_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

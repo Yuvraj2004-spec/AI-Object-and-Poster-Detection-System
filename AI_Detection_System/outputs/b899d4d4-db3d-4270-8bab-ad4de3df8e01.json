@@ -1,0 +1,270 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "blue large person",
+      "confidence": 0.4184730648994446,
+      "bbox": {
+        "x1": 659.6259765625,
+        "y1": 189.7479248046875,
+        "x2": 1277.872314453125,
+        "y2": 700.3543701171875
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "blue large person",
+        "characteristics": [
+          "clothing fabric",
+          "matte",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: PERSON",
+          "🟠 Detection Confidence: 41.8% (low)",
+          "📐 Size: large | Aspect Ratio: 1.21 (balanced)",
+          "🎨 Primary Color: BLUE (dark)",
+          "   RGB: R:43 G:50 B:78 | Brightness: 57/255",
+          "🔬 Material/Surface: clothing fabric, matte",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: adult, adult, child",
+          "⬡ Shape: compact (compactness: 0.78)",
+          "   Pattern: uncertain",
+          "👤 Analysis: Body proportions, posture, size estimation",
+          "🔒 Privacy: No facial recognition or biometric analysis performed"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            43.46797145867069,
+            50.50308755041796,
+            78.38948467519329
+          ],
+          "brightness": 57.45351456142731
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.2093933463796478,
+          "compactness": 0.778318548986048,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.4184730648994446,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.4142883342504502,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.3184730648994446,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.36792007088661194,
+      "bbox": {
+        "x1": 0.0,
+        "y1": 3.65020751953125,
+        "x2": 170.093994140625,
+        "y2": 715.37451171875
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: PERSON",
+          "🟠 Detection Confidence: 36.8% (low)",
+          "📐 Size: large | Aspect Ratio: 0.24 (vertical/tall)",
+          "🎨 Primary Color: GRAY (moderate)",
+          "   RGB: R:139 G:152 B:138 | Brightness: 144/255",
+          "🔬 Material/Surface: clothing fabric",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: adult, adult, child",
+          "⬡ Shape: elongated (compactness: 0.49)",
+          "   Pattern: uncertain",
+          "👤 Analysis: Body proportions, posture, size estimation",
+          "🔒 Privacy: No facial recognition or biometric analysis performed"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            139.9625798077312,
+            152.26281276357713,
+            138.84087016440157
+          ],
+          "brightness": 143.68875424523665
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.23876404494382023,
+          "compactness": 0.48746207601071273,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.36792007088661194,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3642408701777458,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.26792007088661196,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 14,
+      "class_name": "blue large bird",
+      "confidence": 0.24540840089321136,
+      "bbox": {
+        "x1": 653.29638671875,
+        "y1": 463.4211730957031,
+        "x2": 1279.36669921875,
+        "y2": 705.095947265625
+      },
+      "additional_info": {
+        "base_class": "bird",
+        "enhanced_name": "blue large bird",
+        "characteristics": [],
+        "possible_brands": [
+          "McLaren (85%)",
+          "Lamborghini (25%)"
+        ],
+        "details": [
+          "🎯 Object Type: BIRD",
+          "🟠 Detection Confidence: 24.5% (low)",
+          "📐 Size: large | Aspect Ratio: 2.59 (horizontal/wide)",
+          "🎨 Primary Color: BLUE (dark)",
+          "   RGB: R:17 G:36 B:97 | Brightness: 51/255",
+          "🏷️ Brand Analysis: McLaren (85%) | Lamborghini (25%)",
+          "   ⚠️ Brand detection is experimental - based on visual features only",
+          "⬡ Shape: compact (compactness: 0.63)",
+          "   Pattern: uncertain",
+          "🤖 Analysis: AI pattern recognition with multi-scale feature extraction"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            17.447178867176355,
+            36.52197830174596,
+            97.86227538082201
+          ],
+          "brightness": 50.61047751658145
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 2.5867768595041323,
+          "compactness": 0.6309735417103971,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.24540840089321136,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.2429543168842793,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "automotive_analysis": {
+          "id": "be44cc3d",
+          "object_type": "vehicle",
+          "brand": "McLaren",
+          "model": "570S or 720S",
+          "variant": "Sports Series",
+          "body_type": "sports_car",
+          "orientation": "side_view",
+          "color": "metallic blue",
+          "confidence": {
+            "detection": 0.25,
+            "brand": 0.85,
+            "model": 0.6,
+            "variant": 0.5,
+            "color": 0.85,
+            "body_type": 0.75
+          },
+          "distinct_features": [
+            "prominent front grille design",
+            "distinctive side body lines",
+            "complex aerodynamic design"
+          ],
+          "condition": "dusty or textured surface",
+          "environment": "outdoor/street environment",
+          "visual_evidence": [
+            "Orange/papaya McLaren signature color",
+            "Sports car body type",
+            "Aerodynamic features"
+          ],
+          "alternatives": [
+            {
+              "brand": "Lamborghini",
+              "model": "Huracan",
+              "confidence": 0.25
+            }
+          ],
+          "notes": "High certainty; Identified by prominent front grille design, distinctive side body lines. Environment: outdoor/street environment.",
+          "technical_specs": {
+            "estimated_engine": "Unknown",
+            "estimated_horsepower": "150-250 HP",
+            "estimated_displacement": "Unknown",
+            "estimated_performance_tier": "Mainstream",
+            "drivetrain": "Unknown",
+            "visual_performance_indicators": []
+          }
+        },
+        "vehicle_model": "570S or 720S",
+        "vehicle_variant": "Sports Series",
+        "vehicle_body_type": "sports_car",
+        "vehicle_orientation": "side_view",
+        "vehicle_condition": "dusty or textured surface",
+        "vehicle_environment": "outdoor/street environment",
+        "vehicle_features": [
+          "prominent front grille design",
+          "distinctive side body lines",
+          "complex aerodynamic design"
+        ],
+        "visual_evidence": [
+          "Orange/papaya McLaren signature color",
+          "Sports car body type",
+          "Aerodynamic features"
+        ],
+        "market_price": "$192,500-208,800",
+        "adjusted_confidence": 0.14540840089321136,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 468.3530330657959,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T10:18:53.047374",
+  "result_id": "b899d4d4-db3d-4270-8bab-ad4de3df8e01",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 10871.734,
+    "files_created": [
+      "outputs\\b899d4d4-db3d-4270-8bab-ad4de3df8e01.json",
+      "outputs\\b899d4d4-db3d-4270-8bab-ad4de3df8e01.jpg",
+      "outputs\\b899d4d4-db3d-4270-8bab-ad4de3df8e01_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

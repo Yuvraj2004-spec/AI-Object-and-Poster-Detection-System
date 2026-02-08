@@ -1,0 +1,75 @@
+{
+  "detections": [
+    {
+      "class_id": 16,
+      "class_name": "large dog",
+      "confidence": 0.4685564935207367,
+      "bbox": {
+        "x1": 391.52435302734375,
+        "y1": 298.0210266113281,
+        "x2": 1002.4514770507812,
+        "y2": 713.491455078125
+      },
+      "additional_info": {
+        "base_class": "dog",
+        "enhanced_name": "large dog",
+        "characteristics": [
+          "small breed",
+          "medium breed"
+        ],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: low",
+          "Relative size in image: large",
+          "Dominant color detected: gray (brightness: 190/255)",
+          "Brand identification: Not determined from visual features",
+          "Visual characteristics: small breed, medium breed",
+          "Analysis method: Computer vision pattern recognition"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            173.2444422534656,
+            189.9881016701832,
+            205.58917437343482
+          ],
+          "brightness": 189.6072394323612
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.472289156626506,
+          "compactness": 0.7566240393996871,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.4685564935207367,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.4638709285855294,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.3685564935207367,
+        "confidence_adjustments": [
+          -0.1
+        ]
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 91.46523475646973,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T07:58:09.349274",
+  "result_id": "dca2ed38-74aa-46e5-8bb5-f9d336c5c3e6",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 124008.7900618,
+    "files_created": [
+      "outputs\\dca2ed38-74aa-46e5-8bb5-f9d336c5c3e6.json",
+      "outputs\\dca2ed38-74aa-46e5-8bb5-f9d336c5c3e6.jpg",
+      "outputs\\dca2ed38-74aa-46e5-8bb5-f9d336c5c3e6_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

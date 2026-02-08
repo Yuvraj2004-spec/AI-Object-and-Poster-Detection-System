@@ -1,0 +1,134 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.8507394790649414,
+      "bbox": {
+        "x1": 298.0191650390625,
+        "y1": 206.4669189453125,
+        "x2": 1076.47900390625,
+        "y2": 720.0
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 85.1% (high)",
+          "Size Category: large | Aspect Ratio: 1.51",
+          "Primary Color: GRAY",
+          "RGB Values: R:77 G:78 B:73 | Brightness: 77/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            77.4554729048017,
+            78.19324977443475,
+            73.98835396541197
+          ],
+          "brightness": 76.5456922148828
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.5136186770428015,
+          "compactness": 0.7525040402100506,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.8507394790649414,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.8422320842742921,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.7507394790649414,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 27,
+      "class_name": "red tie",
+      "confidence": 0.2989504933357239,
+      "bbox": {
+        "x1": 598.984375,
+        "y1": 603.552734375,
+        "x2": 743.133544921875,
+        "y2": 719.355712890625
+      },
+      "additional_info": {
+        "base_class": "tie",
+        "enhanced_name": "red tie",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: TIE",
+          "Detection Confidence: 29.9% (low)",
+          "Size Category: medium | Aspect Ratio: 1.25",
+          "Primary Color: RED",
+          "RGB Values: R:70 G:64 B:36 | Brightness: 57/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.78 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "red",
+          "rgb_values": [
+            70.43381429341682,
+            64.28174019883943,
+            36.735944876661655
+          ],
+          "brightness": 57.1504997896393
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.25,
+          "compactness": 0.7755515621926771,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.2989504933357239,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.2690554440021515,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.19895049333572387,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 392.9898738861084,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T14:35:34.035172",
+  "result_id": "d366b315-c5ba-4402-8924-9b2403ba91be",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 14984.718,
+    "files_created": [
+      "outputs\\d366b315-c5ba-4402-8924-9b2403ba91be.json",
+      "outputs\\d366b315-c5ba-4402-8924-9b2403ba91be.jpg",
+      "outputs\\d366b315-c5ba-4402-8924-9b2403ba91be_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

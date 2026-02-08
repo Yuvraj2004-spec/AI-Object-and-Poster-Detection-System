@@ -1,0 +1,368 @@
+{
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "Bmw (70%) blue large car",
+      "confidence": 0.9293310046195984,
+      "bbox": {
+        "x1": 37.15324020385742,
+        "y1": 54.28350067138672,
+        "x2": 1171.4554443359375,
+        "y2": 549.1971435546875
+      },
+      "additional_info": {
+        "base_class": "car",
+        "enhanced_name": "Bmw (70%) blue large car",
+        "characteristics": [
+          "reflective",
+          "large vehicle",
+          "sports car",
+          "coupe",
+          "sports car"
+        ],
+        "possible_brands": [
+          "BMW (70%)",
+          "AUDI (23%)"
+        ],
+        "details": [
+          "🎯 Object Type: CAR",
+          "🟢 Detection Confidence: 92.9% (high)",
+          "📐 Size: large | Aspect Ratio: 2.29 (horizontal/wide)",
+          "🎨 Primary Color: BLUE (moderate)",
+          "   RGB: R:114 G:125 B:170 | Brightness: 137/255",
+          "🔬 Material/Surface: reflective",
+          "🏷️ Brand Analysis: BMW (70%) | AUDI (23%)",
+          "   ⚠️ Brand detection is experimental - based on visual features only",
+          "✨ Attributes: large vehicle, sports car, coupe, sports car",
+          "⬡ Shape: compact (compactness: 0.66)",
+          "   Pattern: good",
+          "🚗 Vehicle Analysis:"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            114.93813302059084,
+            125.34911942758768,
+            170.3804894117144
+          ],
+          "brightness": 136.88924728663096
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 2.290909090909091,
+          "compactness": 0.6642500956317257,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.9293310046195984,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 1.0,
+        "scale_consistency": "good",
+        "resolution_quality": "high",
+        "automotive_analysis": {
+          "id": "c4a8b2de",
+          "object_type": "vehicle",
+          "brand": "unknown",
+          "model": "unknown",
+          "variant": "unknown",
+          "body_type": "suv",
+          "orientation": "side_view",
+          "color": "metallic blue",
+          "confidence": {
+            "detection": 0.93,
+            "brand": 0.0,
+            "model": 0.0,
+            "variant": 0.0,
+            "color": 0.85,
+            "body_type": 0.65
+          },
+          "distinct_features": [
+            "prominent front grille design",
+            "distinctive side body lines",
+            "complex aerodynamic design"
+          ],
+          "condition": "dusty or textured surface",
+          "environment": "outdoor/street environment",
+          "visual_evidence": [
+            "Brand detection requires specialized logo recognition models"
+          ],
+          "alternatives": [],
+          "notes": "Low certainty; Identified by prominent front grille design, distinctive side body lines. Environment: outdoor/street environment."
+        },
+        "vehicle_body_type": "suv",
+        "vehicle_orientation": "side_view",
+        "vehicle_condition": "dusty or textured surface",
+        "vehicle_environment": "outdoor/street environment",
+        "vehicle_features": [
+          "prominent front grille design",
+          "distinctive side body lines",
+          "complex aerodynamic design"
+        ],
+        "visual_evidence": [
+          "Brand detection requires specialized logo recognition models"
+        ],
+        "adjusted_confidence": 0.95,
+        "confidence_adjustments": [
+          0.05
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 2,
+      "class_name": "Bmw (50%) blue car",
+      "confidence": 0.8369705080986023,
+      "bbox": {
+        "x1": 612.4913940429688,
+        "y1": 16.341611862182617,
+        "x2": 824.6402587890625,
+        "y2": 88.5486068725586
+      },
+      "additional_info": {
+        "base_class": "car",
+        "enhanced_name": "Bmw (50%) blue car",
+        "characteristics": [
+          "reflective",
+          "compact car",
+          "sports car",
+          "coupe",
+          "sports car"
+        ],
+        "possible_brands": [
+          "BMW (50%)"
+        ],
+        "details": [
+          "🎯 Object Type: CAR",
+          "🟢 Detection Confidence: 83.7% (high)",
+          "📐 Size: medium | Aspect Ratio: 2.94 (horizontal/wide)",
+          "🎨 Primary Color: BLUE (dark)",
+          "   RGB: R:51 G:44 B:93 | Brightness: 63/255",
+          "🔬 Material/Surface: reflective",
+          "🏷️ Brand Analysis: BMW (50%)",
+          "   ⚠️ Brand detection is experimental - based on visual features only",
+          "✨ Attributes: compact car, sports car, coupe, sports car",
+          "⬡ Shape: elongated (compactness: 0.59)",
+          "   Pattern: good",
+          "🚗 Vehicle Analysis:"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            51.31076702424761,
+            44.670987430453145,
+            93.20680716696052
+          ],
+          "brightness": 63.06285387388709
+        },
+        "size_category": "medium",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 2.9444444444444446,
+          "compactness": 0.5918238461776154,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.8369705080986023,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.8369705080986023,
+        "scale_consistency": "good",
+        "resolution_quality": "medium",
+        "automotive_analysis": {
+          "id": "261fb31e",
+          "object_type": "vehicle",
+          "brand": "unknown",
+          "model": "unknown",
+          "variant": "unknown",
+          "body_type": "sports_car",
+          "orientation": "side_view",
+          "color": "metallic blue",
+          "confidence": {
+            "detection": 0.84,
+            "brand": 0.0,
+            "model": 0.0,
+            "variant": 0.0,
+            "color": 0.85,
+            "body_type": 0.75
+          },
+          "distinct_features": [
+            "prominent front grille design",
+            "distinctive side body lines",
+            "complex aerodynamic design"
+          ],
+          "condition": "dusty or textured surface",
+          "environment": "outdoor/street environment",
+          "visual_evidence": [
+            "Brand detection requires specialized logo recognition models"
+          ],
+          "alternatives": [],
+          "notes": "Low certainty; Identified by prominent front grille design, distinctive side body lines. Environment: outdoor/street environment."
+        },
+        "vehicle_body_type": "sports_car",
+        "vehicle_orientation": "side_view",
+        "vehicle_condition": "dusty or textured surface",
+        "vehicle_environment": "outdoor/street environment",
+        "vehicle_features": [
+          "prominent front grille design",
+          "distinctive side body lines",
+          "complex aerodynamic design"
+        ],
+        "visual_evidence": [
+          "Brand detection requires specialized logo recognition models"
+        ],
+        "adjusted_confidence": 0.8869705080986023,
+        "confidence_adjustments": [
+          0.05
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "orange person",
+      "confidence": 0.20995791256427765,
+      "bbox": {
+        "x1": 16.24251365661621,
+        "y1": 0.0,
+        "x2": 36.945518493652344,
+        "y2": 36.27279281616211
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "orange person",
+        "characteristics": [
+          "clothing fabric",
+          "child",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: PERSON",
+          "🟠 Detection Confidence: 21.0% (low)",
+          "📐 Size: very_small | Aspect Ratio: 0.56 (vertical/tall)",
+          "🎨 Primary Color: ORANGE (moderate)",
+          "   RGB: R:183 G:138 B:115 | Brightness: 146/255",
+          "🔬 Material/Surface: clothing fabric",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: child, adult, child",
+          "⬡ Shape: compact (compactness: 0.72)",
+          "   Pattern: good",
+          "👤 Analysis: Body proportions, posture, size estimation",
+          "🔒 Privacy: No facial recognition or biometric analysis performed"
+        ],
+        "color_analysis": {
+          "dominant_color": "orange",
+          "rgb_values": [
+            183.07298210600376,
+            138.12403059356788,
+            115.60387535326518
+          ],
+          "brightness": 145.6002960176123
+        },
+        "size_category": "very_small",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.5555555555555556,
+          "compactness": 0.7164468843063143,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.20995791256427765,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.16796633005142214,
+        "scale_consistency": "good",
+        "resolution_quality": "low",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          0.05,
+          -0.15,
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.199324831366539,
+      "bbox": {
+        "x1": 27.490684509277344,
+        "y1": 0.0,
+        "x2": 55.9879035949707,
+        "y2": 34.586544036865234
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "person",
+        "characteristics": [
+          "clothing fabric",
+          "child",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: PERSON",
+          "🟠 Detection Confidence: 19.9% (low)",
+          "📐 Size: very_small | Aspect Ratio: 0.82 (balanced)",
+          "🎨 Primary Color: GRAY (dark)",
+          "   RGB: R:66 G:58 B:55 | Brightness: 60/255",
+          "🔬 Material/Surface: clothing fabric",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: child, adult, child",
+          "⬡ Shape: compact (compactness: 0.78)",
+          "   Pattern: uncertain",
+          "👤 Analysis: Body proportions, posture, size estimation",
+          "🔒 Privacy: No facial recognition or biometric analysis performed"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            66.72743477599113,
+            58.08176861684143,
+            55.846961539449296
+          ],
+          "brightness": 60.218721644093954
+        },
+        "size_category": "very_small",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.8235294117647058,
+          "compactness": 0.7775441817634738,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.199324831366539,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.1435138785839081,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "low",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1,
+          -0.15,
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1200,
+  "image_height": 596,
+  "detection_type": "objects",
+  "processing_time_ms": 2884.087085723877,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T08:22:28.809767",
+  "result_id": "01db835e-41ec-4255-aa81-18505253f6ac",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 3887.5,
+    "files_created": [
+      "outputs\\01db835e-41ec-4255-aa81-18505253f6ac.json",
+      "outputs\\01db835e-41ec-4255-aa81-18505253f6ac.jpg",
+      "outputs\\01db835e-41ec-4255-aa81-18505253f6ac_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

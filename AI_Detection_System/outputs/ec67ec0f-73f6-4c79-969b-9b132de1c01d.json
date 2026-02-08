@@ -1,0 +1,183 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7558373808860779,
+      "bbox": {
+        "x1": 521.1190185546875,
+        "y1": 234.7970428466797,
+        "x2": 549.4677734375,
+        "y2": 315.460205078125
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "person",
+        "characteristics": [
+          "child",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: medium",
+          "Relative size in image: very_small",
+          "Dominant color detected: gray (brightness: 146/255)",
+          "Brand identification: Not determined from visual features",
+          "Visual characteristics: child, adult",
+          "Analysis method: Body proportions and relative size estimation"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            137.1900352733686,
+            149.46031746031747,
+            152.27777777777777
+          ],
+          "brightness": 146.30937683715462
+        },
+        "size_category": "very_small",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 0.345679012345679,
+          "compactness": 0.5927015574944495,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.7558373808860779,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.6046699047088624,
+        "scale_consistency": "good",
+        "resolution_quality": "low",
+        "adjusted_confidence": 0.5558373808860779,
+        "confidence_adjustments": [
+          0.05,
+          -0.15,
+          -0.1
+        ]
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.42533594369888306,
+      "bbox": {
+        "x1": 481.2707214355469,
+        "y1": 253.6777801513672,
+        "x2": 497.72515869140625,
+        "y2": 294.5805358886719
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "person",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {},
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {},
+        "classification_confidence": 0.42533594369888306,
+        "analysis_reliability": "insufficient_data"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.29620397090911865,
+      "bbox": {
+        "x1": 500.0352783203125,
+        "y1": 257.79339599609375,
+        "x2": 519.048828125,
+        "y2": 289.4056091308594
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "person",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {},
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {},
+        "classification_confidence": 0.29620397090911865,
+        "analysis_reliability": "insufficient_data"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2788763642311096,
+      "bbox": {
+        "x1": 443.8846435546875,
+        "y1": 260.883544921875,
+        "x2": 469.2323303222656,
+        "y2": 305.0964050292969
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "person",
+        "characteristics": [
+          "child",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: low",
+          "Relative size in image: very_small",
+          "Dominant color detected: gray (brightness: 177/255)",
+          "Brand identification: Not determined from visual features",
+          "Visual characteristics: child, adult",
+          "Analysis method: Body proportions and relative size estimation"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            156.3897435897436,
+            178.26410256410256,
+            197.65470085470085
+          ],
+          "brightness": 177.43618233618236
+        },
+        "size_category": "very_small",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.5777777777777777,
+          "compactness": 0.7258458136838422,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.2788763642311096,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.2231010913848877,
+        "scale_consistency": "good",
+        "resolution_quality": "low",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          0.05,
+          -0.15,
+          -0.1
+        ]
+      }
+    }
+  ],
+  "image_width": 666,
+  "image_height": 460,
+  "detection_type": "objects",
+  "processing_time_ms": 99.03240203857422,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T08:14:24.232356",
+  "result_id": "ec67ec0f-73f6-4c79-969b-9b132de1c01d",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 124983.6733176,
+    "files_created": [
+      "outputs\\ec67ec0f-73f6-4c79-969b-9b132de1c01d.json",
+      "outputs\\ec67ec0f-73f6-4c79-969b-9b132de1c01d.jpg",
+      "outputs\\ec67ec0f-73f6-4c79-969b-9b132de1c01d_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

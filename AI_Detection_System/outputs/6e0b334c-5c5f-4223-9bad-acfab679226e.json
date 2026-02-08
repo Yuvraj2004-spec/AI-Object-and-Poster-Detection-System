@@ -1,0 +1,176 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.4487018287181854,
+      "bbox": {
+        "x1": 344.8999328613281,
+        "y1": 280.3871154785156,
+        "x2": 964.694091796875,
+        "y2": 711.9698486328125
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: low",
+          "Relative size in image: large",
+          "Dominant color detected: gray (brightness: 197/255)",
+          "Brand identification: Not determined from visual features",
+          "Visual characteristics: adult, adult",
+          "Analysis method: Body proportions and relative size estimation"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            185.62239353341815,
+            195.4938477658858,
+            209.324141157099
+          ],
+          "brightness": 196.813460818801
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.4385150812064966,
+          "compactness": 0.7599027232854161,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.4487018287181854,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.44421481043100364,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.34870182871818545,
+        "confidence_adjustments": [
+          -0.1
+        ]
+      }
+    },
+    {
+      "class_id": 25,
+      "class_name": "blue large umbrella",
+      "confidence": 0.2922978103160858,
+      "bbox": {
+        "x1": 814.0275268554688,
+        "y1": 4.1640625,
+        "x2": 1277.827880859375,
+        "y2": 709.9657592773438
+      },
+      "additional_info": {
+        "base_class": "umbrella",
+        "enhanced_name": "blue large umbrella",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: low",
+          "Relative size in image: large",
+          "Dominant color detected: blue (brightness: 191/255)",
+          "Brand identification: Not determined from visual features",
+          "Analysis method: Computer vision pattern recognition"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            146.60891809506305,
+            193.78163687330544,
+            233.48988863869613
+          ],
+          "brightness": 191.29348120235488
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.6567375886524822,
+          "compactness": 0.7515664874376436,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.2922978103160858,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.289374832212925,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.1922978103160858,
+        "confidence_adjustments": [
+          -0.1
+        ]
+      }
+    },
+    {
+      "class_id": 33,
+      "class_name": "kite",
+      "confidence": 0.2897799015045166,
+      "bbox": {
+        "x1": 0.15686798095703125,
+        "y1": 1.48590087890625,
+        "x2": 76.52046203613281,
+        "y2": 135.85015869140625
+      },
+      "additional_info": {
+        "base_class": "kite",
+        "enhanced_name": "kite",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: low",
+          "Relative size in image: medium",
+          "Dominant color detected: gray (brightness: 201/255)",
+          "Brand identification: Not determined from visual features",
+          "Analysis method: Computer vision pattern recognition"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            186.38658680282796,
+            201.10123723487823,
+            215.32884917517674
+          ],
+          "brightness": 200.93889107096098
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.5671641791044776,
+          "compactness": 0.7243293897826875,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.2897799015045166,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.26080191135406494,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.1897799015045166,
+        "confidence_adjustments": [
+          -0.1
+        ]
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 116.94931983947754,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T07:57:33.096233",
+  "result_id": "6e0b334c-5c5f-4223-9bad-acfab679226e",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 123972.5369872,
+    "files_created": [
+      "outputs\\6e0b334c-5c5f-4223-9bad-acfab679226e.json",
+      "outputs\\6e0b334c-5c5f-4223-9bad-acfab679226e.jpg",
+      "outputs\\6e0b334c-5c5f-4223-9bad-acfab679226e_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

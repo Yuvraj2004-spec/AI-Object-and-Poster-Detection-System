@@ -1,0 +1,192 @@
+{
+  "detections": [
+    {
+      "class_id": 63,
+      "class_name": "black large laptop",
+      "confidence": 0.4359327256679535,
+      "bbox": {
+        "x1": 230.1419677734375,
+        "y1": 185.88726806640625,
+        "x2": 903.2578125,
+        "y2": 544.947021484375
+      },
+      "additional_info": {
+        "base_class": "laptop",
+        "enhanced_name": "black large laptop",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: LAPTOP",
+          "Detection Confidence: 43.6% (low)",
+          "Size Category: large | Aspect Ratio: 1.87",
+          "Primary Color: BLACK",
+          "RGB Values: R:42 G:35 B:54 | Brightness: 45/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.71 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "black",
+          "rgb_values": [
+            42.83653514362861,
+            35.93164408859308,
+            54.77509093384489
+          ],
+          "brightness": 44.51442338868886
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.8746518105849581,
+          "compactness": 0.7124062533980753,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.4359327256679535,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.431573398411274,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.3359327256679535,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "blue large person",
+      "confidence": 0.26506271958351135,
+      "bbox": {
+        "x1": 186.6881103515625,
+        "y1": 449.599853515625,
+        "x2": 581.748779296875,
+        "y2": 712.400390625
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "blue large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 26.5% (low)",
+          "Size Category: large | Aspect Ratio: 1.50",
+          "Primary Color: BLUE",
+          "RGB Values: R:79 G:89 B:104 | Brightness: 91/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            79.58097632463635,
+            89.71543625764419,
+            104.85401320088852
+          ],
+          "brightness": 91.38347526105635
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.5019011406844107,
+          "compactness": 0.7535979477542366,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.26506271958351135,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.26241209238767627,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.16506271958351135,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 56,
+      "class_name": "large chair",
+      "confidence": 0.25452136993408203,
+      "bbox": {
+        "x1": 52.4664306640625,
+        "y1": 3.02001953125,
+        "x2": 1149.0201416015625,
+        "y2": 720.0
+      },
+      "additional_info": {
+        "base_class": "chair",
+        "enhanced_name": "large chair",
+        "characteristics": [
+          "fabric",
+          "office chair",
+          "dining chair"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: CHAIR",
+          "Detection Confidence: 25.5% (low)",
+          "Size Category: large | Aspect Ratio: 1.53",
+          "Primary Color: GRAY",
+          "RGB Values: R:58 G:55 B:74 | Brightness: 63/255",
+          "Material/Surface: fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: office chair, dining chair"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            58.54454453618975,
+            55.63630148148179,
+            74.5277591035678
+          ],
+          "brightness": 62.90286837374645
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.5299860529986054,
+          "compactness": 0.7508567035947009,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.25452136993408203,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.25197615623474123,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.15452136993408203,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 1007.9951286315918,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T14:36:20.948584",
+  "result_id": "d7ae8e91-4cc4-4afa-b9dd-211ee1ef8e2c",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 15031.64,
+    "files_created": [
+      "outputs\\d7ae8e91-4cc4-4afa-b9dd-211ee1ef8e2c.json",
+      "outputs\\d7ae8e91-4cc4-4afa-b9dd-211ee1ef8e2c.jpg",
+      "outputs\\d7ae8e91-4cc4-4afa-b9dd-211ee1ef8e2c_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

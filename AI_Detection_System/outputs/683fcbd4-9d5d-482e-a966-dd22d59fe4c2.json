@@ -1,0 +1,147 @@
+{
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "Toyota (80%) large car",
+      "confidence": 0.9445565938949585,
+      "bbox": {
+        "x1": 110.02757263183594,
+        "y1": 149.22869873046875,
+        "x2": 538.717041015625,
+        "y2": 313.53851318359375
+      },
+      "additional_info": {
+        "base_class": "car",
+        "enhanced_name": "Toyota (80%) large car",
+        "characteristics": [
+          "reflective",
+          "matte",
+          "mid-size vehicle",
+          "sports car",
+          "coupe"
+        ],
+        "possible_brands": [
+          "Toyota (80%)",
+          "Lexus (20%)"
+        ],
+        "details": [
+          "🎯 Object Type: CAR",
+          "🟢 Detection Confidence: 94.5% (high)",
+          "📐 Size: large | Aspect Ratio: 2.61 (horizontal/wide)",
+          "🎨 Primary Color: GRAY (dark)",
+          "   RGB: R:52 G:65 B:57 | Brightness: 59/255",
+          "🔬 Material/Surface: reflective, matte",
+          "🏷️ Brand Analysis: Toyota (80%) | Lexus (20%)",
+          "   ⚠️ Brand detection is experimental - based on visual features only",
+          "✨ Attributes: mid-size vehicle, sports car, coupe",
+          "⬡ Shape: elongated (compactness: 0.50)",
+          "   Pattern: good",
+          "🚗 Vehicle Analysis:"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            52.48935121277499,
+            65.37076858104658,
+            57.97801682798978
+          ],
+          "brightness": 58.61271220727045
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 2.6097560975609757,
+          "compactness": 0.5013759365218029,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.9445565938949585,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 1.0,
+        "scale_consistency": "good",
+        "resolution_quality": "high",
+        "original_yolo_class": "car",
+        "corrected_by_automotive_ai": true,
+        "automotive_analysis": {
+          "id": "1aecba9b",
+          "object_type": "vehicle",
+          "brand": "Toyota",
+          "model": "Camry / Corolla / RAV4",
+          "variant": "Hybrid Available",
+          "body_type": "sports_car",
+          "orientation": "side_view",
+          "color": "custom color",
+          "confidence": {
+            "detection": 0.94,
+            "brand": 0.8,
+            "model": 0.7,
+            "variant": 0.65,
+            "color": 0.5,
+            "body_type": 0.95
+          },
+          "distinct_features": [
+            "prominent front grille design",
+            "distinctive side body lines",
+            "complex aerodynamic design"
+          ],
+          "condition": "dusty or textured surface",
+          "environment": "outdoor/street environment",
+          "visual_evidence": [
+            "Toyota oval logo detected",
+            "Brand badge visible"
+          ],
+          "alternatives": [
+            {
+              "brand": "Lexus",
+              "model": "unknown",
+              "confidence": 0.2
+            }
+          ],
+          "notes": "High certainty; Identified by prominent front grille design, distinctive side body lines. Environment: outdoor/street environment.",
+          "full_specs": {
+            "price": "$25,000-45,000",
+            "engine": "2.0L-2.5L + Hybrid",
+            "horsepower": "169-301 HP",
+            "acceleration": "0-60 mph in 7.2-8.5 seconds",
+            "drivetrain": "FWD/AWD",
+            "features": [
+              "Toyota Safety Sense",
+              "Hybrid Synergy Drive",
+              "CVT Transmission"
+            ]
+          },
+          "technical_specs": {
+            "estimated_engine": "Inline-6 Turbo",
+            "estimated_horsepower": "380-400 HP",
+            "estimated_displacement": "3.0L",
+            "estimated_performance_tier": "Sports Car",
+            "drivetrain": "RWD",
+            "visual_performance_indicators": []
+          }
+        },
+        "adjusted_confidence": 0.95,
+        "confidence_adjustments": [
+          0.05
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 600,
+  "image_height": 399,
+  "detection_type": "objects",
+  "processing_time_ms": 1292.0238971710205,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T15:52:54.134225",
+  "result_id": "683fcbd4-9d5d-482e-a966-dd22d59fe4c2",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 30912.812,
+    "files_created": [
+      "outputs\\683fcbd4-9d5d-482e-a966-dd22d59fe4c2.json",
+      "outputs\\683fcbd4-9d5d-482e-a966-dd22d59fe4c2.jpg",
+      "outputs\\683fcbd4-9d5d-482e-a966-dd22d59fe4c2_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

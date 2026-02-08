@@ -1,0 +1,488 @@
+/* Enhanced Accuracy Display Styles - Append to main CSS */
+
+/* Accuracy Indicators */
+.accuracy-indicator {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    backdrop-filter: blur(8px);
+}
+
+.accuracy-indicator.high-reliability {
+    background: rgba(0, 255, 171, 0.15);
+    border: 1px solid #00FFAB;
+    color: #00FFAB;
+    box-shadow: 0 0 12px rgba(0, 255, 171, 0.3);
+}
+
+.accuracy-indicator.experimental-reliability {
+    background: rgba(255, 212, 0, 0.15);
+    border: 1px solid #FFD700;
+    color: #FFD700;
+    box-shadow: 0 0 12px rgba(255, 212, 0, 0.3);
+}
+
+.accuracy-indicator.low-reliability {
+    background: rgba(255, 76, 41, 0.15);
+    border: 1px solid #FF4C29;
+    color: #FF4C29;
+    box-shadow: 0 0 12px rgba(255, 76, 41, 0.3);
+}
+
+/* Confidence Badge Classes */
+.confidence-badge.confidence-high {
+    background: rgba(0, 255, 171, 0.2);
+    border: 1px solid #00FFAB;
+    color: #00FFAB;
+}
+
+.confidence-badge.confidence-medium {
+    background: rgba(255, 212, 0, 0.2);
+    border: 1px solid #FFD700;
+    color: #FFD700;
+}
+
+.confidence-badge.confidence-low {
+    background: rgba(255, 76, 41, 0.2);
+    border: 1px solid #FF4C29;
+    color: #FF4C29;
+}
+
+/* Accuracy Disclaimer */
+.accuracy-disclaimer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 8px;
+    border-left: 4px solid;
+}
+
+.accuracy-disclaimer.high-reliability {
+    background: rgba(0, 255, 171, 0.05);
+    border-left-color: #00FFAB;
+    color: #00FFAB;
+}
+
+.accuracy-disclaimer.experimental-reliability {
+    background: rgba(255, 212, 0, 0.05);
+    border-left-color: #FFD700;
+    color: #FFD700;
+}
+
+.accuracy-disclaimer.low-reliability {
+    background: rgba(255, 76, 41, 0.05);
+    border-left-color: #FF4C29;
+    color: #FF4C29;
+}
+
+/* Enhanced Image Actions */
+.btn-accuracy {
+    background: rgba(139, 92, 246, 0.1);
+    border: 1px solid #8B5CF6;
+    color: #8B5CF6;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-accuracy:hover {
+    background: rgba(139, 92, 246, 0.2);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+
+/* Professional No-Brand Detection Styles */
+.no-brand-detection {
+    background: rgba(0, 255, 171, 0.05);
+    border-left: 3px solid #00FFAB;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+.no-brand-detection .label {
+    color: #00FFAB;
+    font-weight: 600;
+}
+
+.no-brand-detection .value.professional {
+    color: #00FFAB;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+
+.no-brand-detection .info-text {
+    font-size: 12px;
+    color: #8B949E;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+/* Enhanced Detection Card Styles */
+.detection-card {
+    background: #21262D;
+    border: 1px solid #30363D;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 12px 0;
+    transition: all 0.3s ease;
+}
+
+.detection-card:hover {
+    border-color: #00FFAB;
+    box-shadow: 0 4px 16px rgba(0, 255, 171, 0.1);
+    transform: translateY(-2px);
+}
+
+.detection-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.object-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.object-number {
+    background: #30363D;
+    color: #00FFAB;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.object-name {
+    color: #EAEAEA;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.detection-details-expanded .detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 8px 0;
+    border-bottom: 1px solid #30363D;
+}
+
+.detection-details-expanded .detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-item .label {
+    color: #8B949E;
+    font-size: 13px;
+    font-weight: 500;
+    min-width: 100px;
+}
+
+.detail-item .value {
+    color: #EAEAEA;
+    font-size: 13px;
+    text-align: right;
+    flex: 1;
+}
+
+/* Ultra-Professional Result Display */
+.professional-banner {
+    background: linear-gradient(135deg, rgba(13, 17, 23, 0.9), rgba(33, 38, 45, 0.9));
+    border: 1px solid #30363D;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 12px 0;
+    backdrop-filter: blur(8px);
+}
+
+.analysis-type {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.method-badge, .model-badge {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.method-badge {
+    background: rgba(0, 255, 171, 0.15);
+    color: #00FFAB;
+    border: 1px solid #00FFAB;
+}
+
+.model-badge {
+    background: rgba(0, 217, 255, 0.15);
+    color: #00D9FF;
+    border: 1px solid #00D9FF;
+}
+
+.confidence-display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.confidence-label {
+    color: #8B949E;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.confidence-value {
+    font-size: 14px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.accuracy-warning {
+    background: rgba(255, 212, 0, 0.05);
+    border: 1px solid #FFD700;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 8px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.accuracy-warning i {
+    color: #FFD700;
+    margin-top: 2px;
+}
+
+.warning-content {
+    flex: 1;
+    color: #EAEAEA;
+    font-size: 13px;
+}
+
+.warning-content strong {
+    color: #FFD700;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.reliability-indicator {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Professional Detection Cards */
+.detection-card {
+    background: rgba(48, 54, 61, 0.6);
+    border: 1px solid #30363D;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.detection-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.object-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.object-number {
+    background: rgba(0, 255, 171, 0.2);
+    color: #00FFAB;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.object-name {
+    color: #EAEAEA;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.confidence-indicator {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+/* Detection Details */
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(48, 54, 61, 0.5);
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-item .label {
+    color: #8B949E;
+    font-size: 12px;
+    font-weight: 500;
+    min-width: 80px;
+}
+
+.detail-item .value {
+    color: #EAEAEA;
+    font-size: 12px;
+    text-align: right;
+    flex: 1;
+}
+
+.experimental-warning {
+    background: rgba(255, 212, 0, 0.05);
+    border-radius: 6px;
+    padding: 8px;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.experimental-tag {
+    background: rgba(255, 212, 0, 0.2);
+    color: #FFD700;
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-size: 9px;
+    font-weight: 700;
+    margin-left: 4px;
+}
+
+.conservative-tag {
+    background: rgba(0, 255, 171, 0.2);
+    color: #00FFAB;
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-size: 9px;
+    font-weight: 700;
+    margin-left: 4px;
+}
+
+.warning-text, .info-text {
+    font-size: 10px;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.warning-text {
+    color: #FFD700;
+}
+
+.info-text {
+    color: #00FFAB;
+}
+
+.no-brand {
+    color: #8B949E !important;
+}
+
+/* Professional Summary Cards */
+.professional-summary {
+    margin: 16px 0;
+}
+
+.summary-card {
+    background: rgba(33, 38, 45, 0.8);
+    border: 1px solid #30363D;
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.summary-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(0, 255, 171, 0.1);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00FFAB;
+    font-size: 18px;
+}
+
+.summary-content h5 {
+    color: #EAEAEA;
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.summary-content p {
+    color: #8B949E;
+    margin: 0;
+    font-size: 12px;
+}
+
+.category-professional {
+    background: rgba(48, 54, 61, 0.4);
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 4px;
+}
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.category-name {
+    color: #EAEAEA;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.category-badge {
+    background: rgba(0, 255, 171, 0.2);
+    color: #00FFAB;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+}

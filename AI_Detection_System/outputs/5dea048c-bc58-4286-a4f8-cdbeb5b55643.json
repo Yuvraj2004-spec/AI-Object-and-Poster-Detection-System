@@ -1,0 +1,134 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "blue large person",
+      "confidence": 0.9502859115600586,
+      "bbox": {
+        "x1": 421.3355712890625,
+        "y1": 141.88653564453125,
+        "x2": 1124.111328125,
+        "y2": 715.078125
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "blue large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 95.0% (high)",
+          "Size Category: large | Aspect Ratio: 1.22",
+          "Primary Color: BLUE",
+          "RGB Values: R:74 G:89 B:112 | Brightness: 92/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            74.13410903340068,
+            89.65061777147349,
+            112.31885689700684
+          ],
+          "brightness": 92.034527900627
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 1.2247386759581882,
+          "compactness": 0.7773582951393341,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.9502859115600586,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.9,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.8502859115600586,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 27,
+      "class_name": "black tie",
+      "confidence": 0.37819308042526245,
+      "bbox": {
+        "x1": 736.7091674804688,
+        "y1": 591.810546875,
+        "x2": 919.9075317382812,
+        "y2": 717.781982421875
+      },
+      "additional_info": {
+        "base_class": "tie",
+        "enhanced_name": "black tie",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: TIE",
+          "Detection Confidence: 37.8% (low)",
+          "Size Category: medium | Aspect Ratio: 1.45",
+          "Primary Color: BLACK",
+          "RGB Values: R:54 G:55 B:38 | Brightness: 49/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.76 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "black",
+          "rgb_values": [
+            54.131686822173435,
+            55.562160355178925,
+            38.361045092625325
+          ],
+          "brightness": 49.351630756659226
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.4523809523809523,
+          "compactness": 0.7583235139807085,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.37819308042526245,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3403737723827362,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.2781930804252625,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 476.72176361083984,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T20:57:53.065171",
+  "result_id": "5dea048c-bc58-4286-a4f8-cdbeb5b55643",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 37923.75,
+    "files_created": [
+      "outputs\\5dea048c-bc58-4286-a4f8-cdbeb5b55643.json",
+      "outputs\\5dea048c-bc58-4286-a4f8-cdbeb5b55643.jpg",
+      "outputs\\5dea048c-bc58-4286-a4f8-cdbeb5b55643_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

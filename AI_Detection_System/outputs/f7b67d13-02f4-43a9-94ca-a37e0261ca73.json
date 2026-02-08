@@ -1,0 +1,20 @@
+{
+  "detections": [],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 129.4546127319336,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T14:36:43.471665",
+  "result_id": "f7b67d13-02f4-43a9-94ca-a37e0261ca73",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 15054.156,
+    "files_created": [
+      "outputs\\f7b67d13-02f4-43a9-94ca-a37e0261ca73.json",
+      "outputs\\f7b67d13-02f4-43a9-94ca-a37e0261ca73.jpg",
+      "outputs\\f7b67d13-02f4-43a9-94ca-a37e0261ca73_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

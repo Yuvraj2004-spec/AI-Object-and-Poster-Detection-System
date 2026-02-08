@@ -1,0 +1,203 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.6057747602462769,
+      "bbox": {
+        "x1": 228.298583984375,
+        "y1": 38.32763671875,
+        "x2": 1269.40771484375,
+        "y2": 708.2633056640625
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "matte",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: PERSON",
+          "🟡 Detection Confidence: 60.6% (medium)",
+          "📐 Size: large | Aspect Ratio: 1.55 (horizontal/wide)",
+          "🎨 Primary Color: GRAY (dark)",
+          "   RGB: R:60 G:65 B:70 | Brightness: 65/255",
+          "🔬 Material/Surface: clothing fabric, matte",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: adult, adult, child",
+          "⬡ Shape: compact (compactness: 0.75)",
+          "   Pattern: uncertain",
+          "👤 Analysis: Body proportions, posture, size estimation",
+          "🔒 Privacy: No facial recognition or biometric analysis performed"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            60.22853922859283,
+            65.7038488452696,
+            70.03736393195521
+          ],
+          "brightness": 65.32325066860588
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.5537313432835822,
+          "compactness": 0.7483852240835732,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.6057747602462769,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.5997170126438142,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.5057747602462769,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "green large person",
+      "confidence": 0.16982610523700714,
+      "bbox": {
+        "x1": 508.0325927734375,
+        "y1": 37.4010009765625,
+        "x2": 1260.39404296875,
+        "y2": 646.0963134765625
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "green large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: PERSON",
+          "🟠 Detection Confidence: 17.0% (low)",
+          "📐 Size: large | Aspect Ratio: 1.23 (balanced)",
+          "🎨 Primary Color: GREEN (moderate)",
+          "   RGB: R:107 G:157 B:155 | Brightness: 140/255",
+          "🔬 Material/Surface: clothing fabric",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: adult, adult, child",
+          "⬡ Shape: compact (compactness: 0.78)",
+          "   Pattern: uncertain",
+          "👤 Analysis: Body proportions, posture, size estimation",
+          "🔒 Privacy: No facial recognition or biometric analysis performed"
+        ],
+        "color_analysis": {
+          "dominant_color": "green",
+          "rgb_values": [
+            107.40732680171512,
+            157.17577994901706,
+            155.1373996669763
+          ],
+          "brightness": 139.9068354725695
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.2348111658456487,
+          "compactness": 0.7767020930803491,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.16982610523700714,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.16812784418463708,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 59,
+      "class_name": "large bed",
+      "confidence": 0.15223552286624908,
+      "bbox": {
+        "x1": 11.322265625,
+        "y1": 88.11590576171875,
+        "x2": 1262.114990234375,
+        "y2": 715.4584350585938
+      },
+      "additional_info": {
+        "base_class": "bed",
+        "enhanced_name": "large bed",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: BED",
+          "🟠 Detection Confidence: 15.2% (low)",
+          "📐 Size: large | Aspect Ratio: 2.00 (horizontal/wide)",
+          "🎨 Primary Color: GRAY (dark)",
+          "   RGB: R:49 G:52 B:61 | Brightness: 54/255",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "⬡ Shape: compact (compactness: 0.70)",
+          "   Pattern: uncertain",
+          "🤖 Analysis: AI pattern recognition with multi-scale feature extraction"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            49.505965122587334,
+            52.135821012056496,
+            61.57858315783798
+          ],
+          "brightness": 54.40678976416061
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.9952153110047848,
+          "compactness": 0.6985034424949234,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.15223552286624908,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.1507131676375866,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 1651.4811515808105,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T08:26:48.648340",
+  "result_id": "bb7a466d-9b33-4dff-9bd6-505936b6a900",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 4147.328,
+    "files_created": [
+      "outputs\\bb7a466d-9b33-4dff-9bd6-505936b6a900.json",
+      "outputs\\bb7a466d-9b33-4dff-9bd6-505936b6a900.jpg",
+      "outputs\\bb7a466d-9b33-4dff-9bd6-505936b6a900_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "blue large person",
+      "confidence": 0.895632266998291,
+      "bbox": {
+        "x1": 292.78125,
+        "y1": 164.40496826171875,
+        "x2": 1191.5174560546875,
+        "y2": 712.5833129882812
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "blue large person",
+        "characteristics": [
+          "clothing fabric",
+          "matte",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 89.6% (high)",
+          "Size Category: large | Aspect Ratio: 1.64",
+          "Primary Color: BLUE",
+          "RGB Values: R:70 G:78 B:111 | Brightness: 87/255",
+          "Material/Surface: clothing fabric, matte",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            70.01984968006937,
+            78.65252740382691,
+            111.3607849279493
+          ],
+          "brightness": 86.67772067061519
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.6405109489051095,
+          "compactness": 0.7390568412730825,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.895632266998291,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.8866759443283082,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.795632266998291,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 57,
+      "class_name": "black large couch",
+      "confidence": 0.29781675338745117,
+      "bbox": {
+        "x1": 77.6572265625,
+        "y1": 346.955322265625,
+        "x2": 1276.055419921875,
+        "y2": 710.70068359375
+      },
+      "additional_info": {
+        "base_class": "couch",
+        "enhanced_name": "black large couch",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: COUCH",
+          "Detection Confidence: 29.8% (low)",
+          "Size Category: large | Aspect Ratio: 3.29",
+          "Primary Color: BLACK",
+          "RGB Values: R:49 G:51 B:49 | Brightness: 50/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.56 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "black",
+          "rgb_values": [
+            49.917218159794245,
+            51.27158677524618,
+            49.38585655193762
+          ],
+          "brightness": 50.19155382899268
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 3.293956043956044,
+          "compactness": 0.5606702464653145,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.29781675338745117,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.2948385858535767,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.19781675338745117,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 1506.2892436981201,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T12:55:17.291891",
+  "result_id": "68a81e33-c740-4c9e-84b7-d20cda90a0b0",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 8967.984,
+    "files_created": [
+      "outputs\\68a81e33-c740-4c9e-84b7-d20cda90a0b0.json",
+      "outputs\\68a81e33-c740-4c9e-84b7-d20cda90a0b0.jpg",
+      "outputs\\68a81e33-c740-4c9e-84b7-d20cda90a0b0_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

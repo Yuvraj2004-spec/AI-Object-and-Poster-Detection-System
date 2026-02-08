@@ -1,0 +1,133 @@
+{
+  "detections": [
+    {
+      "class_id": 67,
+      "class_name": "large cell phone",
+      "confidence": 0.6467086672782898,
+      "bbox": {
+        "x1": 150.84423828125,
+        "y1": 204.88311767578125,
+        "x2": 939.2041015625,
+        "y2": 653.236572265625
+      },
+      "additional_info": {
+        "base_class": "cell phone",
+        "enhanced_name": "large cell phone",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: CELL PHONE",
+          "Detection Confidence: 64.7% (medium)",
+          "Size Category: large | Aspect Ratio: 1.76",
+          "Primary Color: GRAY",
+          "RGB Values: R:56 G:45 B:62 | Brightness: 55/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.73 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            56.91405673666992,
+            45.0179950927608,
+            62.26033365864638
+          ],
+          "brightness": 54.73079516269237
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.757238307349666,
+          "compactness": 0.7259674732020527,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.6467086672782898,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.640241580605507,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.5467086672782898,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 56,
+      "class_name": "large chair",
+      "confidence": 0.27866291999816895,
+      "bbox": {
+        "x1": 46.260986328125,
+        "y1": 2.18603515625,
+        "x2": 1172.9473876953125,
+        "y2": 714.2330322265625
+      },
+      "additional_info": {
+        "base_class": "chair",
+        "enhanced_name": "large chair",
+        "characteristics": [
+          "wood",
+          "office chair",
+          "dining chair"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: CHAIR",
+          "Detection Confidence: 27.9% (low)",
+          "Size Category: large | Aspect Ratio: 1.58",
+          "Primary Color: GRAY",
+          "RGB Values: R:63 G:55 B:70 | Brightness: 63/255",
+          "Material/Surface: wood",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: office chair, dining chair"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            63.30202124117248,
+            55.200229813806345,
+            70.483911942341
+          ],
+          "brightness": 62.99538766577327
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.5814606741573034,
+          "compactness": 0.7454639430555365,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.27866291999816895,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.2758762907981873,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.17866291999816894,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 1314.558506011963,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T14:36:16.980381",
+  "result_id": "2fba7c0b-8967-46bb-9c97-7bbc2d8116ef",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 15027.671,
+    "files_created": [
+      "outputs\\2fba7c0b-8967-46bb-9c97-7bbc2d8116ef.json",
+      "outputs\\2fba7c0b-8967-46bb-9c97-7bbc2d8116ef.jpg",
+      "outputs\\2fba7c0b-8967-46bb-9c97-7bbc2d8116ef_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

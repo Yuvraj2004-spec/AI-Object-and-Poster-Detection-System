@@ -1,0 +1,145 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "furniture",
+      "confidence": 0.9271583557128906,
+      "bbox": {
+        "x1": 204.3310546875,
+        "y1": 233.6397705078125,
+        "x2": 913.681396484375,
+        "y2": 714.205810546875
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "furniture",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            65.4355430355819,
+            62.70823803472456,
+            76.70083360258644
+          ],
+          "brightness": 68.28153822429763
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 1.474012474012474,
+          "compactness": 0.7564696115163669,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.83,
+        "analysis_reliability": "claude_intelligence",
+        "claude_analysis": "Claude reasoning: Large object with leg-like structures in indoor context suggests furniture",
+        "multi_scale_confidence": 0.9,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3562149405479431,
+      "bbox": {
+        "x1": 960.2444458007812,
+        "y1": 1.95355224609375,
+        "x2": 1278.734130859375,
+        "y2": 710.6078491210938
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "person",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            68.00713639578781,
+            67.8881105622988,
+            106.76768438555558
+          ],
+          "brightness": 80.88764378121407
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.44851904090267986,
+          "compactness": 0.6711114706018596,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.3562149405479431,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3918364346027375,
+        "scale_consistency": "good",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 16,
+      "class_name": "dog",
+      "confidence": 0.29244282841682434,
+      "bbox": {
+        "x1": 960.121826171875,
+        "y1": 3.48797607421875,
+        "x2": 1278.945068359375,
+        "y2": 712.1697998046875
+      },
+      "additional_info": {
+        "base_class": "dog",
+        "enhanced_name": "dog",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            79.92881210796983,
+            80.5034217880547,
+            118.71606078804739
+          ],
+          "brightness": 93.04943156135731
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.44851904090267986,
+          "compactness": 0.6711114706018596,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.29244282841682434,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.2895184001326561,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 2150.3913402557373,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T17:43:12.588650",
+  "result_id": "9e54553d-d346-4f56-b412-e8e2d1709a50",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 37527.0,
+    "files_created": [
+      "outputs\\9e54553d-d346-4f56-b412-e8e2d1709a50.json",
+      "outputs\\9e54553d-d346-4f56-b412-e8e2d1709a50.jpg",
+      "outputs\\9e54553d-d346-4f56-b412-e8e2d1709a50_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

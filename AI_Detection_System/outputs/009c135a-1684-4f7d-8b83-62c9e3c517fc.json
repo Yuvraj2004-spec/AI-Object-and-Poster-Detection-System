@@ -1,0 +1,183 @@
+{
+  "detections": [
+    {
+      "class_id": 63,
+      "class_name": "black large laptop",
+      "confidence": 0.533879280090332,
+      "bbox": {
+        "x1": 213.2015380859375,
+        "y1": 294.1890563964844,
+        "x2": 1079.9959716796875,
+        "y2": 693.9373779296875
+      },
+      "additional_info": {
+        "base_class": "laptop",
+        "enhanced_name": "black large laptop",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: LAPTOP",
+          "Detection Confidence: 53.4% (medium)",
+          "Size Category: large | Aspect Ratio: 2.17",
+          "Primary Color: BLACK",
+          "RGB Values: R:30 G:35 B:47 | Brightness: 38/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.68 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "black",
+          "rgb_values": [
+            30.927205747744374,
+            35.38369467270132,
+            47.008621145129126
+          ],
+          "brightness": 37.77317385519161
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 2.1704260651629075,
+          "compactness": 0.6780197601955391,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.533879280090332,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.5285404872894288,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.43387928009033205,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 73,
+      "class_name": "red large book",
+      "confidence": 0.39475563168525696,
+      "bbox": {
+        "x1": 0.60198974609375,
+        "y1": 359.96453857421875,
+        "x2": 152.2599639892578,
+        "y2": 649.8901977539062
+      },
+      "additional_info": {
+        "base_class": "book",
+        "enhanced_name": "red large book",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: BOOK",
+          "Detection Confidence: 39.5% (low)",
+          "Size Category: large | Aspect Ratio: 0.52",
+          "Primary Color: RED",
+          "RGB Values: R:186 G:172 B:154 | Brightness: 171/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.71 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "red",
+          "rgb_values": [
+            186.55229575550226,
+            172.69786703946826,
+            154.53787139289875
+          ],
+          "brightness": 171.26267806262308
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.5241379310344828,
+          "compactness": 0.7081402986053976,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.39475563168525696,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.39080807536840445,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.294755631685257,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 64,
+      "class_name": "black mouse",
+      "confidence": 0.3193105161190033,
+      "bbox": {
+        "x1": 198.05975341796875,
+        "y1": 473.09332275390625,
+        "x2": 502.002685546875,
+        "y2": 567.4876098632812
+      },
+      "additional_info": {
+        "base_class": "mouse",
+        "enhanced_name": "black mouse",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: MOUSE",
+          "Detection Confidence: 31.9% (low)",
+          "Size Category: medium | Aspect Ratio: 3.23",
+          "Primary Color: BLACK",
+          "RGB Values: R:27 G:34 B:48 | Brightness: 37/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.56 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "black",
+          "rgb_values": [
+            27.69434282804177,
+            34.441095660535545,
+            48.34135400707665
+          ],
+          "brightness": 36.825597498551325
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 3.234042553191489,
+          "compactness": 0.5645274677680006,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.3193105161190033,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.287379464507103,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.2193105161190033,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 384.25707817077637,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T12:55:42.904745",
+  "result_id": "009c135a-1684-4f7d-8b83-62c9e3c517fc",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 8993.593,
+    "files_created": [
+      "outputs\\009c135a-1684-4f7d-8b83-62c9e3c517fc.json",
+      "outputs\\009c135a-1684-4f7d-8b83-62c9e3c517fc.jpg",
+      "outputs\\009c135a-1684-4f7d-8b83-62c9e3c517fc_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

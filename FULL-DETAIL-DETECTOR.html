@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎯 AI Vision - Complete Object Analysis</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 1400px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 { font-size: 3em; margin-bottom: 15px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        .header p { font-size: 1.2em; opacity: 0.95; }
+        
+        .content { padding: 40px; }
+        
+        .upload-area {
+            border: 4px dashed #667eea;
+            border-radius: 20px;
+            padding: 80px 40px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8ebff 100%);
+        }
+        
+        .upload-area:hover { transform: scale(1.02); border-color: #764ba2; }
+        .upload-icon { font-size: 5em; margin-bottom: 20px; }
+        .upload-text { font-size: 1.5em; color: #333; font-weight: bold; margin-bottom: 10px; }
+        .upload-hint { color: #666; font-size: 1em; }
+        
+        .button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            border-radius: 12px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 10px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .button:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6); }
+        
+        #canvas {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            display: none;
+            margin: 30px auto;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 60px;
+            font-size: 1.5em;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .spinner {
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid #667eea;
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        
+        .hidden { display: none; }
+        
+        .stats {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: center;
+            color: white;
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+        
+        .stat-item {
+            display: inline-block;
+            margin: 0 40px;
+            padding: 20px;
+        }
+        
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .stat-label {
+            font-size: 1.1em;
+            margin-top: 10px;
+            opacity: 0.95;
+        }
+        
+        .result-card {
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8ebff 100%);
+            border-left: 6px solid #667eea;
+            padding: 30px;
+            margin: 25px 0;
+            border-radius: 15px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .result-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 8px 30px rgba(102, 126, 234, 0.3);
+        }
+        
+        .result-name {
+            font-size: 2em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .result-confidence {
+            font-size: 1.3em;
+            color: #667eea;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .result-details {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+        
+        .section-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 20px;
+            margin: 20px -25px 15px -25px;
+            font-size: 1.3em;
+            font-weight: bold;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+        }
+        
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 2px solid #f0f0f0;
+            transition: background 0.2s;
+        }
+        
+        .detail-row:hover { background: #f8f9ff; }
+        .detail-row:last-child { border-bottom: none; }
+        
+        .detail-label {
+            font-weight: 700;
+            color: #555;
+            font-size: 1.05em;
+        }
+        
+        .detail-value {
+            color: #333;
+            font-weight: 500;
+            text-align: right;
+            max-width: 60%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 AI Vision Analysis</h1>
+            <p>Advanced Object Detection with Complete Specifications & Analysis</p>
+            <p style="margin-top: 10px; font-size: 1em; opacity: 0.9;">Powered by TensorFlow.js COCO-SSD Model</p>
+        </div>
+
+        <div class="content">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📸</div>
+                <div class="upload-text">Upload Image for Complete AI Analysis</div>
+                <div class="upload-hint">Supports JPG, PNG, GIF | Drag & Drop or Click to Browse</div>
+                <input type="file" id="fileInput" accept="image/*" style="display: none;">
+            </div>
+
+            <div style="text-align: center;">
+                <button class="button" id="uploadBtn">📁 Upload Image</button>
+                <button class="button" id="cameraBtn">📷 Use Camera</button>
+                <button class="button hidden" id="captureBtn">📸 Capture Photo</button>
+            </div>
+
+            <div id="cameraContainer" class="hidden" style="margin: 30px 0;">
+                <video id="video" autoplay playsinline style="max-width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);"></video>
+            </div>
+
+            <img id="imagePreview" style="max-width: 100%; display: none; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); margin: 30px 0;" />
+            <canvas id="canvas"></canvas>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <div>🔍 Analyzing Image with AI...</div>
+                <p style="font-size: 0.8em; margin-top: 15px; opacity: 0.8;">Processing objects, calculating specifications, and generating detailed analysis...</p>
+            </div>
+
+            <div id="stats" class="stats hidden">
+                <div class="stat-item">
+                    <div class="stat-number" id="objectCount">0</div>
+                    <div class="stat-label">Objects Detected</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="avgConfidence">0%</div>
+                    <div class="stat-label">Average Confidence</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="processingTime">0ms</div>
+                    <div class="stat-label">Processing Time</div>
+                </div>
+            </div>
+
+            <div id="results"></div>
+        </div>
+    </div>
+
+    <script>
+        let model = null;
+        let stream = null;
+
+        // Comprehensive object knowledge base
+        const objectDatabase = {
+            car: {
+                icon: '🚗', category: 'Vehicle',
+                description: 'Four-wheeled motor vehicle designed for road transportation of passengers',
+                typical_features: ['4 wheels', 'windshield', 'doors', 'headlights', 'taillights', 'mirrors', 'engine compartment'],
+                real_dimensions: { length: '4.2-5.0m', width: '1.7-2.0m', height: '1.4-1.6m', weight: '1200-2000kg' },
+                materials: ['steel/aluminum body', 'tempered glass windows', 'rubber tires', 'plastic/metal trim', 'fabric/leather interior'],
+                variants: ['Sedan', 'SUV', 'Hatchback', 'Coupe', 'Convertible', 'Wagon', 'Crossover'],
+                common_colors: ['White', 'Black', 'Silver', 'Gray', 'Red', 'Blue', 'Green'],
+                price_range: '$15,000 - $50,000 (Standard), $50,000 - $100,000+ (Luxury/Performance)',
+                top_brands: ['Toyota', 'Honda', 'Ford', 'BMW', 'Mercedes-Benz', 'Tesla', 'Audi', 'Volkswagen', 'Chevrolet'],
+                use_cases: ['Personal transportation', 'Family travel', 'Commuting', 'Business', 'Recreational'],
+                typical_speed: '0-200 km/h', fuel_type: ['Gasoline', 'Diesel', 'Electric', 'Hybrid'],
+                seating_capacity: '2-8 passengers'
+            },
+            person: {
+                icon: '👤', category: 'Human',
+                description: 'Human being detected in the image',
+                typical_features: ['Head', 'Torso', 'Arms', 'Legs', 'Clothing', 'Footwear'],
+                real_dimensions: { height: '150-190cm', weight: '50-100kg' },
+                postures: ['Standing', 'Sitting', 'Walking', 'Running', 'Crouching', 'Jumping'],
+                clothing_types: ['Formal wear', 'Casual wear', 'Sports wear', 'Work uniform', 'Traditional attire'],
+                activities: ['Walking', 'Standing', 'Sitting', 'Working', 'Exercising', 'Interacting']
+            },
+            bicycle: {
+                icon: '🚲', category: 'Vehicle',
+                description: 'Two-wheeled pedal-powered vehicle for personal transportation',
+                typical_features: ['2 wheels', 'frame', 'handlebars', 'pedals', 'seat', 'chain', 'brakes'],
+                real_dimensions: { length: '1.7-1.8m', width: '0.6m', height: '1.0-1.1m', weight: '7-15kg' },
+                materials: ['Aluminum/steel/carbon fiber frame', 'rubber tires', 'plastic/leather seat'],
+                types: ['Road bike', 'Mountain bike', 'BMX', 'Electric bike', 'Hybrid', 'Cruiser'],
+                price_range: '$200 - $3,000+',
+                use_cases: ['Exercise', 'Commuting', 'Recreation', 'Sport', 'Delivery'],
+                speed: '15-30 km/h (average)', max_speed: '60+ km/h (downhill)'
+            },
+            motorcycle: {
+                icon: '🏍️', category: 'Vehicle',
+                description: 'Two-wheeled motorized vehicle for personal transportation',
+                typical_features: ['Engine', '2 wheels', 'handlebars', 'fuel tank', 'exhaust pipe', 'seat', 'footpegs'],
+                real_dimensions: { length: '2.0-2.3m', width: '0.7-0.9m', height: '1.0-1.2m', weight: '150-300kg' },
+                types: ['Sport bike', 'Cruiser', 'Touring', 'Dirt bike', 'Scooter', 'Adventure'],
+                engine_capacity: '50cc - 1800cc', top_speed: '80-320 km/h',
+                price_range: '$5,000 - $40,000+',
+                fuel_type: ['Gasoline', 'Electric']
+            },
+            truck: {
+                icon: '🚚', category: 'Vehicle',
+                description: 'Large motor vehicle designed for transporting goods and materials',
+                typical_features: ['Cargo bed/box', 'Cabin', 'Large wheels', 'Heavy-duty frame', 'Loading area'],
+                real_dimensions: { length: '5-12m', width: '2-2.5m', height: '2-4m', weight: '3000-15000kg' },
+                types: ['Pickup truck', 'Box truck', 'Semi-trailer', 'Dump truck', 'Flatbed', 'Refrigerated'],
+                capacity: '500kg - 40,000kg', price_range: '$30,000 - $150,000+'
+            },
+            dog: {
+                icon: '🐕', category: 'Animal',
+                description: 'Domestic canine animal, commonly kept as pet',
+                typical_features: ['Four legs', 'Tail', 'Fur/hair', 'Ears', 'Snout', 'Paws'],
+                breeds: ['Labrador', 'German Shepherd', 'Golden Retriever', 'Bulldog', 'Beagle', 'Poodle', 'Husky'],
+                size_categories: ['Small (<10kg)', 'Medium (10-25kg)', 'Large (25-45kg)', 'Giant (45kg+)'],
+                colors: ['Brown', 'Black', 'White', 'Golden', 'Gray', 'Spotted', 'Multi-colored'],
+                lifespan: '10-13 years (average)'
+            },
+            cat: {
+                icon: '🐱', category: 'Animal',
+                description: 'Domestic feline animal, commonly kept as pet',
+                typical_features: ['Four legs', 'Tail', 'Fur', 'Whiskers', 'Pointed ears', 'Retractable claws'],
+                breeds: ['Persian', 'Siamese', 'Maine Coon', 'Bengal', 'Ragdoll', 'British Shorthair'],
+                size: '3-10kg', colors: ['Orange', 'Black', 'White', 'Gray', 'Tabby', 'Calico'],
+                lifespan: '12-18 years'
+            },
+            chair: {
+                icon: '🪑', category: 'Furniture',
+                description: 'Piece of furniture designed for sitting',
+                typical_features: ['Seat', 'Backrest', 'Legs/base', 'Armrests (optional)', 'Cushioning'],
+                types: ['Office chair', 'Dining chair', 'Armchair', 'Recliner', 'Stool', 'Lounge chair'],
+                materials: ['Wood', 'Metal', 'Plastic', 'Fabric upholstery', 'Leather', 'Foam padding'],
+                dimensions: { height: '80-120cm', width: '40-80cm', depth: '40-60cm' },
+                price_range: '$50 - $2,000+'
+            },
+            bottle: {
+                icon: '🍾', category: 'Container',
+                description: 'Container designed for holding and transporting liquids',
+                typical_features: ['Cylindrical body', 'Neck', 'Cap/lid', 'Label', 'Base'],
+                materials: ['Glass', 'Plastic (PET)', 'Aluminum', 'Stainless steel'],
+                types: ['Water bottle', 'Wine bottle', 'Beer bottle', 'Soda bottle', 'Sports bottle'],
+                sizes: ['250ml', '330ml', '500ml', '750ml', '1L', '1.5L', '2L'],
+                recyclable: 'Yes', price_range: '$0.50 - $50 (depending on contents)'
+            },
+            cup: {
+                icon: '☕', category: 'Container',
+                description: 'Small container used for drinking beverages',
+                typical_features: ['Cylindrical/conical body', 'Handle (optional)', 'Rim', 'Base'],
+                materials: ['Ceramic', 'Glass', 'Plastic', 'Paper', 'Stainless steel', 'Porcelain'],
+                types: ['Coffee mug', 'Tea cup', 'Disposable cup', 'Travel mug', 'Espresso cup'],
+                capacity: '150-500ml', price_range: '$2 - $50'
+            },
+            book: {
+                icon: '📖', category: 'Media',
+                description: 'Bound collection of printed pages containing text and/or images',
+                typical_features: ['Cover', 'Spine', 'Pages', 'Title', 'Author name', 'ISBN'],
+                types: ['Hardcover', 'Paperback', 'Textbook', 'Novel', 'Magazine', 'Comic book'],
+                dimensions: ['Pocket (A6: 10×15cm)', 'Standard (A5: 15×21cm)', 'Large (A4: 21×30cm)'],
+                page_count: '50-1000+ pages', price_range: '$5 - $100+'
+            },
+            laptop: {
+                icon: '💻', category: 'Electronics',
+                description: 'Portable personal computer with integrated screen and keyboard',
+                typical_features: ['LCD/LED screen', 'Keyboard', 'Touchpad', 'Ports', 'Battery', 'Webcam'],
+                brands: ['Apple MacBook', 'Dell', 'HP', 'Lenovo', 'ASUS', 'Acer', 'MSI'],
+                screen_sizes: ['11-inch', '13-inch', '14-inch', '15-inch', '17-inch'],
+                price_range: '$300 - $3,000+',
+                weight: '1-3kg', battery_life: '4-20 hours',
+                use_cases: ['Work', 'Gaming', 'Content creation', 'Education', 'Entertainment']
+            },
+            'cell phone': {
+                icon: '📱', category: 'Electronics',
+                description: 'Portable mobile communication and computing device',
+                typical_features: ['Touchscreen', 'Camera(s)', 'Buttons', 'Speaker', 'Microphone', 'Sensors'],
+                brands: ['Apple iPhone', 'Samsung Galaxy', 'Google Pixel', 'OnePlus', 'Xiaomi', 'Huawei'],
+                screen_sizes: ['5-inch', '6-inch', '6.5-inch', '7-inch'],
+                price_range: '$200 - $1,500+',
+                features: ['5G', 'Multi-camera', 'Facial recognition', 'Fingerprint sensor', 'Wireless charging']
+            },
+            backpack: {
+                icon: '🎒', category: 'Accessory',
+                description: 'Bag with shoulder straps worn on the back for carrying items',
+                typical_features: ['Shoulder straps', 'Main compartment', 'Pockets', 'Zippers', 'Back panel'],
+                types: ['School backpack', 'Hiking backpack', 'Laptop backpack', 'Travel backpack', 'Tactical'],
+                materials: ['Nylon', 'Polyester', 'Canvas', 'Leather'],
+                capacity: '15-60 liters', price_range: '$20 - $300+'
+            },
+            umbrella: {
+                icon: '☂️', category: 'Accessory',
+                description: 'Collapsible canopy device for protection from rain or sun',
+                typical_features: ['Canopy', 'Ribs', 'Shaft', 'Handle', 'Opening mechanism'],
+                types: ['Compact/folding', 'Standard', 'Golf umbrella', 'Beach umbrella', 'Patio umbrella'],
+                diameter: '80-150cm', materials: ['Nylon/polyester canopy', 'Metal/fiberglass ribs'],
+                price_range: '$10 - $100'
+            },
+            handbag: {
+                icon: '👜', category: 'Accessory',
+                description: 'Fashion bag carried by hand or on shoulder for personal items',
+                typical_features: ['Handles/straps', 'Main compartment', 'Closure (zipper/clasp)', 'Interior pockets'],
+                types: ['Tote', 'Clutch', 'Satchel', 'Crossbody', 'Hobo', 'Messenger'],
+                materials: ['Leather', 'Synthetic leather', 'Canvas', 'Suede', 'Nylon'],
+                price_range: '$30 - $5,000+'
+            },
+            bus: {
+                icon: '🚌', category: 'Vehicle',
+                description: 'Large motor vehicle for transporting multiple passengers',
+                typical_features: ['Large cabin', 'Multiple seats', 'Wide doors', 'Large windows'],
+                capacity: '30-100 passengers', length: '10-18m',
+                types: ['City bus', 'School bus', 'Tour bus', 'Double-decker']
+            },
+            train: {
+                icon: '🚂', category: 'Vehicle',
+                description: 'Rail-bound vehicle for mass transportation',
+                typical_features: ['Multiple cars', 'Rails', 'Wheels', 'Windows', 'Doors'],
+                types: ['Passenger train', 'Freight train', 'Subway', 'High-speed rail'],
+                speed: '80-350 km/h'
+            },
+            airplane: {
+                icon: '✈️', category: 'Vehicle',
+                description: 'Powered flying vehicle with fixed wings',
+                typical_features: ['Wings', 'Fuselage', 'Tail', 'Engines', 'Landing gear'],
+                types: ['Commercial airliner', 'Private jet', 'Cargo plane', 'Fighter jet'],
+                speed: '500-900 km/h (commercial)'
+            },
+            bird: {
+                icon: '🐦', category: 'Animal',
+                description: 'Warm-blooded vertebrate with feathers and wings',
+                typical_features: ['Feathers', 'Wings', 'Beak', 'Claws', 'Tail feathers'],
+                common_types: ['Sparrow', 'Pigeon', 'Eagle', 'Parrot', 'Crow', 'Seagull'],
+                size: 'Varies 5cm-150cm wingspan'
+            },
+            horse: {
+                icon: '🐴', category: 'Animal',
+                description: 'Large four-legged mammal used for riding and work',
+                typical_features: ['Four legs', 'Mane', 'Tail', 'Hooves', 'Large body'],
+                height: '1.4-1.8m', weight: '380-1000kg',
+                breeds: ['Arabian', 'Thoroughbred', 'Quarter Horse', 'Mustang']
+            },
+            sheep: {
+                icon: '🐑', category: 'Animal',
+                description: 'Domesticated ruminant animal raised for wool and meat',
+                typical_features: ['Wool coat', 'Four legs', 'Hooves', 'Rectangular pupils'],
+                weight: '45-160kg', lifespan: '10-12 years'
+            },
+            cow: {
+                icon: '🐄', category: 'Animal',
+                description: 'Large domesticated bovine animal raised for dairy and meat',
+                typical_features: ['Four legs', 'Udders (female)', 'Horns (some breeds)', 'Large body'],
+                weight: '400-900kg', height: '1.3-1.5m'
+            },
+            elephant: {
+                icon: '🐘', category: 'Animal',
+                description: 'Largest land mammal with distinctive trunk',
+                typical_features: ['Long trunk', 'Large ears', 'Tusks', 'Thick gray skin', 'Four legs'],
+                height: '2.5-4m', weight: '2500-6000kg'
+            },
+            bear: {
+                icon: '🐻', category: 'Animal',
+                description: 'Large carnivorous or omnivorous mammal',
+                typical_features: ['Fur coat', 'Four legs', 'Sharp claws', 'Round ears', 'Strong build'],
+                types: ['Brown bear', 'Black bear', 'Polar bear', 'Panda'],
+                weight: '60-800kg'
+            },
+            zebra: {
+                icon: '🦓', category: 'Animal',
+                description: 'African equine with distinctive black and white stripes',
+                typical_features: ['Black and white stripes', 'Four legs', 'Hooves', 'Mane', 'Tail'],
+                height: '1.2-1.5m', weight: '220-450kg'
+            },
+            giraffe: {
+                icon: '🦒', category: 'Animal',
+                description: 'Tallest land animal with extremely long neck',
+                typical_features: ['Very long neck', 'Long legs', 'Spotted pattern', 'Small horns'],
+                height: '4.5-6m', weight: '800-1900kg'
+            }
+        };
+
+        // Load model
+        async function loadModel() {
+            try {
+                console.log('Loading AI model...');
+                model = await cocoSsd.load();
+                console.log('✅ Model loaded successfully!');
+            } catch (error) {
+                console.error('Error loading model:', error);
+                alert('Failed to load AI model. Please refresh the page.');
+            }
+        }
+
+        loadModel();
+
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const uploadBtn = document.getElementById('uploadBtn');
+        const cameraBtn = document.getElementById('cameraBtn');
+        const captureBtn = document.getElementById('captureBtn');
+        const imagePreview = document.getElementById('imagePreview');
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        const loading = document.getElementById('loading');
+        const results = document.getElementById('results');
+        const stats = document.getElementById('stats');
+        const video = document.getElementById('video');
+        const cameraContainer = document.getElementById('cameraContainer');
+
+        uploadBtn.addEventListener('click', () => fileInput.click());
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) handleImageUpload(file);
+        });
+
+        uploadArea.addEventListener('click', () => fileInput.click());
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.style.transform = 'scale(1.03)';
+        });
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.style.transform = 'scale(1)';
+        });
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.style.transform = 'scale(1)';
+            const file = e.dataTransfer.files[0];
+            if (file && file.type.startsWith('image/')) handleImageUpload(file);
+        });
+
+        cameraBtn.addEventListener('click', async () => {
+            try {
+                stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } });
+                video.srcObject = stream;
+                cameraContainer.classList.remove('hidden');
+                captureBtn.classList.remove('hidden');
+                imagePreview.style.display = 'none';
+                canvas.style.display = 'none';
+            } catch (error) {
+                alert('Could not access camera: ' + error.message);
+            }
+        });
+
+        captureBtn.addEventListener('click', () => {
+            canvas.width = video.videoWidth;
+            canvas.height = video.videoHeight;
+            ctx.drawImage(video, 0, 0);
+            if (stream) stream.getTracks().forEach(track => track.stop());
+            cameraContainer.classList.add('hidden');
+            captureBtn.classList.add('hidden');
+            canvas.style.display = 'block';
+            detectObjects(canvas);
+        });
+
+        async function handleImageUpload(file) {
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                imagePreview.src = e.target.result;
+                imagePreview.style.display = 'block';
+                canvas.style.display = 'none';
+                imagePreview.onload = () => detectObjects(imagePreview);
+            };
+            reader.readAsDataURL(file);
+        }
+
+        async function detectObjects(imageElement) {
+            if (!model) {
+                alert('AI model is still loading. Please wait and try again.');
+                return;
+            }
+
+            loading.classList.remove('hidden');
+            results.innerHTML = '';
+            stats.classList.add('hidden');
+
+            const startTime = performance.now();
+
+            try {
+                const predictions = await model.detect(imageElement);
+                const endTime = performance.now();
+                const processingTime = Math.round(endTime - startTime);
+
+                canvas.width = imageElement.width || imageElement.videoWidth;
+                canvas.height = imageElement.height || imageElement.videoHeight;
+                ctx.drawImage(imageElement, 0, 0);
+                canvas.style.display = 'block';
+                imagePreview.style.display = 'none';
+
+                predictions.forEach(prediction => {
+                    ctx.strokeStyle = '#00ff00';
+                    ctx.lineWidth = 4;
+                    ctx.strokeRect(prediction.bbox[0], prediction.bbox[1], prediction.bbox[2], prediction.bbox[3]);
+                    ctx.fillStyle = '#00ff00';
+                    ctx.font = 'bold 20px Arial';
+                    const label = `${prediction.class} ${Math.round(prediction.score * 100)}%`;
+                    ctx.fillText(label, prediction.bbox[0], prediction.bbox[1] - 8);
+                });
+
+                displayResults(predictions, processingTime);
+                
+            } catch (error) {
+                console.error('Detection error:', error);
+                alert('Error detecting objects: ' + error.message);
+            } finally {
+                loading.classList.add('hidden');
+            }
+        }
+
+        function displayResults(predictions, processingTime) {
+            if (predictions.length === 0) {
+                results.innerHTML = '<div class="result-card"><div class="result-name">❌ NO OBJECTS DETECTED</div><p>Try uploading a clearer image with better lighting.</p></div>';
+                return;
+            }
+
+            const avgConfidence = Math.round(predictions.reduce((sum, p) => sum + p.score, 0) / predictions.length * 100);
+            document.getElementById('objectCount').textContent = predictions.length;
+            document.getElementById('avgConfidence').textContent = avgConfidence + '%';
+            document.getElementById('processingTime').textContent = processingTime + 'ms';
+            stats.classList.remove('hidden');
+
+            results.innerHTML = predictions.map((pred, index) => {
+                const db = objectDatabase[pred.class] || {};
+                const icon = db.icon || '🔍';
+                const width = Math.round(pred.bbox[2]);
+                const height = Math.round(pred.bbox[3]);
+                const area = width * height;
+                const centerX = Math.round(pred.bbox[0] + width / 2);
+                const centerY = Math.round(pred.bbox[1] + height / 2);
+                
+                let html = `
+                    <div class="result-card">
+                        <div class="result-name">${icon} ${pred.class.toUpperCase()}</div>
+                        <div class="result-confidence">
+                            Confidence: ${Math.round(pred.score * 100)}% 
+                            ${pred.score >= 0.9 ? '⭐⭐⭐⭐⭐ EXCELLENT' : pred.score >= 0.8 ? '⭐⭐⭐⭐ HIGH' : pred.score >= 0.6 ? '⭐⭐⭐ GOOD' : '⭐⭐ MODERATE'}
+                        </div>
+                        <div class="result-details">
+                `;
+                
+                // BASIC INFORMATION
+                html += `<div class="section-header">📋 BASIC INFORMATION</div>`;
+                html += `<div class="detail-row"><span class="detail-label">Detection ID</span><span class="detail-value">#${String(index+1).padStart(3,'0')}</span></div>`;
+                html += `<div class="detail-row"><span class="detail-label">Object Name</span><span class="detail-value">${pred.class}</span></div>`;
+                if (db.category) html += `<div class="detail-row"><span class="detail-label">Category</span><span class="detail-value">${db.category}</span></div>`;
+                if (db.description) html += `<div class="detail-row"><span class="detail-label">Description</span><span class="detail-value">${db.description}</span></div>`;
+                
+                // DETECTION METRICS
+                html += `<div class="section-header">🎯 DETECTION METRICS</div>`;
+                html += `<div class="detail-row"><span class="detail-label">Confidence Score</span><span class="detail-value">${(pred.score * 100).toFixed(2)}%</span></div>`;
+                html += `<div class="detail-row"><span class="detail-label">Accuracy Level</span><span class="detail-value">${pred.score >= 0.9 ? '🟢 VERY HIGH' : pred.score >= 0.8 ? '🟢 HIGH' : pred.score >= 0.6 ? '🟡 MEDIUM' : '🔴 LOW'}</span></div>`;
+                html += `<div class="detail-row"><span class="detail-label">Detection Quality</span><span class="detail-value">${pred.score >= 0.8 ? 'Excellent - Highly Reliable' : pred.score >= 0.6 ? 'Good - Reliable' : 'Fair - Moderate Confidence'}</span></div>`;
+                
+                // SPATIAL ANALYSIS
+                html += `<div class="section-header">📐 SPATIAL ANALYSIS</div>`;
+                html += `<div class="detail-row"><span class="detail-label">Bounding Box (X, Y, W, H)</span><span class="detail-value">${Math.round(pred.bbox[0])}, ${Math.round(pred.bbox[1])}, ${width}, ${height}</span></div>`;
+                html += `<div class="detail-row"><span class="detail-label">Center Point</span><span class="detail-value">(${centerX}, ${centerY})</span></div>`;
+                html += `<div class="detail-row"><span class="detail-label">Width in Image</span><span class="detail-value">${width} pixels</span></div>`;
+                html += `<div class="detail-row"><span class="detail-label">Height in Image</span><span class="detail-value">${height} pixels</span></div>`;
+                html += `<div class="detail-row"><span class="detail-label">Total Area</span><span class="detail-value">${area.toLocaleString()} px²</span></div>`;
+                html += `<div class="detail-row"><span class="detail-label">Aspect Ratio</span><span class="detail-value">${(width/height).toFixed(2)}:1</span></div>`;
+                html += `<div class="detail-row"><span class="detail-label">Size Category</span><span class="detail-value">${area < 5000 ? 'Small' : area < 20000 ? 'Medium' : area < 50000 ? 'Medium-Large' : 'Large'}</span></div>`;
+                
+                // OBJECT SPECIFICATIONS
+                if (db.typical_features || db.real_dimensions || db.materials) {
+                    html += `<div class="section-header">🔬 OBJECT SPECIFICATIONS</div>`;
+                    if (db.typical_features) html += `<div class="detail-row"><span class="detail-label">Typical Features</span><span class="detail-value">${db.typical_features.join(', ')}</span></div>`;
+                    if (db.real_dimensions) {
+                        for (let [key, val] of Object.entries(db.real_dimensions)) {
+                            html += `<div class="detail-row"><span class="detail-label">${key.charAt(0).toUpperCase() + key.slice(1)}</span><span class="detail-value">${val}</span></div>`;
+                        }
+                    }
+                    if (db.materials) html += `<div class="detail-row"><span class="detail-label">Materials</span><span class="detail-value">${db.materials.join(', ')}</span></div>`;
+                }
+                
+                // VARIANTS & TYPES
+                if (db.types || db.variants || db.breeds) {
+                    html += `<div class="section-header">📊 VARIANTS & TYPES</div>`;
+                    if (db.types) html += `<div class="detail-row"><span class="detail-label">Types</span><span class="detail-value">${db.types.join(', ')}</span></div>`;
+                    if (db.variants) html += `<div class="detail-row"><span class="detail-label">Variants</span><span class="detail-value">${db.variants.join(', ')}</span></div>`;
+                    if (db.breeds) html += `<div class="detail-row"><span class="detail-label">Breeds</span><span class="detail-value">${db.breeds.join(', ')}</span></div>`;
+                }
+                
+                // COMMERCIAL INFO
+                if (db.price_range || db.top_brands || db.brands) {
+                    html += `<div class="section-header">💰 COMMERCIAL INFORMATION</div>`;
+                    if (db.price_range) html += `<div class="detail-row"><span class="detail-label">Price Range</span><span class="detail-value">${db.price_range}</span></div>`;
+                    if (db.top_brands) html += `<div class="detail-row"><span class="detail-label">Top Brands</span><span class="detail-value">${db.top_brands.join(', ')}</span></div>`;
+                    if (db.brands) html += `<div class="detail-row"><span class="detail-label">Brands</span><span class="detail-value">${db.brands.join(', ')}</span></div>`;
+                }
+                
+                // ADDITIONAL DETAILS
+                if (db.use_cases || db.fuel_type || db.capacity || db.speed) {
+                    html += `<div class="section-header">ℹ️ ADDITIONAL DETAILS</div>`;
+                    if (db.use_cases) html += `<div class="detail-row"><span class="detail-label">Use Cases</span><span class="detail-value">${db.use_cases.join(', ')}</span></div>`;
+                    if (db.fuel_type) html += `<div class="detail-row"><span class="detail-label">Fuel Type</span><span class="detail-value">${db.fuel_type.join(', ')}</span></div>`;
+                    if (db.capacity) html += `<div class="detail-row"><span class="detail-label">Capacity</span><span class="detail-value">${db.capacity}</span></div>`;
+                    if (db.speed) html += `<div class="detail-row"><span class="detail-label">Speed</span><span class="detail-value">${db.speed}</span></div>`;
+                    if (db.seating_capacity) html += `<div class="detail-row"><span class="detail-label">Seating</span><span class="detail-value">${db.seating_capacity}</span></div>`;
+                }
+                
+                html += `</div></div>`;
+                return html;
+            }).join('');
+        }
+    </script>
+</body>
+</html>

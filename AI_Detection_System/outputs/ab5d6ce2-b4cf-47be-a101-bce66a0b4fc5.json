@@ -1,0 +1,242 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.8853200078010559,
+      "bbox": {
+        "x1": 391.6150817871094,
+        "y1": 199.32989501953125,
+        "x2": 1095.2037353515625,
+        "y2": 719.5678100585938
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 88.5% (high)",
+          "Size Category: large | Aspect Ratio: 1.35",
+          "Primary Color: GRAY",
+          "RGB Values: R:74 G:75 B:70 | Brightness: 74/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            74.71619615855343,
+            75.38477594592146,
+            70.64180104603803
+          ],
+          "brightness": 73.5809243835043
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.353846153846154,
+          "compactness": 0.7675914767792403,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.8853200078010559,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.8764668077230454,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.7853200078010559,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 27,
+      "class_name": "red tie",
+      "confidence": 0.4064125716686249,
+      "bbox": {
+        "x1": 777.9942626953125,
+        "y1": 603.395263671875,
+        "x2": 903.3184814453125,
+        "y2": 719.63916015625
+      },
+      "additional_info": {
+        "base_class": "tie",
+        "enhanced_name": "red tie",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: TIE",
+          "Detection Confidence: 40.6% (low)",
+          "Size Category: medium | Aspect Ratio: 1.09",
+          "Primary Color: RED",
+          "RGB Values: R:74 G:64 B:29 | Brightness: 56/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.78 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "red",
+          "rgb_values": [
+            74.70036357774131,
+            64.16927321651423,
+            29.487312143500017
+          ],
+          "brightness": 56.118982979251854
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.0862068965517242,
+          "compactness": 0.7840346249193276,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.4064125716686249,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3657713145017624,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.3064125716686249,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 79,
+      "class_name": "blue toothbrush",
+      "confidence": 0.39728230237960815,
+      "bbox": {
+        "x1": 386.3549499511719,
+        "y1": 199.98764038085938,
+        "x2": 466.4994812011719,
+        "y2": 364.6590881347656
+      },
+      "additional_info": {
+        "base_class": "toothbrush",
+        "enhanced_name": "blue toothbrush",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: TOOTHBRUSH",
+          "Detection Confidence: 39.7% (low)",
+          "Size Category: medium | Aspect Ratio: 0.48",
+          "Primary Color: BLUE",
+          "RGB Values: R:98 G:107 B:123 | Brightness: 110/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.69 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            98.27326914922074,
+            107.28076030333256,
+            123.86803069501352
+          ],
+          "brightness": 109.80735338252227
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.48484848484848486,
+          "compactness": 0.6892999783215527,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.39728230237960815,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.35755407214164736,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.2972823023796082,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 79,
+      "class_name": "blue toothbrush",
+      "confidence": 0.26554983854293823,
+      "bbox": {
+        "x1": 342.0157470703125,
+        "y1": 210.341796875,
+        "x2": 410.8193359375,
+        "y2": 367.2188720703125
+      },
+      "additional_info": {
+        "base_class": "toothbrush",
+        "enhanced_name": "blue toothbrush",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: TOOTHBRUSH",
+          "Detection Confidence: 26.6% (low)",
+          "Size Category: medium | Aspect Ratio: 0.43",
+          "Primary Color: BLUE",
+          "RGB Values: R:95 G:109 B:124 | Brightness: 110/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.66 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            95.92216314827166,
+            109.97054705499991,
+            124.43842867212301
+          ],
+          "brightness": 110.11037962513153
+        },
+        "size_category": "medium",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.43312101910828027,
+          "compactness": 0.6602973398886065,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.26554983854293823,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.23899485468864443,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.16554983854293823,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 643.2759761810303,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T14:35:23.281556",
+  "result_id": "ab5d6ce2-b4cf-47be-a101-bce66a0b4fc5",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 14973.968,
+    "files_created": [
+      "outputs\\ab5d6ce2-b4cf-47be-a101-bce66a0b4fc5.json",
+      "outputs\\ab5d6ce2-b4cf-47be-a101-bce66a0b4fc5.jpg",
+      "outputs\\ab5d6ce2-b4cf-47be-a101-bce66a0b4fc5_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "white large person",
+      "confidence": 0.5500510931015015,
+      "bbox": {
+        "x1": 316.5760803222656,
+        "y1": 189.576416015625,
+        "x2": 1279.8966064453125,
+        "y2": 713.0184326171875
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "white large person",
+        "characteristics": [
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: medium",
+          "Relative size in image: large",
+          "Dominant color detected: white (brightness: 210/255)",
+          "Brand identification: Not determined from visual features",
+          "Visual characteristics: adult, adult",
+          "Analysis method: Body proportions and relative size estimation"
+        ],
+        "color_analysis": {
+          "dominant_color": "white",
+          "rgb_values": [
+            206.39460218940494,
+            210.74798062669933,
+            212.61725444499933
+          ],
+          "brightness": 209.9199457537012
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.8377862595419847,
+          "compactness": 0.7167599430579729,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.5500510931015015,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.5445505821704866,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.4500510931015015,
+        "confidence_adjustments": [
+          -0.1
+        ]
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 104.94351387023926,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T08:16:00.764011",
+  "result_id": "5148136d-22b1-44b8-bf3b-242acb185db8",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 125080.2050381,
+    "files_created": [
+      "outputs\\5148136d-22b1-44b8-bf3b-242acb185db8.json",
+      "outputs\\5148136d-22b1-44b8-bf3b-242acb185db8.jpg",
+      "outputs\\5148136d-22b1-44b8-bf3b-242acb185db8_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.8344972729682922,
+      "bbox": {
+        "x1": 79.737060546875,
+        "y1": 108.2353515625,
+        "x2": 1087.998291015625,
+        "y2": 712.8701171875
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 83.4% (high)",
+          "Size Category: large | Aspect Ratio: 1.67",
+          "Primary Color: GRAY",
+          "RGB Values: R:58 G:64 B:69 | Brightness: 64/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            58.811133254520485,
+            64.46784202274345,
+            69.49858899499682
+          ],
+          "brightness": 64.25918809075358
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.6688741721854305,
+          "compactness": 0.7359442277325133,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.8344972729682922,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.8261523002386094,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.7344972729682923,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 65,
+      "class_name": "large remote",
+      "confidence": 0.19024869799613953,
+      "bbox": {
+        "x1": 457.81622314453125,
+        "y1": 226.21380615234375,
+        "x2": 726.3807983398438,
+        "y2": 354.864013671875
+      },
+      "additional_info": {
+        "base_class": "remote",
+        "enhanced_name": "large remote",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: REMOTE",
+          "Detection Confidence: 19.0% (low)",
+          "Size Category: large | Aspect Ratio: 2.10",
+          "Primary Color: BROWN",
+          "RGB Values: R:128 G:95 B:66 | Brightness: 97/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.69 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "brown",
+          "rgb_values": [
+            128.7756374220085,
+            95.9545644361357,
+            66.89349472016079
+          ],
+          "brightness": 97.20789885943499
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 2.1015625,
+          "compactness": 0.6853212469641545,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.19024869799613953,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.17122382819652557,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 67,
+      "class_name": "large cell phone",
+      "confidence": 0.16675926744937897,
+      "bbox": {
+        "x1": 456.9593811035156,
+        "y1": 226.7137451171875,
+        "x2": 726.2393798828125,
+        "y2": 355.67724609375
+      },
+      "additional_info": {
+        "base_class": "cell phone",
+        "enhanced_name": "large cell phone",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: CELL PHONE",
+          "Detection Confidence: 16.7% (low)",
+          "Size Category: large | Aspect Ratio: 2.09",
+          "Primary Color: BROWN",
+          "RGB Values: R:127 G:95 B:66 | Brightness: 96/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.69 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "brown",
+          "rgb_values": [
+            127.77621857787247,
+            95.42945226684546,
+            66.10892066635665
+          ],
+          "brightness": 96.4381971703582
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 2.0930232558139537,
+          "compactness": 0.6863270387376593,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.16675926744937897,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.15008334070444107,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "ocr_text": {
+          "detected": false,
+          "text": "",
+          "language": "unknown",
+          "confidence": 0.0,
+          "word_count": 0,
+          "error": null
+        },
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 611.3789081573486,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T20:55:09.082604",
+  "result_id": "2b01c09b-2152-42ce-a41c-753567842922",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 37759.765,
+    "files_created": [
+      "outputs\\2b01c09b-2152-42ce-a41c-753567842922.json",
+      "outputs\\2b01c09b-2152-42ce-a41c-753567842922.jpg",
+      "outputs\\2b01c09b-2152-42ce-a41c-753567842922_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

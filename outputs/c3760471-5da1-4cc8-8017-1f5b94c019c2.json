@@ -1,0 +1,22 @@
+{
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6227220892906189,
+      "bbox": {
+        "x1": 12.344088554382324,
+        "y1": 80.27494812011719,
+        "x2": 725.0,
+        "y2": 421.9200439453125
+      }
+    }
+  ],
+  "image_width": 725,
+  "image_height": 510,
+  "detection_type": "objects",
+  "processing_time_ms": 155.7769775390625,
+  "model_name": "YOLO",
+  "timestamp": "2025-09-30T04:35:40.075206",
+  "result_id": "c3760471-5da1-4cc8-8017-1f5b94c019c2"
+}

@@ -1,0 +1,75 @@
+{
+  "detections": [
+    {
+      "class_id": 63,
+      "class_name": "black large laptop",
+      "confidence": 0.48790571093559265,
+      "bbox": {
+        "x1": 359.051513671875,
+        "y1": 291.02032470703125,
+        "x2": 1093.41845703125,
+        "y2": 684.3519897460938
+      },
+      "additional_info": {
+        "base_class": "laptop",
+        "enhanced_name": "black large laptop",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: LAPTOP",
+          "Detection Confidence: 48.8% (low)",
+          "Size Category: large | Aspect Ratio: 1.87",
+          "Primary Color: BLACK",
+          "RGB Values: R:30 G:34 B:43 | Brightness: 36/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.71 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "black",
+          "rgb_values": [
+            30.418399299965078,
+            34.25392593283292,
+            43.10555347648414
+          ],
+          "brightness": 35.925959569760714
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.8676844783715012,
+          "compactness": 0.7132386502414829,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.48790571093559265,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.4830266538262368,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.3879057109355927,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 332.6857089996338,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T12:55:45.583318",
+  "result_id": "143b442d-27dd-482c-95b6-651fae2db260",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 8996.265,
+    "files_created": [
+      "outputs\\143b442d-27dd-482c-95b6-651fae2db260.json",
+      "outputs\\143b442d-27dd-482c-95b6-651fae2db260.jpg",
+      "outputs\\143b442d-27dd-482c-95b6-651fae2db260_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "detections": [
+    {
+      "class_id": 22,
+      "class_name": "large zebra",
+      "confidence": 0.7408379912376404,
+      "bbox": {
+        "x1": 226.1476593017578,
+        "y1": 58.145416259765625,
+        "x2": 959.2866821289062,
+        "y2": 1075.9696044921875
+      },
+      "additional_info": {
+        "base_class": "zebra",
+        "enhanced_name": "large zebra",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: medium",
+          "Relative size in image: large",
+          "Dominant color detected: gray (brightness: 83/255)",
+          "Brand identification: Not determined from visual features",
+          "Analysis method: Computer vision pattern recognition"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            68.57879889088765,
+            84.82159495936072,
+            96.98154967194796
+          ],
+          "brightness": 83.46064784073211
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 0.7207472959685349,
+          "compactness": 0.7646660438299451,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.7408379912376404,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.733429611325264,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.6408379912376404,
+        "confidence_adjustments": [
+          -0.1
+        ]
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.3273436427116394,
+      "bbox": {
+        "x1": 229.14877319335938,
+        "y1": 50.729129791259766,
+        "x2": 968.5170288085938,
+        "y2": 1080.0
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "AI Detection confidence: low",
+          "Relative size in image: large",
+          "Dominant color detected: gray (brightness: 82/255)",
+          "Brand identification: Not determined from visual features",
+          "Visual characteristics: adult, adult",
+          "Analysis method: Body proportions and relative size estimation"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            67.57008946753025,
+            83.5237384552728,
+            95.47577807848444
+          ],
+          "brightness": 82.18986866709584
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.7174757281553398,
+          "compactness": 0.7640970276362617,
+          "complexity": 0.4,
+          "shape_match": "good"
+        },
+        "classification_confidence": 0.3273436427116394,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3600780069828034,
+        "scale_consistency": "good",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.3773436427116394,
+        "confidence_adjustments": [
+          0.05
+        ]
+      }
+    }
+  ],
+  "image_width": 1080,
+  "image_height": 1080,
+  "detection_type": "objects",
+  "processing_time_ms": 154.27470207214355,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T08:02:40.680737",
+  "result_id": "cb86d733-ac15-4e5f-a934-332c79b6f4ec",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 124280.1212042,
+    "files_created": [
+      "outputs\\cb86d733-ac15-4e5f-a934-332c79b6f4ec.json",
+      "outputs\\cb86d733-ac15-4e5f-a934-332c79b6f4ec.jpg",
+      "outputs\\cb86d733-ac15-4e5f-a934-332c79b6f4ec_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

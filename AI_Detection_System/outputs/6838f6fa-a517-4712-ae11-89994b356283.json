@@ -1,0 +1,80 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "blue large person",
+      "confidence": 0.9295911192893982,
+      "bbox": {
+        "x1": 354.2127380371094,
+        "y1": 46.84881591796875,
+        "x2": 1177.3822021484375,
+        "y2": 712.5136108398438
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "blue large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 93.0% (high)",
+          "Size Category: large | Aspect Ratio: 1.24",
+          "Primary Color: BLUE",
+          "RGB Values: R:51 G:61 B:79 | Brightness: 64/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            51.75423041279825,
+            61.82068838471157,
+            79.29189813780621
+          ],
+          "brightness": 64.28893897843868
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 1.2357357357357357,
+          "compactness": 0.7766429396539969,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.9295911192893982,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.9,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.8295911192893982,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 416.0158634185791,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T20:57:01.690168",
+  "result_id": "6838f6fa-a517-4712-ae11-89994b356283",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 37872.375,
+    "files_created": [
+      "outputs\\6838f6fa-a517-4712-ae11-89994b356283.json",
+      "outputs\\6838f6fa-a517-4712-ae11-89994b356283.jpg",
+      "outputs\\6838f6fa-a517-4712-ae11-89994b356283_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

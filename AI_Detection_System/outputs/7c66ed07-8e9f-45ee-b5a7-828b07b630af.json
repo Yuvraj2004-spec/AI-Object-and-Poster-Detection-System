@@ -1,0 +1,63 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "furniture",
+      "confidence": 0.9355973601341248,
+      "bbox": {
+        "x1": 347.6941833496094,
+        "y1": 199.2364501953125,
+        "x2": 1035.3087158203125,
+        "y2": 716.94921875
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "furniture",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            74.06469513490802,
+            89.71258192966586,
+            109.15372098227388
+          ],
+          "brightness": 90.97699934894926
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 1.3307543520309477,
+          "compactness": 0.7695291163586966,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.83,
+        "analysis_reliability": "claude_intelligence",
+        "claude_analysis": "Claude reasoning: Large object with leg-like structures in indoor context suggests furniture",
+        "multi_scale_confidence": 0.9,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 1417.3979759216309,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-07T07:45:26.788838",
+  "result_id": "7c66ed07-8e9f-45ee-b5a7-828b07b630af",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 88061.203,
+    "files_created": [
+      "outputs\\7c66ed07-8e9f-45ee-b5a7-828b07b630af.json",
+      "outputs\\7c66ed07-8e9f-45ee-b5a7-828b07b630af.jpg",
+      "outputs\\7c66ed07-8e9f-45ee-b5a7-828b07b630af_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

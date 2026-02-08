@@ -1,0 +1,188 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.8527100086212158,
+      "bbox": {
+        "x1": 146.522216796875,
+        "y1": 108.78399658203125,
+        "x2": 1068.1182861328125,
+        "y2": 713.5735473632812
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 85.3% (high)",
+          "Size Category: large | Aspect Ratio: 1.52",
+          "Primary Color: GRAY",
+          "RGB Values: R:51 G:58 B:62 | Brightness: 58/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            51.97661320171922,
+            58.335482033483906,
+            62.48390431754575
+          ],
+          "brightness": 57.598666517582956
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.5239669421487603,
+          "compactness": 0.7514615330113602,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.8527100086212158,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.8441829085350038,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.7527100086212158,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 65,
+      "class_name": "red large remote",
+      "confidence": 0.25399789214134216,
+      "bbox": {
+        "x1": 381.4122314453125,
+        "y1": 256.2772216796875,
+        "x2": 595.3040771484375,
+        "y2": 425.311279296875
+      },
+      "additional_info": {
+        "base_class": "remote",
+        "enhanced_name": "red large remote",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: REMOTE",
+          "Detection Confidence: 25.4% (low)",
+          "Size Category: large | Aspect Ratio: 1.27",
+          "Primary Color: RED",
+          "RGB Values: R:71 G:53 B:41 | Brightness: 56/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.77 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "red",
+          "rgb_values": [
+            71.3125774354416,
+            53.93180881361796,
+            41.66518623872106
+          ],
+          "brightness": 55.63652416259354
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.2662721893491125,
+          "compactness": 0.7744418371054014,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.25399789214134216,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.22859810292720795,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "adjusted_confidence": 0.15399789214134216,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 65,
+      "class_name": "blue large remote",
+      "confidence": 0.18724213540554047,
+      "bbox": {
+        "x1": 180.44610595703125,
+        "y1": 229.09934997558594,
+        "x2": 471.491943359375,
+        "y2": 399.9208984375
+      },
+      "additional_info": {
+        "base_class": "remote",
+        "enhanced_name": "blue large remote",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: REMOTE",
+          "Detection Confidence: 18.7% (low)",
+          "Size Category: large | Aspect Ratio: 1.71",
+          "Primary Color: BLUE",
+          "RGB Values: R:49 G:61 B:80 | Brightness: 64/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.73 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            49.73739620170941,
+            61.9356046481526,
+            80.68935529213645
+          ],
+          "brightness": 64.12078538066616
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.7117647058823529,
+          "compactness": 0.7308179472873005,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.18724213540554047,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.18536971405148508,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 465.5890464782715,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T20:55:06.315278",
+  "result_id": "ef59cfa1-09de-4234-8ff8-0b96108569be",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 37757.0,
+    "files_created": [
+      "outputs\\ef59cfa1-09de-4234-8ff8-0b96108569be.json",
+      "outputs\\ef59cfa1-09de-4234-8ff8-0b96108569be.jpg",
+      "outputs\\ef59cfa1-09de-4234-8ff8-0b96108569be_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "large person",
+      "confidence": 0.5784175992012024,
+      "bbox": {
+        "x1": 359.5816650390625,
+        "y1": 66.44793701171875,
+        "x2": 1103.276611328125,
+        "y2": 712.3670043945312
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 57.8% (medium)",
+          "Size Category: large | Aspect Ratio: 1.15",
+          "Primary Color: GRAY",
+          "RGB Values: R:49 G:60 B:69 | Brightness: 60/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            49.91513788134352,
+            60.61137748106455,
+            69.83924760416637
+          ],
+          "brightness": 60.12192098885814
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.151702786377709,
+          "compactness": 0.7814828809220576,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.5784175992012024,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.5726334232091904,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.4784175992012024,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 16,
+      "class_name": "large dog",
+      "confidence": 0.5168448090553284,
+      "bbox": {
+        "x1": 359.3376770019531,
+        "y1": 69.31988525390625,
+        "x2": 1103.0673828125,
+        "y2": 711.7089233398438
+      },
+      "additional_info": {
+        "base_class": "dog",
+        "enhanced_name": "large dog",
+        "characteristics": [
+          "small breed",
+          "medium breed"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: DOG",
+          "Detection Confidence: 51.7% (medium)",
+          "Size Category: large | Aspect Ratio: 1.16",
+          "Primary Color: GRAY",
+          "RGB Values: R:50 G:60 B:69 | Brightness: 60/255",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: small breed, medium breed",
+          "Shape Compactness: 0.78 (1.0 = perfect circle/square)"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            50.04292968104585,
+            60.55236503710029,
+            69.82052022382453
+          ],
+          "brightness": 60.138604980656886
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.158878504672897,
+          "compactness": 0.781132190964781,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.5168448090553284,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.5116763609647752,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.4168448090553284,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 732.8102588653564,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T20:45:19.040036",
+  "result_id": "3682ee9e-a4e4-4e7a-a90f-50bba2236667",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 37169.734,
+    "files_created": [
+      "outputs\\3682ee9e-a4e4-4e7a-a90f-50bba2236667.json",
+      "outputs\\3682ee9e-a4e4-4e7a-a90f-50bba2236667.jpg",
+      "outputs\\3682ee9e-a4e4-4e7a-a90f-50bba2236667_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

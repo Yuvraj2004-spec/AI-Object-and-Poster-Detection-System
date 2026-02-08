@@ -1,0 +1,112 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "furniture",
+      "confidence": 0.8517107367515564,
+      "bbox": {
+        "x1": 328.6435852050781,
+        "y1": 143.08587646484375,
+        "x2": 1155.6142578125,
+        "y2": 714.0615844726562
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "furniture",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            70.26859737495963,
+            66.84898671573741,
+            82.28836923568683
+          ],
+          "brightness": 73.1353177754613
+        },
+        "size_category": "large",
+        "confidence_level": "high",
+        "shape_analysis": {
+          "aspect_ratio": 1.4483362521891419,
+          "compactness": 0.7589863040754727,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.83,
+        "analysis_reliability": "claude_intelligence",
+        "claude_analysis": "Claude reasoning: Large object with leg-like structures in indoor context suggests furniture",
+        "multi_scale_confidence": 0.843193629384041,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 39,
+      "class_name": "bottle",
+      "confidence": 0.39436769485473633,
+      "bbox": {
+        "x1": 1164.26806640625,
+        "y1": 417.4256591796875,
+        "x2": 1226.53515625,
+        "y2": 548.4569091796875
+      },
+      "additional_info": {
+        "base_class": "bottle",
+        "enhanced_name": "bottle",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            47.63230659990827,
+            48.8838244693832,
+            64.61848616137773
+          ],
+          "brightness": 53.71153907688974
+        },
+        "size_category": "small",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.4732824427480916,
+          "compactness": 0.682898762176669,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.39436769485473633,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3549309253692627,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "medium",
+        "ocr_text": {
+          "detected": false,
+          "text": "",
+          "language": "unknown",
+          "confidence": 0.0,
+          "word_count": 0,
+          "error": null
+        },
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 1487.1883392333984,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T17:42:54.534015",
+  "result_id": "66a2d67f-1e1e-4fd6-96a9-ee63d7a8f8f3",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 37508.953,
+    "files_created": [
+      "outputs\\66a2d67f-1e1e-4fd6-96a9-ee63d7a8f8f3.json",
+      "outputs\\66a2d67f-1e1e-4fd6-96a9-ee63d7a8f8f3.jpg",
+      "outputs\\66a2d67f-1e1e-4fd6-96a9-ee63d7a8f8f3_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

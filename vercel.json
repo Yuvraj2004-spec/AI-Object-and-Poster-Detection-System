@@ -1,0 +1,12 @@
+{
+  "buildCommand": "cd futuristic-ui && npm install && npm run build",
+  "outputDirectory": "futuristic-ui/dist",
+  "installCommand": "cd futuristic-ui && npm install",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

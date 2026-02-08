@@ -1,0 +1,35 @@
+{
+  "detections": [
+    {
+      "class_id": 22,
+      "class_name": "zebra",
+      "confidence": 0.3615305721759796,
+      "bbox": {
+        "x1": 214.661376953125,
+        "y1": 41.95132827758789,
+        "x2": 961.8023681640625,
+        "y2": 1080.0
+      },
+      "additional_info": {
+        "mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1080,
+  "image_height": 1080,
+  "detection_type": "objects",
+  "processing_time_ms": 148.1616497039795,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T08:33:17.220743",
+  "result_id": "7cde0dd0-ee2a-4a94-8161-502c56c1a836",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 126116.6611767,
+    "files_created": [
+      "outputs\\7cde0dd0-ee2a-4a94-8161-502c56c1a836.json",
+      "outputs\\7cde0dd0-ee2a-4a94-8161-502c56c1a836.jpg",
+      "outputs\\7cde0dd0-ee2a-4a94-8161-502c56c1a836_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

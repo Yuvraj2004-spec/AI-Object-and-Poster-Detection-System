@@ -1,0 +1,134 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "blue large person",
+      "confidence": 0.6692553162574768,
+      "bbox": {
+        "x1": 1.86151123046875,
+        "y1": 414.0404052734375,
+        "x2": 602.0517578125,
+        "y2": 712.167236328125
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "blue large person",
+        "characteristics": [
+          "clothing fabric",
+          "adult",
+          "adult",
+          "child"
+        ],
+        "possible_brands": [],
+        "details": [
+          "Object Type: PERSON",
+          "Detection Confidence: 66.9% (medium)",
+          "Size Category: large | Aspect Ratio: 2.02",
+          "Primary Color: BLUE",
+          "RGB Values: R:90 G:104 B:120 | Brightness: 105/255",
+          "Material/Surface: clothing fabric",
+          "Brand/Logo: Not identified from visual features",
+          "Physical Characteristics: adult, adult, child"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            90.56972113446946,
+            104.6960067775274,
+            120.33420490275347
+          ],
+          "brightness": 105.19997760491678
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 2.0167785234899327,
+          "compactness": 0.6957811941821445,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.6692553162574768,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.6625627630949021,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.5692553162574768,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 28,
+      "class_name": "black large suitcase",
+      "confidence": 0.31273800134658813,
+      "bbox": {
+        "x1": 109.1407470703125,
+        "y1": 47.38987731933594,
+        "x2": 1115.2080078125,
+        "y2": 550.6787109375
+      },
+      "additional_info": {
+        "base_class": "suitcase",
+        "enhanced_name": "black large suitcase",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "Object Type: SUITCASE",
+          "Detection Confidence: 31.3% (low)",
+          "Size Category: large | Aspect Ratio: 2.00",
+          "Primary Color: BLACK",
+          "RGB Values: R:38 G:36 B:55 | Brightness: 44/255",
+          "Brand/Logo: Not identified from visual features",
+          "Shape Compactness: 0.70 (1.0 = perfect circle/square)",
+          "Shape Classification: uncertain"
+        ],
+        "color_analysis": {
+          "dominant_color": "black",
+          "rgb_values": [
+            38.848823618577285,
+            36.75557162187072,
+            55.96623719907542
+          ],
+          "brightness": 43.85687747984114
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 2.0,
+          "compactness": 0.6978999174665922,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.31273800134658813,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3096106213331223,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.21273800134658813,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 735.4788780212402,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-05T14:36:32.050427",
+  "result_id": "b8c6ad89-ed76-4fa6-8cf3-b9e9e27297f0",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 15042.734,
+    "files_created": [
+      "outputs\\b8c6ad89-ed76-4fa6-8cf3-b9e9e27297f0.json",
+      "outputs\\b8c6ad89-ed76-4fa6-8cf3-b9e9e27297f0.jpg",
+      "outputs\\b8c6ad89-ed76-4fa6-8cf3-b9e9e27297f0_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

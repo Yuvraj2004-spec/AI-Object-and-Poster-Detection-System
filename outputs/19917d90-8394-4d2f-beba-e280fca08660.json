@@ -1,0 +1,146 @@
+{
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "furniture",
+      "confidence": 0.6609101891517639,
+      "bbox": {
+        "x1": 91.3037109375,
+        "y1": 26.91107177734375,
+        "x2": 1246.578369140625,
+        "y2": 704.7745971679688
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "furniture",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            64.95966275489761,
+            83.24095261902386,
+            126.05494642633471
+          ],
+          "brightness": 91.41852060008539
+        },
+        "size_category": "large",
+        "confidence_level": "medium",
+        "shape_analysis": {
+          "aspect_ratio": 1.7035398230088497,
+          "compactness": 0.7320953722716022,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.83,
+        "analysis_reliability": "claude_intelligence",
+        "claude_analysis": "Claude reasoning: Large object with leg-like structures in indoor context suggests furniture",
+        "multi_scale_confidence": 0.6543010872602464,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 0,
+      "class_name": "furniture",
+      "confidence": 0.4721185863018036,
+      "bbox": {
+        "x1": 305.5804443359375,
+        "y1": 149.94122314453125,
+        "x2": 1138.974853515625,
+        "y2": 710.3201293945312
+      },
+      "additional_info": {
+        "base_class": "person",
+        "enhanced_name": "furniture",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            60.286620352553236,
+            73.9033353810797,
+            111.50058127787942
+          ],
+          "brightness": 81.8968456705041
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.4848484848484849,
+          "compactness": 0.7554100448584257,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.83,
+        "analysis_reliability": "claude_intelligence",
+        "claude_analysis": "Claude reasoning: Large object with leg-like structures in indoor context suggests furniture",
+        "multi_scale_confidence": 0.4673974004387856,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 59,
+      "class_name": "bed",
+      "confidence": 0.33138540387153625,
+      "bbox": {
+        "x1": 129.1495361328125,
+        "y1": 24.29241943359375,
+        "x2": 1274.6624755859375,
+        "y2": 705.8682250976562
+      },
+      "additional_info": {
+        "base_class": "bed",
+        "enhanced_name": "bed",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            61.95078190822538,
+            80.46092839288438,
+            124.61597605518318
+          ],
+          "brightness": 89.00922878543099
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.6813509544787077,
+          "compactness": 0.7345733053321009,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.33138540387153625,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.3280715498328209,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 6407.630443572998,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T18:54:41.404250",
+  "result_id": "19917d90-8394-4d2f-beba-e280fca08660",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 41815.828,
+    "files_created": [
+      "outputs\\19917d90-8394-4d2f-beba-e280fca08660.json",
+      "outputs\\19917d90-8394-4d2f-beba-e280fca08660.jpg",
+      "outputs\\19917d90-8394-4d2f-beba-e280fca08660_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}

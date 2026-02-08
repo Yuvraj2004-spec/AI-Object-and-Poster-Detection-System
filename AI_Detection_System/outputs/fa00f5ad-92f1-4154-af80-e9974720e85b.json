@@ -1,0 +1,257 @@
+{
+  "detections": [
+    {
+      "class_id": 16,
+      "class_name": "black large dog",
+      "confidence": 0.27238842844963074,
+      "bbox": {
+        "x1": 799.7296142578125,
+        "y1": 185.50390625,
+        "x2": 1208.69677734375,
+        "y2": 541.2677612304688
+      },
+      "additional_info": {
+        "base_class": "dog",
+        "enhanced_name": "black large dog",
+        "characteristics": [
+          "matte",
+          "small breed",
+          "medium breed"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: DOG",
+          "🟠 Detection Confidence: 27.2% (low)",
+          "📐 Size: large | Aspect Ratio: 1.15 (balanced)",
+          "🎨 Primary Color: BLACK (dark)",
+          "   RGB: R:55 G:55 B:50 | Brightness: 53/255",
+          "🔬 Material/Surface: matte",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: small breed, medium breed",
+          "⬡ Shape: compact (compactness: 0.78)",
+          "   Pattern: uncertain",
+          "🤖 Analysis: AI pattern recognition with multi-scale feature extraction"
+        ],
+        "color_analysis": {
+          "dominant_color": "black",
+          "rgb_values": [
+            55.05878527816648,
+            55.08825666482032,
+            50.21526416390246
+          ],
+          "brightness": 53.45410203562975
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.148876404494382,
+          "compactness": 0.7816085706142816,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.27238842844963074,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.26966454416513447,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.17238842844963073,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 16,
+      "class_name": "large dog",
+      "confidence": 0.2134520262479782,
+      "bbox": {
+        "x1": 738.5635986328125,
+        "y1": 183.58306884765625,
+        "x2": 1279.620361328125,
+        "y2": 699.5511474609375
+      },
+      "additional_info": {
+        "base_class": "dog",
+        "enhanced_name": "large dog",
+        "characteristics": [
+          "matte",
+          "small breed",
+          "medium breed"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: DOG",
+          "🟠 Detection Confidence: 21.3% (low)",
+          "📐 Size: large | Aspect Ratio: 1.05 (balanced)",
+          "🎨 Primary Color: GRAY (dark)",
+          "   RGB: R:49 G:52 B:67 | Brightness: 56/255",
+          "🔬 Material/Surface: matte",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: small breed, medium breed",
+          "⬡ Shape: compact (compactness: 0.78)",
+          "   Pattern: uncertain",
+          "🤖 Analysis: AI pattern recognition with multi-scale feature extraction"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            49.67360661349057,
+            52.13742064231049,
+            67.28131195038944
+          ],
+          "brightness": 56.36411306873017
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.0484496124031009,
+          "compactness": 0.7849571365991972,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.2134520262479782,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.21131750598549845,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.1134520262479782,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 59,
+      "class_name": "blue large bed",
+      "confidence": 0.1543281376361847,
+      "bbox": {
+        "x1": 144.3717041015625,
+        "y1": 3.31622314453125,
+        "x2": 1277.714599609375,
+        "y2": 713.5958862304688
+      },
+      "additional_info": {
+        "base_class": "bed",
+        "enhanced_name": "blue large bed",
+        "characteristics": [],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: BED",
+          "🟠 Detection Confidence: 15.4% (low)",
+          "📐 Size: large | Aspect Ratio: 1.60 (horizontal/wide)",
+          "🎨 Primary Color: BLUE (dark)",
+          "   RGB: R:35 G:57 B:80 | Brightness: 58/255",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "⬡ Shape: compact (compactness: 0.74)",
+          "   Pattern: uncertain",
+          "🤖 Analysis: AI pattern recognition with multi-scale feature extraction"
+        ],
+        "color_analysis": {
+          "dominant_color": "blue",
+          "rgb_values": [
+            35.857222877036136,
+            57.62818609102293,
+            80.274690516596
+          ],
+          "brightness": 57.920033161551686
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 1.595774647887324,
+          "compactness": 0.7439349421482978,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.1543281376361847,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.15278485625982288,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    },
+    {
+      "class_id": 15,
+      "class_name": "large cat",
+      "confidence": 0.1500215232372284,
+      "bbox": {
+        "x1": 0.837158203125,
+        "y1": 129.71209716796875,
+        "x2": 361.15618896484375,
+        "y2": 710.1354370117188
+      },
+      "additional_info": {
+        "base_class": "cat",
+        "enhanced_name": "large cat",
+        "characteristics": [
+          "kitten",
+          "adult cat"
+        ],
+        "possible_brands": [],
+        "details": [
+          "🎯 Object Type: CAT",
+          "🟠 Detection Confidence: 15.0% (low)",
+          "📐 Size: large | Aspect Ratio: 0.62 (vertical/tall)",
+          "🎨 Primary Color: GRAY (dark)",
+          "   RGB: R:60 G:73 B:75 | Brightness: 70/255",
+          "🏷️ Brand: Not identified (no distinctive logos/features visible)",
+          "✨ Attributes: kitten, adult cat",
+          "⬡ Shape: compact (compactness: 0.74)",
+          "   Pattern: uncertain",
+          "🤖 Analysis: AI pattern recognition with multi-scale feature extraction"
+        ],
+        "color_analysis": {
+          "dominant_color": "gray",
+          "rgb_values": [
+            60.05722353660913,
+            73.79236541543787,
+            75.7672047314093
+          ],
+          "brightness": 69.8722645611521
+        },
+        "size_category": "large",
+        "confidence_level": "low",
+        "shape_analysis": {
+          "aspect_ratio": 0.621342512908778,
+          "compactness": 0.7423772590194079,
+          "complexity": 0.4,
+          "shape_match": "uncertain"
+        },
+        "classification_confidence": 0.1500215232372284,
+        "analysis_reliability": "experimental",
+        "multi_scale_confidence": 0.1485213080048561,
+        "scale_consistency": "uncertain",
+        "resolution_quality": "high",
+        "adjusted_confidence": 0.1,
+        "confidence_adjustments": [
+          -0.1
+        ],
+        "processing_mode": "fast"
+      }
+    }
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "detection_type": "objects",
+  "processing_time_ms": 578.0749320983887,
+  "model_name": "YOLO",
+  "timestamp": "2025-11-06T10:19:01.101407",
+  "result_id": "fa00f5ad-92f1-4154-af80-e9974720e85b",
+  "metadata": {},
+  "save_info": {
+    "saved_at": 10879.781,
+    "files_created": [
+      "outputs\\fa00f5ad-92f1-4154-af80-e9974720e85b.json",
+      "outputs\\fa00f5ad-92f1-4154-af80-e9974720e85b.jpg",
+      "outputs\\fa00f5ad-92f1-4154-af80-e9974720e85b_original.jpg"
+    ],
+    "api_version": "2.0"
+  }
+}
